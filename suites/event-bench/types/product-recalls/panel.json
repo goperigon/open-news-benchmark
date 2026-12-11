@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "registeredAt": "2026-11-24T00:00:00.000Z",
+  "description": "Product-recall clock panel (20 sources): press wires, US national news, and auto trade press — series standard targetPanelSourceCount. 14 sources verified via panel propose; 6 added with established feeds from the series panel library.",
+  "sources": [
+    {
+      "domain": "businesswire.com",
+      "sourceType": "press_release_wire",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeGVtTWw=="
+    },
+    {
+      "domain": "prnewswire.com",
+      "sourceType": "press_release_wire",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.prnewswire.com/rss/news-releases-list.rss",
+      "sitemapUrl": "https://www.prnewswire.com/sitemap.xml"
+    },
+    {
+      "domain": "apnews.com",
+      "sourceType": "wire",
+      "language": "en",
+      "country": "US",
+      "sitemapUrl": "https://apnews.com/ap-sitemap.xml"
+    },
+    {
+      "domain": "cnbc.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+      "sitemapUrl": "https://www.cnbc.com/sitemap_news.xml"
+    },
+    {
+      "domain": "bloomberg.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "sitemapUrl": "https://www.bloomberg.com/sitemaps/news/index.xml"
+    },
+    {
+      "domain": "wsj.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "sitemapUrl": "https://www.wsj.com/wsjsitemaps/wsj_google_news.xml"
+    },
+    {
+      "domain": "nytimes.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.nytimes.com/svc/collections/v1/publish/https://www.nytimes.com/section/business/rss.xml",
+      "sitemapUrl": "https://www.nytimes.com/sitemaps/new/news.xml.gz"
+    },
+    {
+      "domain": "usatoday.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "sitemapUrl": "https://www.usatoday.com/news-sitemap.xml"
+    },
+    {
+      "domain": "npr.org",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://feeds.npr.org/1002/rss.xml",
+      "sitemapUrl": "https://googlecrawl.npr.org/news/sitemap_news.xml"
+    },
+    {
+      "domain": "cnn.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "sitemapUrl": "https://www.cnn.com/sitemap/news.xml"
+    },
+    {
+      "domain": "cbsnews.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "sitemapUrl": "https://www.cbsnews.com/xml-sitemap/index.xml"
+    },
+    {
+      "domain": "nbcnews.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://feeds.nbcnews.com/nbcnews/public/news",
+      "sitemapUrl": "https://www.nbcnews.com/sitemap/nbcnews/sitemap-index"
+    },
+    {
+      "domain": "autonews.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "sitemapUrl": "https://www.autonews.com/arc/outboundfeeds/sitemap-index/"
+    },
+    {
+      "domain": "foxnews.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://moxie.foxnews.com/google-publisher/latest.xml",
+      "sitemapUrl": "https://www.foxnews.com/sitemap.xml"
+    },
+    {
+      "domain": "techcrunch.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://techcrunch.com/feed/"
+    },
+    {
+      "domain": "axios.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://api.axios.com/feed/"
+    },
+    {
+      "domain": "fortune.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://fortune.com/feed/"
+    },
+    {
+      "domain": "forbes.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.forbes.com/business/feed/"
+    },
+    {
+      "domain": "businessinsider.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.businessinsider.com/rss"
+    },
+    {
+      "domain": "wired.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.wired.com/feed/rss",
+      "sitemapUrl": "https://www.wired.com/feed/google-latest-news/sitemap-google-news"
+    }
+  ]
+}

@@ -8,5 +8,17 @@
   "quickTargetIncidentCount": 5,
   "quickRunDurationMs": 3600000,
   "quickTrackingWindowMs": 3600000,
-  "defaultRunDurationMs": 345600000
+  "plumbingTargetIncidentCount": 1000,
+  "plumbingRunDurationMs": 1200000,
+  "plumbingTrackingWindowMs": 600000,
+  "plumbingDiscoveryPollIntervalMs": 900000,
+  "defaultRunDurationMs": 86400000,
+  "scorePooledIncidents": false,
+  "mcpMaxToolCallsPerPoll": 6,
+  "mcpMaxToolResultChars": 20000,
+  "mcpMaxPollMs": 120000,
+  "mcpMaxTokenPressurePerPoll": 400000,
+  "anthropicWebSearchMaxUses": 5,
+  "anthropicMaxOutputTokens": 2048,
+  "webSearchMaxUsesHint": 5
 }

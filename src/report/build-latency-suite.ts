@@ -1,7 +1,7 @@
 import type { Database } from 'bun:sqlite'
 
 import { allProviderAdapters } from '../providers/registry.ts'
-import type { SuiteResult } from '../schema/results.ts'
+import type { LatencySuiteResult } from '../schema/results.ts'
 import { loadLatencyConfig } from '../lib/load-config.ts'
 import {
   listArticlesForRun,
@@ -40,7 +40,7 @@ function computeMatchMethodShares(methods: string[]): {
   }
 }
 
-export function buildLatencySuite(db: Database, run: RunRow, publishable: Set<string>): SuiteResult {
+export function buildLatencySuite(db: Database, run: RunRow, publishable: Set<string>): LatencySuiteResult {
   const latencyConfig = loadLatencyConfig()
   const articles = listArticlesForRun(db, run.id)
   const observations = listObservationsForRun(db, run.id)

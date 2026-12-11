@@ -1,0 +1,31 @@
+{
+  "frozenAt": "2026-11-30",
+  "note": "Rendered for exec-departures",
+  "prompts": {
+    "anthropic.json": {
+      "sha256": "686de4b8cd42509fe920442374f9ab1406532fd6aeb51e541d2647cff03fbb8f",
+      "defaultModel": "claude-sonnet-5-5",
+      "modelEnv": "ANTHROPIC_CYBER_MODEL"
+    },
+    "openai.json": {
+      "sha256": "649dddf6660223af2cab231d1f8ee06a99cda8c5384d962c19e404361a618e28",
+      "defaultModel": "gpt-5.5-2026-04-23",
+      "modelEnv": "OPENAI_CYBER_MODEL"
+    },
+    "anthropic-perigon-mcp.json": {
+      "sha256": "3425d3d333cd65ebc0fc8b120603bc8ddec16a44084825a96a069fcf25e2f731",
+      "defaultModel": "claude-sonnet-5-5",
+      "modelEnv": "ANTHROPIC_CYBER_MODEL"
+    },
+    "gemini.json": {
+      "sha256": "09dc5b87724cbf4d20cd0a2bf0bec030ca960c7941b54bc40e1d86104bb07d1f",
+      "defaultModel": "gemini-2.5-pro",
+      "modelEnv": "GEMINI_CYBER_MODEL"
+    },
+    "openai-perigon-mcp.json": {
+      "sha256": "db9fe83120acc3e7994ff336a11de694238b22abbcba16c710cdcfbc0f82268a",
+      "defaultModel": "gpt-5.5-2026-04-23",
+      "modelEnv": "OPENAI_CYBER_MODEL"
+    }
+  }
+}

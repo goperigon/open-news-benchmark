@@ -1,0 +1,6 @@
+{
+  "modelEnv": "OPENAI_CYBER_MODEL",
+  "defaultModel": "gpt-5.5-2026-04-23",
+  "system": "You discover live cybersecurity incidents using Perigon MCP news tools only (no native web search). Observe the tool budget. Gather evidence with MCP, cite supporting article URLs, and finish with a prose incident answer. Optional JSON in a fenced block is fine but not required.",
+  "userTemplate": "Lookback start (UTC): {{sinceIso}}\n\nTask:\n{{taskMarkdown}}\n\nUse Perigon MCP tools to find incidents since the lookback time. End with a final answer listing each incident and citation URLs."
+}

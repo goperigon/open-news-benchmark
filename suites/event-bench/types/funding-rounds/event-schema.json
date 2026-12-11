@@ -1,0 +1,19 @@
+{
+  "description": "Participant output for US startup funding rounds",
+  "response": {
+    "incidents": [
+      {
+        "companyName": "key (org)",
+        "dealSubtype": "key (label)",
+        "roundSeries": "key (label)",
+        "announcedDate": "eventDate",
+        "shortDescription": "summary",
+        "dealSizeUsd": "attribute",
+        "leadInvestors": "attribute",
+        "citationUrls": [
+          "https://example.com/supporting-article"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "slug": "cyber-breach",
+  "displayName": "Global cyber breach reports",
+  "eventNoun": {
+    "singular": "cybersecurity breach",
+    "plural": "cybersecurity breaches"
+  },
+  "objective": "Track major cybersecurity breaches and data leaks globally as they are reported in real time.",
+  "include": [
+    "Reported major cybersecurity breaches or data leaks affecting a named organization (ransomware, unauthorized access, exfiltration, etc.), anywhere in the world."
+  ],
+  "exclude": [
+    "General cybersecurity news or opinion without a specific breach victim",
+    "Vulnerability or exploit stories with no data compromise or unauthorized access outcome",
+    "Routine security updates with no confirmed incident"
+  ],
+  "monitor": {
+    "classificationType": "EVENT",
+    "monitoringObjective": "Track major cybersecurity breaches and data leaks globally as they are reported in real-time.",
+    "prompt": "Emit one distinct event per major cybersecurity breach or data leak affecting a named organization. List every organization reported as affected. Exclude general cybersecurity news without a specific breach victim, opinion without an incident, and vulnerability-only stories with no data compromise or unauthorized access.",
+    "query": {
+      "q": "(\"cybersecurity incident\" OR \"cyber attack\" OR \"data breach\" OR \"data leak\" OR hack* OR breach* OR ransomware) AND (data OR credential OR \"personal information\" OR system OR network OR server OR database) AND (compromis OR stolen OR exposed OR access OR disrupt OR exfiltrat OR \"unauthorized access\")",
+      "excludeLabel": ["Low"],
+      "searchTranslation": true
+    },
+    "dataSchema": {
+      "version": "V1",
+      "allowExtra": false,
+      "schema": {
+        "country": { "type": "STRING", "required": true },
+        "eventType": { "type": "ENUM", "values": ["CYBERSECURITY_BREACH"] },
+        "breachType": {
+          "type": "ENUM",
+          "values": ["OTHER", "RANSOMWARE", "INSIDER THREAT", "DATA LEAK", "PHISHING"]
+        },
+        "discoveryDate": { "type": "STRING", "required": true },
+        "shortDescription": { "type": "STRING", "required": true },
+        "affectedOrganizationName": { "type": "ARRAY", "required": true }
+      }
+    }
+  },
+  "fields": {
+    "impactedOrganizationNames": {
+      "role": "key",
+      "kind": "org",
+      "required": true,
+      "monitorField": "affectedOrganizationName",
+      "participantField": "impactedOrganizationNames"
+    },
+    "shortDescription": { "role": "summary", "participantField": "shortDescription" },
+    "discoveryDate": { "role": "eventDate", "participantField": "discoveryDate" },
+    "attackType": { "role": "attribute", "monitorField": "breachType", "participantField": "attackType" }
+  },
+  "headlineKeywords": [
+    "breach",
+    "ransomware",
+    "hacked",
+    "cyberattack",
+    "data leak",
+    "data breach",
+    "unauthorized access"
+  ],
+  "baselineQuery": "breach OR ransomware OR cyberattack OR \"data leak\" OR \"data breach\" OR hacked OR \"unauthorized access\"",
+  "panel": {
+    "seedDomains": [],
+    "languages": ["en"],
+    "countries": ["US", "GB"]
+  }
+}

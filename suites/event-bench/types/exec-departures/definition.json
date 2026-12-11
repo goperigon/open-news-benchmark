@@ -1,0 +1,189 @@
+{
+    "schemaVersion": 1,
+    "slug": "exec-departures",
+    "displayName": "US executive departures",
+    "benchmarkMonitorName": "US Executive Departures",
+    "eventNoun": {
+        "singular": "executive departure",
+        "plural": "executive departures"
+    },
+    "objective": "Track announced departures of chief executives and chief financial officers at US-listed public companies as they are reported in news and filings.",
+    "include": [
+        "One event per announced departure (resignation, termination, retirement, or step-down) of a CEO or CFO of a company listed on a US exchange (NYSE, Nasdaq, NYSE American).",
+        "Interim appointments count as part of the same departure event when announced together; a later permanent successor announcement is not a new departure."
+    ],
+    "exclude": [
+        "Appointments or promotions with no departing CEO/CFO",
+        "Board directors, division heads, and executives below CEO/CFO",
+        "Companies not listed on a US exchange",
+        "Rumored departures or succession speculation without an announcement",
+        "Macro/industry trend pieces without a specific departure"
+    ],
+    "monitor": {
+        "classificationType": "EVENT",
+        "monitoringObjective": "Track announced CEO and CFO departures at US-listed public companies. Include resignations, terminations, retirements, and step-downs as they appear in news and filings.",
+        "prompt": "Emit one distinct event per announced departure of a chief executive officer or chief financial officer of a company listed on a US exchange. Set eventType to EXEC_DEPARTURE. Populate companyName, personName (the departing executive), role (CEO or CFO), departureType (RESIGNED, TERMINATED, RETIRED, STEPPED_DOWN, UNKNOWN), successorName when named, announcedDate, and shortDescription. Merge duplicate reports of the same departure; do not emit an event for a successor appointment alone. Exclude directors and sub-CEO/CFO executives, non-US-listed companies, and rumored departures.",
+        "query": {
+            "q": "(\"steps down\" OR \"step down\" OR resigns OR resigned OR resignation OR departs OR departure OR ousted OR \"chief executive\" OR CEO OR \"chief financial\" OR CFO OR \"names interim\" OR \"interim CEO\" OR \"interim CFO\")",
+            "language": [
+                "en"
+            ],
+            "excludeLabel": [
+                "Non-news",
+                "Low"
+            ],
+            "searchTranslation": false
+        },
+        "dataSchema": {
+            "version": "V1",
+            "allowExtra": false,
+            "schema": {
+                "eventType": {
+                    "type": "ENUM",
+                    "required": true,
+                    "nullable": false,
+                    "values": [
+                        "EXEC_DEPARTURE"
+                    ]
+                },
+                "companyName": {
+                    "type": "STRING",
+                    "required": true,
+                    "nullable": false
+                },
+                "personName": {
+                    "type": "STRING",
+                    "required": true,
+                    "nullable": false
+                },
+                "role": {
+                    "type": "ENUM",
+                    "required": false,
+                    "nullable": true,
+                    "values": [
+                        "CEO",
+                        "CFO",
+                        "UNKNOWN"
+                    ]
+                },
+                "departureType": {
+                    "type": "ENUM",
+                    "required": false,
+                    "nullable": true,
+                    "values": [
+                        "RESIGNED",
+                        "TERMINATED",
+                        "RETIRED",
+                        "STEPPED_DOWN",
+                        "UNKNOWN"
+                    ]
+                },
+                "successorName": {
+                    "type": "STRING",
+                    "required": false,
+                    "nullable": true
+                },
+                "announcedDate": {
+                    "type": "DATE",
+                    "required": true,
+                    "nullable": false
+                },
+                "hqCountry": {
+                    "type": "STRING",
+                    "required": true,
+                    "nullable": false
+                },
+                "shortDescription": {
+                    "type": "STRING",
+                    "required": true,
+                    "nullable": false
+                }
+            }
+        }
+    },
+    "fields": {
+        "companyName": {
+            "role": "key",
+            "kind": "org",
+            "required": true,
+            "monitorField": "companyName",
+            "participantField": "companyName"
+        },
+        "personName": {
+            "role": "key",
+            "kind": "label",
+            "required": true,
+            "monitorField": "personName",
+            "participantField": "personName"
+        },
+        "role": {
+            "role": "key",
+            "kind": "label",
+            "required": false,
+            "monitorField": "role",
+            "participantField": "role"
+        },
+        "announcedDate": {
+            "role": "eventDate",
+            "monitorField": "announcedDate",
+            "participantField": "announcedDate"
+        },
+        "shortDescription": {
+            "role": "summary",
+            "monitorField": "shortDescription",
+            "participantField": "shortDescription"
+        },
+        "departureType": {
+            "role": "attribute",
+            "monitorField": "departureType",
+            "participantField": "departureType"
+        },
+        "successorName": {
+            "role": "attribute",
+            "monitorField": "successorName",
+            "participantField": "successorName"
+        }
+    },
+    "headlineKeywords": [
+        "steps down",
+        "resigns",
+        "resignation",
+        "departs",
+        "departure",
+        "ousted",
+        "CEO",
+        "CFO",
+        "chief executive"
+    ],
+    "baselineQuery": "(\"CEO\" OR \"CFO\" OR \"chief executive\" OR \"chief financial\") (\"steps down\" OR resigns OR resignation OR departs OR ousted OR retires)",
+    "panel": {
+        "seedDomains": [
+            "businesswire.com",
+            "prnewswire.com",
+            "globenewswire.com",
+            "reuters.com",
+            "apnews.com",
+            "cnbc.com",
+            "bloomberg.com",
+            "wsj.com",
+            "ft.com",
+            "nytimes.com",
+            "axios.com",
+            "fortune.com",
+            "forbes.com",
+            "businessinsider.com",
+            "techcrunch.com",
+            "venturebeat.com",
+            "wired.com",
+            "usatoday.com",
+            "npr.org",
+            "cnn.com"
+        ],
+        "languages": [
+            "en"
+        ],
+        "countries": [
+            "US"
+        ]
+    }
+}

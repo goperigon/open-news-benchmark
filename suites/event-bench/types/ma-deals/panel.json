@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "registeredAt": "2026-11-11T00:00:00.000Z",
+  "description": "M&A clock panel (20 sources): press wires and US business/finance publishers — series standard targetPanelSourceCount.",
+  "sources": [
+    {
+      "domain": "businesswire.com",
+      "sourceType": "press_release_wire",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeGVtTWw=="
+    },
+    {
+      "domain": "prnewswire.com",
+      "sourceType": "press_release_wire",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.prnewswire.com/rss/news-releases-list.rss"
+    },
+    {
+      "domain": "globenewswire.com",
+      "sourceType": "press_release_wire",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20News"
+    },
+    {
+      "domain": "techcrunch.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://techcrunch.com/feed/"
+    },
+    {
+      "domain": "axios.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://api.axios.com/feed/"
+    },
+    {
+      "domain": "fortune.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://fortune.com/feed/"
+    },
+    {
+      "domain": "finsmes.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.finsmes.com/feed"
+    },
+    {
+      "domain": "geekwire.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.geekwire.com/feed/"
+    },
+    {
+      "domain": "siliconangle.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://siliconangle.com/feed/"
+    },
+    {
+      "domain": "news.crunchbase.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://news.crunchbase.com/feed/"
+    },
+    {
+      "domain": "venturebeat.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://venturebeat.com/feed/"
+    },
+    {
+      "domain": "cnbc.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+      "sitemapUrl": "https://www.cnbc.com/sitemap_news.xml"
+    },
+    {
+      "domain": "bloomberg.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "sitemapUrl": "https://www.bloomberg.com/sitemaps/news/index.xml"
+    },
+    {
+      "domain": "wsj.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "sitemapUrl": "https://www.wsj.com/wsjsitemaps/wsj_google_news.xml"
+    },
+    {
+      "domain": "ft.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "GB",
+      "feedUrl": "https://www.ft.com/rss/home/international"
+    },
+    {
+      "domain": "nytimes.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.nytimes.com/svc/collections/v1/publish/https://www.nytimes.com/section/business/rss.xml",
+      "sitemapUrl": "https://www.nytimes.com/sitemaps/new/news.xml.gz"
+    },
+    {
+      "domain": "forbes.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.forbes.com/business/feed/"
+    },
+    {
+      "domain": "businessinsider.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.businessinsider.com/rss"
+    },
+    {
+      "domain": "wired.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.wired.com/feed/rss",
+      "sitemapUrl": "https://www.wired.com/feed/google-latest-news/sitemap-google-news"
+    },
+    {
+      "domain": "reuters.com",
+      "sourceType": "wire",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://feeds.reuters.com/reuters/businessNews"
+    }
+  ]
+}

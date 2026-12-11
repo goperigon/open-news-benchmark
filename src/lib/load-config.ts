@@ -6,6 +6,9 @@ import { FreshQaConfigSchema } from '../schema/fresh-qa.ts'
 import { FreshQaStaticConfigSchema } from '../schema/freshqa-static.ts'
 import { UniverseFileSchema } from '../schema/universe.ts'
 import { CyberBreachConfigSchema, CyberPanelFileSchema } from '../schema/cyber-breach.ts'
+import { loadEventHarnessConfig, loadEventPanel } from './load-event-definition.ts'
+import { eventHarnessConfigPath } from './event-paths.ts'
+import { existsSync } from 'node:fs'
 import {
   cyberBreachConfigPath,
   cyberBreachPanelPath,
@@ -48,11 +51,13 @@ export function loadFreshQaStaticConfig() {
 }
 
 export function loadCyberBreachConfig() {
+  if (existsSync(eventHarnessConfigPath())) {
+    return CyberBreachConfigSchema.parse(loadEventHarnessConfig())
+  }
   const raw = JSON.parse(readFileSync(cyberBreachConfigPath(), 'utf8')) as unknown
   return CyberBreachConfigSchema.parse(raw)
 }
 
 export function loadCyberBreachPanel() {
-  const raw = JSON.parse(readFileSync(cyberBreachPanelPath(), 'utf8')) as unknown
-  return CyberPanelFileSchema.parse(raw)
+  return loadEventPanel('cyber-breach')
 }

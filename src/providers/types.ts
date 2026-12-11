@@ -4,6 +4,8 @@ export interface ProviderArticle {
   providerTimestamp?: string
   /** Publisher host when `url` is an aggregator redirect (e.g. Google News). */
   sourceDomain?: string
+  /** Publisher URL from an aggregator item, when the article link is a redirect. */
+  sourceUrl?: string
   snippet?: string
   content?: string
   entityTagged?: boolean

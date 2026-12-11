@@ -1,0 +1,31 @@
+{
+  "frozenAt": "2026-11-30",
+  "note": "Rendered for funding-rounds",
+  "prompts": {
+    "anthropic.json": {
+      "sha256": "5a3c7981e420e78622b34935b9d5df8ad77df74c01f4b8fe54c4ee33304f43a8",
+      "defaultModel": "claude-sonnet-5-5",
+      "modelEnv": "ANTHROPIC_CYBER_MODEL"
+    },
+    "openai.json": {
+      "sha256": "a7bcbe8c05e39b3f9d2bcdc0e8adccc41a08c62d508591b829ce2b484350c848",
+      "defaultModel": "gpt-5.5-2026-04-23",
+      "modelEnv": "OPENAI_CYBER_MODEL"
+    },
+    "anthropic-perigon-mcp.json": {
+      "sha256": "3983dd542eefd42ba01f67bcc49603baa5816ecc42a14215e0a89dca9ceec31a",
+      "defaultModel": "claude-sonnet-5-5",
+      "modelEnv": "ANTHROPIC_CYBER_MODEL"
+    },
+    "gemini.json": {
+      "sha256": "3dc588117281fb78175fad3e111fea5e4ff6cea30e0c65505f6cb3bdd600642a",
+      "defaultModel": "gemini-2.5-pro",
+      "modelEnv": "GEMINI_CYBER_MODEL"
+    },
+    "openai-perigon-mcp.json": {
+      "sha256": "1d7c048f57f0c2dd8823879e94572ea182618c5c9d2ce27568641f0ca39e19a2",
+      "defaultModel": "gpt-5.5-2026-04-23",
+      "modelEnv": "OPENAI_CYBER_MODEL"
+    }
+  }
+}

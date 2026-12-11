@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "slug": "ma-deals",
+  "displayName": "US mergers and acquisitions",
+  "benchmarkMonitorName": "US M&A Deals",
+  "eventNoun": {
+    "singular": "M&A deal",
+    "plural": "M&A deals"
+  },
+  "objective": "Track announced or completed mergers and acquisitions involving named US companies as they are reported in news.",
+  "include": [
+    "One event per announced or completed acquisition, merger, buyout, majority-stake purchase, or material asset sale where a named US company is buyer, seller, or target.",
+    "Follow-on closings are separate events when reported as distinct news from signing."
+  ],
+  "exclude": [
+    "Rumored or in-talks deals without a named transaction",
+    "IPOs, SPAC listings, and routine funding rounds without change of control",
+    "Macro/industry trend pieces without a specific transaction",
+    "Companies headquartered outside the United States unless a US HQ company is a named principal party"
+  ],
+  "monitor": {
+    "classificationType": "EVENT",
+    "monitoringObjective": "Track US M&A transactions involving named companies. Include acquisitions, mergers, buyouts, and majority stakes as they appear in news.",
+    "prompt": "Emit one distinct event per announced or completed M&A transaction involving named companies. Set eventType to MA_DEAL. Populate companyName as the primary target or seller, acquirerName when named, dealSizeUsd when stated, dealSubtype (ACQUISITION, MERGER, BUYOUT, MAJORITY_STAKE, ASSET_SALE, UNKNOWN), hqCountry for the target, announcedDate, and shortDescription. One event per company-transaction; merge duplicate reports of the same deal. Exclude rumored deals, equity-only funding rounds, and IPO stories.",
+    "query": {
+      "q": "(acquires OR acquired OR acquiring OR acquisition OR \"strategic acquisition\" OR merger OR mergers OR buyout OR \"take private\" OR \"go private\" OR \"majority stake\" OR takeover OR \"M&A\" OR \"mergers and acquisitions\" OR \"deal to buy\" OR \"to acquire\" OR \"asset sale\" OR \"sells business\" OR \"divest\")",
+      "language": ["en"],
+      "excludeLabel": ["Non-news", "Low"],
+      "searchTranslation": false
+    },
+    "dataSchema": {
+      "version": "V1",
+      "allowExtra": false,
+      "schema": {
+        "eventType": {
+          "type": "ENUM",
+          "required": true,
+          "nullable": false,
+          "values": ["MA_DEAL"]
+        },
+        "dealSubtype": {
+          "type": "ENUM",
+          "required": false,
+          "nullable": true,
+          "values": ["ACQUISITION", "MERGER", "BUYOUT", "MAJORITY_STAKE", "ASSET_SALE", "UNKNOWN"]
+        },
+        "companyName": { "type": "STRING", "required": true, "nullable": false },
+        "acquirerName": { "type": "STRING", "required": false, "nullable": true },
+        "announcedDate": { "type": "DATE", "required": true, "nullable": false },
+        "dealSizeUsd": { "type": "NUMBER", "required": false, "nullable": true },
+        "hqCountry": { "type": "STRING", "required": true, "nullable": false },
+        "shortDescription": { "type": "STRING", "required": true, "nullable": false }
+      }
+    }
+  },
+  "fields": {
+    "companyName": {
+      "role": "key",
+      "kind": "org",
+      "required": true,
+      "monitorField": "companyName",
+      "participantField": "companyName"
+    },
+    "dealSubtype": {
+      "role": "key",
+      "kind": "label",
+      "required": false,
+      "monitorField": "dealSubtype",
+      "participantField": "dealSubtype"
+    },
+    "announcedDate": { "role": "eventDate", "monitorField": "announcedDate", "participantField": "announcedDate" },
+    "shortDescription": { "role": "summary", "monitorField": "shortDescription", "participantField": "shortDescription" },
+    "dealSizeUsd": { "role": "attribute", "monitorField": "dealSizeUsd", "participantField": "dealSizeUsd" },
+    "acquirerName": { "role": "attribute", "monitorField": "acquirerName", "participantField": "acquirerName" }
+  },
+  "headlineKeywords": [
+    "acquires",
+    "acquisition",
+    "merger",
+    "buyout",
+    "takeover",
+    "stake",
+    "merges",
+    "to buy",
+    "asset sale",
+    "divest"
+  ],
+  "baselineQuery": "acquires OR acquisition OR merger OR buyout OR \"M&A\" OR takeover OR \"majority stake\"",
+  "panel": {
+    "seedDomains": [
+      "businesswire.com",
+      "prnewswire.com",
+      "globenewswire.com",
+      "techcrunch.com",
+      "axios.com",
+      "fortune.com",
+      "finsmes.com",
+      "geekwire.com",
+      "siliconangle.com",
+      "news.crunchbase.com",
+      "venturebeat.com",
+      "cnbc.com",
+      "bloomberg.com",
+      "wsj.com",
+      "ft.com",
+      "nytimes.com",
+      "forbes.com",
+      "businessinsider.com",
+      "wired.com",
+      "reuters.com"
+    ],
+    "languages": ["en"],
+    "countries": ["US"]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "frozenAt": "2026-11-04",
+  "registrationOpenUntil": "2026-11-07",
+  "note": "Official series uses these prompt files and shared prompt.md (search budget). Tier 1 cost caps live in config.json (config_hash). Pool runs with matching frozenAt + config_hash only.",
+  "prompts": {
+    "openai.json": {
+      "sha256": "668f25a6241d898fb2ac163c20078a0a57503cb64cb58c9cac4bb28e77f55b64",
+      "defaultModel": "gpt-5.5-2026-04-23",
+      "modelEnv": "OPENAI_CYBER_MODEL"
+    },
+    "anthropic.json": {
+      "sha256": "0d5959ae9aeb873a2d3d324fb0b931d53c56f4d15b2da59ff267762e9cb6aabc",
+      "defaultModel": "claude-sonnet-5-5",
+      "modelEnv": "ANTHROPIC_CYBER_MODEL"
+    },
+    "gemini.json": {
+      "sha256": "9039cf22a3165088d540298293d920b99d2e470d33c6983dfa0b3aa723cb59c9",
+      "defaultModel": "gemini-2.5-pro",
+      "modelEnv": "GEMINI_CYBER_MODEL"
+    },
+    "openai-perigon-mcp.json": {
+      "sha256": "fff8733012f5af121ced2657e8878f19ea1ae39b1f898c855ee7b51fc3a42bc0",
+      "defaultModel": "gpt-5.5-2026-04-23",
+      "modelEnv": "OPENAI_CYBER_MODEL"
+    },
+    "anthropic-perigon-mcp.json": {
+      "sha256": "55c7b0239d437e94dbd7368f864874bab876ad1de529ad3b7229a109c5987357",
+      "defaultModel": "claude-sonnet-5-5",
+      "modelEnv": "ANTHROPIC_CYBER_MODEL"
+    }
+  }
+}

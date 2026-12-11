@@ -1,0 +1,19 @@
+{
+  "description": "Participant output for US executive departures",
+  "response": {
+    "incidents": [
+      {
+        "companyName": "key (org)",
+        "personName": "key (label)",
+        "role": "key (label)",
+        "announcedDate": "eventDate",
+        "shortDescription": "summary",
+        "departureType": "attribute",
+        "successorName": "attribute",
+        "citationUrls": [
+          "https://example.com/supporting-article"
+        ]
+      }
+    ]
+  }
+}

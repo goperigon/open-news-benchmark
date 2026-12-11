@@ -1,17 +1,22 @@
 import { readFileSync } from 'node:fs'
 
-import { cyberBreachPerigonMonitorPath } from '../lib/paths.ts'
+import { getEventBenchContext, tryEventBenchContext } from '../event-bench/context.ts'
+import { normalizeFromMonitorEvent } from '../event-bench/claim-normalize.ts'
+import type { MonitorArticleRef } from '../event-bench/claim-normalize.ts'
+import { monitorEventTypeAllowed } from '../event-bench/monitor-event-types.ts'
+import type { EventDefinition } from '../schema/event-definition.ts'
+import { resolveMonitorPath } from '../lib/event-paths.ts'
 import { envPresent } from '../providers/types.ts'
-import { normalizeFromMonitorEvent } from '../cyber/claim-normalize.ts'
 import type { DiscoveryAdapter, DiscoveryPollResult } from './types.ts'
 
-function monitorUuid(): string {
-  const fromEnv = process.env.PERIGON_MONITOR_ID?.trim()
-  if (fromEnv) {
-    return fromEnv
+function monitorUuid(slug: string): string {
+  const fromFile = JSON.parse(readFileSync(resolveMonitorPath(slug), 'utf8')) as { uuid?: string }
+  const fileUuid = fromFile.uuid?.trim() ?? ''
+  if (fileUuid) {
+    return fileUuid
   }
-  const raw = JSON.parse(readFileSync(cyberBreachPerigonMonitorPath(), 'utf8')) as { uuid?: string }
-  return raw.uuid ?? ''
+  const fromEnv = process.env.PERIGON_MONITOR_ID?.trim()
+  return fromEnv ?? ''
 }
 
 export function createPerigonMonitorDiscoveryAdapter(): DiscoveryAdapter {
@@ -20,16 +25,24 @@ export function createPerigonMonitorDiscoveryAdapter(): DiscoveryAdapter {
     displayName: 'Perigon Monitor (benchmark config)',
     requiredEnv: ['PERIGON_API_KEY'],
     isConfigured() {
-      return envPresent(['PERIGON_API_KEY']) && monitorUuid().length > 0
+      const slug = tryEventBenchContext()?.slug ?? 'cyber-breach'
+      return envPresent(['PERIGON_API_KEY']) && monitorUuid(slug).length > 0
     },
     async poll(sinceIso: string): Promise<DiscoveryPollResult> {
-      const uuid = monitorUuid()
+      const ctx = getEventBenchContext()
+      const uuid = monitorUuid(ctx.slug)
       if (!uuid) {
         return { status: 'skipped_error', incidents: [], responseMs: 0, raw: null, error: 'no monitor uuid' }
       }
       const base = process.env.API_BASE_URL ?? 'https://api.perigon.io'
       const key = process.env.PERIGON_API_KEY ?? ''
-      const params = new URLSearchParams({ page: '0', size: '25', sortOrder: 'desc', createdAtFrom: sinceIso })
+      const params = new URLSearchParams({
+        page: '0',
+        size: '25',
+        sortBy: 'createdAt',
+        sortOrder: 'desc',
+        createdAtFrom: sinceIso,
+      })
       const started = performance.now()
       try {
         const response = await fetch(`${base}/v1/api/monitors/${uuid}/events?${params}`, {
@@ -47,7 +60,12 @@ export function createPerigonMonitorDiscoveryAdapter(): DiscoveryAdapter {
           }
         }
         const payload: unknown = await response.json()
-        const incidents = parseMonitorEvents(payload)
+        const { incidents, skippedWrongEventType } = parseMonitorEventsFromPayload(ctx.definition, payload)
+        if (skippedWrongEventType > 0) {
+          console.log(
+            `[perigon_monitor] skipped ${skippedWrongEventType} events with eventType outside definition (${ctx.slug})`
+          )
+        }
         return { status: 'ok', incidents, responseMs, raw: payload }
       } catch (error) {
         return {
@@ -62,35 +80,66 @@ export function createPerigonMonitorDiscoveryAdapter(): DiscoveryAdapter {
   }
 }
 
-function parseMonitorEvents(payload: unknown) {
+export function parseMonitorEventsFromPayload(
+  definition: EventDefinition,
+  payload: unknown
+): { incidents: ReturnType<typeof normalizeFromMonitorEvent>; skippedWrongEventType: number } {
   const data =
     typeof payload === 'object' && payload !== null && 'data' in payload && Array.isArray(payload.data)
       ? payload.data
       : []
-  const out = []
+  const out: ReturnType<typeof normalizeFromMonitorEvent> = []
+  let skippedWrongEventType = 0
   for (const event of data) {
     if (typeof event !== 'object' || event === null) {
       continue
     }
+    const record = event as Record<string, unknown>
+    if (!monitorEventTypeAllowed(definition, record)) {
+      skippedWrongEventType += 1
+      continue
+    }
     let dataField: Record<string, unknown> = {}
-    if ('data' in event) {
-      if (typeof event.data === 'string') {
+    if ('data' in record) {
+      if (typeof record.data === 'string') {
         try {
-          dataField = JSON.parse(event.data) as Record<string, unknown>
+          dataField = JSON.parse(record.data) as Record<string, unknown>
         } catch {
           continue
         }
-      } else if (typeof event.data === 'object' && event.data !== null) {
-        dataField = event.data as Record<string, unknown>
+      } else if (typeof record.data === 'object' && record.data !== null) {
+        dataField = record.data as Record<string, unknown>
       }
     }
-    if ('summary' in event && typeof event.summary === 'string') {
-      dataField.summary = event.summary
+    if (typeof record.summary === 'string') {
+      dataField.summary = record.summary
     }
-    if ('articles' in event && Array.isArray(event.articles)) {
-      dataField.articles = event.articles
-    }
-    out.push(...normalizeFromMonitorEvent(dataField))
+    out.push(...normalizeFromMonitorEvent(definition, dataField, articlesFromEvent(record)))
   }
-  return out
+  return { incidents: out, skippedWrongEventType }
+}
+
+export function articlesFromEvent(event: object): MonitorArticleRef[] {
+  if (!('articles' in event)) {
+    return []
+  }
+  const raw = event.articles
+  const values = Array.isArray(raw) ? raw : typeof raw === 'object' && raw !== null ? Object.values(raw) : []
+  const articles: MonitorArticleRef[] = []
+  for (const value of values) {
+    if (typeof value !== 'object' || value === null) {
+      continue
+    }
+    const url = 'url' in value && typeof value.url === 'string' ? value.url : undefined
+    const publishedAt =
+      'pubDate' in value && typeof value.pubDate === 'string'
+        ? value.pubDate
+        : 'publishedAt' in value && typeof value.publishedAt === 'string'
+          ? value.publishedAt
+          : undefined
+    if (url || publishedAt) {
+      articles.push({ url, publishedAt })
+    }
+  }
+  return articles
 }

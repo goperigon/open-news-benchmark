@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "registeredAt": "2026-11-24T00:00:00.000Z",
+  "description": "Executive-departure clock panel (20 sources): press wires and US business/finance publishers — series standard targetPanelSourceCount.",
+  "sources": [
+    {
+      "domain": "businesswire.com",
+      "sourceType": "press_release_wire",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://feed.businesswire.com/rss/home/?rss=G1QFDERJXkJeGVtTWw=="
+    },
+    {
+      "domain": "prnewswire.com",
+      "sourceType": "press_release_wire",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.prnewswire.com/rss/news-releases-list.rss",
+      "sitemapUrl": "https://www.prnewswire.com/sitemap.xml"
+    },
+    {
+      "domain": "globenewswire.com",
+      "sourceType": "press_release_wire",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.globenewswire.com/RssFeed/orgclass/1/feedTitle/GlobeNewswire%20News"
+    },
+    {
+      "domain": "reuters.com",
+      "sourceType": "wire",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://feeds.reuters.com/reuters/businessNews"
+    },
+    {
+      "domain": "apnews.com",
+      "sourceType": "wire",
+      "language": "en",
+      "country": "US",
+      "sitemapUrl": "https://apnews.com/ap-sitemap.xml"
+    },
+    {
+      "domain": "cnbc.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+      "sitemapUrl": "https://www.cnbc.com/sitemap_news.xml"
+    },
+    {
+      "domain": "bloomberg.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "sitemapUrl": "https://www.bloomberg.com/sitemaps/news/index.xml"
+    },
+    {
+      "domain": "wsj.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "sitemapUrl": "https://www.wsj.com/wsjsitemaps/wsj_google_news.xml"
+    },
+    {
+      "domain": "ft.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "GB",
+      "feedUrl": "https://www.ft.com/rss/home/international"
+    },
+    {
+      "domain": "nytimes.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.nytimes.com/svc/collections/v1/publish/https://www.nytimes.com/section/business/rss.xml",
+      "sitemapUrl": "https://www.nytimes.com/sitemaps/new/news.xml.gz"
+    },
+    {
+      "domain": "axios.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://api.axios.com/feed/"
+    },
+    {
+      "domain": "fortune.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://fortune.com/feed/"
+    },
+    {
+      "domain": "forbes.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.forbes.com/business/feed/"
+    },
+    {
+      "domain": "businessinsider.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.businessinsider.com/rss"
+    },
+    {
+      "domain": "techcrunch.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://techcrunch.com/feed/"
+    },
+    {
+      "domain": "venturebeat.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://venturebeat.com/feed/"
+    },
+    {
+      "domain": "wired.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.wired.com/feed/rss",
+      "sitemapUrl": "https://www.wired.com/feed/google-latest-news/sitemap-google-news"
+    },
+    {
+      "domain": "usatoday.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "sitemapUrl": "https://www.usatoday.com/news-sitemap.xml"
+    },
+    {
+      "domain": "npr.org",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://feeds.npr.org/1002/rss.xml",
+      "sitemapUrl": "https://googlecrawl.npr.org/news/sitemap_news.xml"
+    },
+    {
+      "domain": "cnn.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "sitemapUrl": "https://www.cnn.com/sitemap/news.xml"
+    }
+  ]
+}

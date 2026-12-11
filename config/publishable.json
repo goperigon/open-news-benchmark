@@ -1,5 +1,5 @@
 {
-  "comment": "Publish sets per suite. Add cyber-breach after legal review of LLM ToS.",
+  "comment": "Published providers and suites included in results/latest.json.",
   "allowedProviderIds": [
     "perigon",
     "google_news_rss",
@@ -10,5 +10,13 @@
     "newsapi_org",
     "gnews"
   ],
-  "allowedSuiteIds": ["latency", "cyber-breach"]
+  "allowedSuiteIds": [
+    "latency",
+    "cyber-breach",
+    "event:funding-rounds",
+    "event:ma-deals",
+    "event:cyber-breach",
+    "event:product-recalls",
+    "event:exec-departures"
+  ]
 }

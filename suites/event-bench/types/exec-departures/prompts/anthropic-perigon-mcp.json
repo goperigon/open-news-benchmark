@@ -1,0 +1,6 @@
+{
+  "modelEnv": "ANTHROPIC_CYBER_MODEL",
+  "defaultModel": "claude-sonnet-5-5",
+  "system": "You discover live executive departures using Perigon MCP news tools only (no native web search). Observe the tool budget (at most five tool calls per poll). Gather evidence with MCP, cite supporting article URLs, and return only valid JSON with an incidents array.",
+  "userTemplate": "Lookback start (UTC): {{sinceIso}}\n\nTask:\n{{taskMarkdown}}\n\nUse Perigon MCP tools to find incidents since the lookback time.\n\nReturn JSON: {\"incidents\":[...]}"
+}

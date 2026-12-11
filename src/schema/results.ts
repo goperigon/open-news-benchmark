@@ -102,6 +102,8 @@ export const LatencySuiteResultSchema = z.object({
   breakdowns: z.array(BreakdownMetricsSchema),
 })
 
+export type LatencySuiteResult = z.infer<typeof LatencySuiteResultSchema>
+
 export const EventCoverageSuiteResultSchema = z.object({
   id: z.literal('event-coverage'),
   runId: z.string(),
@@ -168,6 +170,45 @@ export const FreshQaSuiteResultSchema = z.object({
     .optional(),
 })
 
+export const EventPrecisionMetricsSchema = z.object({
+  precisionRate: z.number().nullable().optional(),
+  badClaimsPer100: z.number().nullable().optional(),
+  wilson95: z.tuple([z.number(), z.number()]).optional(),
+  gradedInSample: z.number().int().nonnegative().optional(),
+  unresolvedCount: z.number().int().nonnegative().optional(),
+})
+
+export const PooledRecallMetricsSchema = z.object({
+  pooledUniverseCount: z.number().int().nonnegative(),
+  recallRate: z.number().nullable(),
+  wilson95: z.tuple([z.number(), z.number()]).nullable().optional(),
+  f1: z.number().nullable().optional(),
+  foundCount: z.number().int().nonnegative(),
+  estimatedRealNotInMonitor: z.number().nullable().optional(),
+})
+
+export const RunCostSummarySchema = z.object({
+  pricingVersion: z.string(),
+  estimatedUsdTotal: z.number(),
+  estimatedUsdPer24h: z.number().nullable(),
+  estimatedUsdPerVerifiedEvent: z.number().nullable(),
+  inputTokens: z.number().int().nonnegative(),
+  outputTokens: z.number().int().nonnegative(),
+  cachedInputTokens: z.number().int().nonnegative(),
+  searchCalls: z.number().int().nonnegative(),
+  byParticipant: z
+    .record(
+      z.string(),
+      z.object({
+        inputTokens: z.number().int().nonnegative(),
+        outputTokens: z.number().int().nonnegative(),
+        searchCalls: z.number().int().nonnegative(),
+        estimatedUsd: z.number(),
+      })
+    )
+    .optional(),
+})
+
 export const CyberBreachMetricsSchema = z.object({
   incidentCount: z.number().int().nonnegative(),
   coveredWithin: z.object({
@@ -182,7 +223,41 @@ export const CyberBreachMetricsSchema = z.object({
     peopleAffectedRate: z.number(),
     dataTypesRate: z.number(),
   }),
-  unsupportedClaimsPer100: z.number(),
+  unsupportedClaimsPer100: z.number().nullable(),
+  adjudicatedClaimCount: z.number().int().nonnegative().optional(),
+  precision: EventPrecisionMetricsSchema.optional(),
+  pooledRecall: PooledRecallMetricsSchema.optional(),
+  attributeFillRates: z.record(z.string(), z.number()).optional(),
+})
+
+export const CyberFirstFoundPairSchema = FirstFoundPairSchema.extend({
+  comparable: z.number().int().nonnegative(),
+})
+
+export const CyberCollectionStopReasonSchema = z.enum(['target_reached', 'time_ceiling', 'manual_stop'])
+
+export const CyberCostControlsSnapshotSchema = z.object({
+  mcpMaxToolCallsPerPoll: z.number().int().positive(),
+  mcpMaxToolResultChars: z.number().int().positive(),
+  mcpMaxPollMs: z.number().int().positive(),
+  mcpMaxTokenPressurePerPoll: z.number().int().positive(),
+  anthropicWebSearchMaxUses: z.number().int().positive(),
+  anthropicMaxOutputTokens: z.number().int().positive(),
+  webSearchMaxUsesHint: z.number().int().positive(),
+})
+
+export const EventBenchArtifactHashesSchema = z.object({
+  definition: z.string(),
+  monitor: z.string(),
+  prompt: z.string(),
+  harness: z.string(),
+  panel: z.string(),
+  promptRegistry: z.string(),
+})
+
+export const EventBenchClockStatsSchema = z.object({
+  panelMovedShare: z.number(),
+  medianShiftMs: z.number().nullable(),
 })
 
 export const CyberBreachSuiteResultSchema = z.object({
@@ -194,19 +269,47 @@ export const CyberBreachSuiteResultSchema = z.object({
   configHash: z.string(),
   discoveryPollIntervalMs: z.number(),
   trackingWindowMs: z.number(),
+  targetIncidentCount: z.number().int().positive().optional(),
+  scoredIncidentCount: z.number().int().nonnegative().optional(),
+  collectionStoppedAt: z.string().optional(),
+  collectionStopReason: CyberCollectionStopReasonSchema.optional(),
+  costControls: CyberCostControlsSnapshotSchema.optional(),
+  inRunIncidentCount: z.number().int().nonnegative().optional(),
+  preRunIncidentCount: z.number().int().nonnegative().optional(),
+  firstFoundPairs: z.array(CyberFirstFoundPairSchema).optional(),
   providers: z.array(
     z.object({
       id: z.string(),
       displayName: z.string(),
       status: ProviderRunStatusSchema,
       timingResolutionMs: z.number(),
+      lastError: z.string().optional(),
       metrics: CyberBreachMetricsSchema.optional(),
+      inRunMetrics: CyberBreachMetricsSchema.optional(),
     })
   ),
   comparisonCard: z.string(),
+  /** Monitor incident count minus the number each other participant caught. */
+  differential: z.string().optional(),
 })
 
 export type CyberBreachSuiteResult = z.infer<typeof CyberBreachSuiteResultSchema>
+
+export const EventBenchSuiteResultSchema = CyberBreachSuiteResultSchema.omit({ id: true }).extend({
+  id: z.string().regex(/^event:[a-z0-9-]+$/),
+  eventTypeSlug: z.string(),
+  artifactHashes: EventBenchArtifactHashesSchema,
+  clockStats: EventBenchClockStatsSchema,
+  methodologyVersion: z.string().optional(),
+  cost: RunCostSummarySchema.optional(),
+  precisionSummary: z
+    .object({
+      generatedAt: z.string(),
+    })
+    .optional(),
+})
+
+export type EventBenchSuiteResult = z.infer<typeof EventBenchSuiteResultSchema>
 
 export const FreshQaStaticSuiteResultSchema = z.object({
   id: z.literal('freshqa-static'),
@@ -250,13 +353,15 @@ export const FreshQaStaticSuiteResultSchema = z.object({
   ),
 })
 
-export const SuiteResultSchema = z.discriminatedUnion('id', [
+const CoreSuiteResultSchema = z.discriminatedUnion('id', [
   LatencySuiteResultSchema,
   EventCoverageSuiteResultSchema,
   FreshQaSuiteResultSchema,
   FreshQaStaticSuiteResultSchema,
   CyberBreachSuiteResultSchema,
 ])
+
+export const SuiteResultSchema = z.union([CoreSuiteResultSchema, EventBenchSuiteResultSchema])
 
 export const BenchmarkSourceRunsSchema = z.object({
   latency: z.string().optional(),
