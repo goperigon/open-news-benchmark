@@ -14,6 +14,7 @@
     "bench": "./src/cli.ts"
   },
   "dependencies": {
+    "@modelcontextprotocol/client": "^2.4.0",
     "zod": "^3.23.8"
   },
   "devDependencies": {

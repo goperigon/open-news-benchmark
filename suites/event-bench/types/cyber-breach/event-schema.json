@@ -1,0 +1,16 @@
+{
+  "description": "Participant output for Global cyber breach reports",
+  "response": {
+    "incidents": [
+      {
+        "impactedOrganizationNames": "key (org)",
+        "shortDescription": "summary",
+        "discoveryDate": "eventDate",
+        "attackType": "attribute",
+        "citationUrls": [
+          "https://example.com/supporting-article"
+        ]
+      }
+    ]
+  }
+}

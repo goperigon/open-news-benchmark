@@ -10,7 +10,9 @@ import { buildEventCoverageSuite } from './build-event-coverage-suite.ts'
 import { buildFreshQaSuite } from './build-fresh-qa-suite.ts'
 import { buildFreshQaStaticSuite } from './build-freshqa-static-suite.ts'
 import { buildCyberBreachSuite } from './build-cyber-suite.ts'
+import { buildEventBenchSuite } from './build-event-bench-suite.ts'
 import { loadCyberBreachConfig } from '../lib/load-config.ts'
+import { getCyberRunMeta } from '../store/cyber-db.ts'
 import { attachBenchmarkMetadata } from './benchmark-metadata.ts'
 
 function loadPublishable(): { providers: Set<string>; suites: Set<string> } {
@@ -72,9 +74,24 @@ export function buildSummary(db: Database, runId: string, region: string): Bench
     }
   } else if (run.suite_id === 'freshqa-static') {
     suites.push(buildFreshQaStaticSuite(db, run, publishable.providers))
-  } else if (run.suite_id === 'cyber-breach') {
+  } else if (run.suite_id === 'cyber-breach' || run.suite_id.startsWith('event:')) {
     const cyberConfig = loadCyberBreachConfig()
-    suites.push(buildCyberBreachSuite(db, run, cyberConfig.trackingWindowMs))
+    const meta = getCyberRunMeta(db, run.id)
+    const trackingWindowMs = meta?.tracking_window_ms ?? cyberConfig.trackingWindowMs
+    const scorePooledIncidents = meta
+      ? meta.score_pooled_incidents === 1
+      : cyberConfig.scorePooledIncidents
+    const reportConfig = {
+      scorePooledIncidents,
+      discoveryPollIntervalMs: cyberConfig.discoveryPollIntervalMs,
+      targetIncidentCount: meta?.target_incident_count ?? cyberConfig.targetIncidentCount,
+    }
+    if (run.suite_id.startsWith('event:')) {
+      const slug = run.suite_id.slice('event:'.length)
+      suites.push(buildEventBenchSuite(db, run, slug, reportConfig, trackingWindowMs))
+    } else {
+      suites.push(buildCyberBreachSuite(db, run, trackingWindowMs, reportConfig))
+    }
   } else {
     if (listArticlesForRun(db, runId).length > 0) {
       suites.push(buildLatencySuite(db, run, publishable.providers))

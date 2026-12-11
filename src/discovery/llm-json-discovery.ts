@@ -1,9 +1,10 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 
-import { normalizeFromLlmPayload } from '../cyber/claim-normalize.ts'
-import { cyberBreachPromptsDir } from '../lib/paths.ts'
-import { loadCyberTaskMarkdown, renderPromptTemplate } from './load-task-prompt.ts'
+import { citationUrlsFromRaw, incidentsFromLlmReply } from '../event-bench/llm-reply.ts'
+import { tryEventBenchContext } from '../event-bench/context.ts'
+import { resolvePromptsDir } from '../lib/event-paths.ts'
+import { loadEventTaskMarkdown, renderPromptTemplate } from './load-task-prompt.ts'
 import type { DiscoveryPollResult } from './types.ts'
 
 interface PromptFile {
@@ -14,18 +15,20 @@ interface PromptFile {
 }
 
 function loadPromptFile(name: string): PromptFile {
-  return JSON.parse(readFileSync(join(cyberBreachPromptsDir(), name), 'utf8')) as PromptFile
+  const slug = tryEventBenchContext()?.slug ?? 'cyber-breach'
+  return JSON.parse(readFileSync(join(resolvePromptsDir(slug), name), 'utf8')) as PromptFile
 }
 
 export async function pollLlmJsonDiscovery(options: {
   sinceIso: string
   promptFile: string
   apiKeyEnv: string
+  extraCitationUrls?: (raw: unknown) => string[]
   fetchCompletion: (input: {
     model: string
     system: string
     user: string
-  }) => Promise<{ text: string; responseMs: number; raw: unknown }>
+  }) => Promise<{ text: string; responseMs: number; raw: unknown; error?: string }>
 }): Promise<DiscoveryPollResult> {
   const apiKey = process.env[options.apiKeyEnv]?.trim()
   if (!apiKey) {
@@ -34,16 +37,27 @@ export async function pollLlmJsonDiscovery(options: {
   const prompt = loadPromptFile(options.promptFile)
   const model = process.env[prompt.modelEnv]?.trim() || prompt.defaultModel
   const sinceIso = options.sinceIso
-  const user = renderPromptTemplate(prompt.userTemplate, sinceIso, loadCyberTaskMarkdown())
+  const user = renderPromptTemplate(prompt.userTemplate, sinceIso, loadEventTaskMarkdown())
   try {
-    const { text, responseMs, raw } = await options.fetchCompletion({
+    const completion = await options.fetchCompletion({
       model,
       system: prompt.system,
       user,
     })
-    const parsed: unknown = JSON.parse(text)
-    const incidents = normalizeFromLlmPayload(parsed)
-    return { status: 'ok', incidents, responseMs, raw }
+    if (completion.error) {
+      return {
+        status: 'skipped_error',
+        incidents: [],
+        responseMs: completion.responseMs,
+        raw: completion.raw,
+        error: completion.error,
+      }
+    }
+    const extraUrls = options.extraCitationUrls
+      ? options.extraCitationUrls(completion.raw)
+      : citationUrlsFromRaw(completion.raw)
+    const incidents = incidentsFromLlmReply(completion.text, extraUrls)
+    return { status: 'ok', incidents, responseMs: completion.responseMs, raw: completion.raw }
   } catch (error) {
     return {
       status: 'skipped_error',

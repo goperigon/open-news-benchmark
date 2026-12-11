@@ -62,9 +62,12 @@ export function createPerigonSearchDiscoveryAdapter(): DiscoveryAdapter {
         const { articles, responseMs } = await perigonSearchArticles(sinceIso)
         const incidents = articles.map((article) => ({
           shortDescription: article.title,
-          attackType: 'OTHER',
-          impactedOrganizationNames: [article.title.split(' ')[0] ?? 'Unknown'],
-          impactedOrganizationDomains: [],
+          keys: {},
+          attributes: {
+            attackType: 'OTHER',
+            impactedOrganizationNames: [article.title.split(' ')[0] ?? 'Unknown'],
+            impactedOrganizationDomains: [] as string[],
+          },
           citationUrls: [article.url],
         }))
         return { status: 'ok', incidents, responseMs, raw: { articles: articles.length } }

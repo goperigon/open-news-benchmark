@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Full cyber-breach run: collect until target incidents + 4h tracking window.
+# Full cyber-breach run: collect until target incidents (100), then 4h discovery drain.
+# COLLECTION_MS is a ceiling if the monitor is slow—not expected wall time when 100 incidents arrive quickly.
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"

@@ -1,18 +1,20 @@
+import { createAnthropicPerigonMcpDiscoveryAdapter } from './anthropic-perigon-mcp.ts'
 import { createAnthropicWebsearchDiscoveryAdapter } from './anthropic-websearch.ts'
 import { createGeminiGroundedDiscoveryAdapter } from './gemini-grounded.ts'
-import { createGoogleNewsCyberDiscoveryAdapter } from './google-news-cyber.ts'
+import { createGoogleNewsBaselineDiscoveryAdapter } from './google-news-cyber.ts'
+import { createOpenAiPerigonMcpDiscoveryAdapter } from './openai-perigon-mcp.ts'
 import { createOpenAiWebsearchDiscoveryAdapter } from './openai-websearch.ts'
 import { createPerigonMonitorDiscoveryAdapter } from './perigon-monitor.ts'
-import { createPerigonSearchDiscoveryAdapter } from './perigon-search.ts'
 import type { DiscoveryAdapter } from './types.ts'
 
 export function allDiscoveryAdapters(): DiscoveryAdapter[] {
   return [
     createPerigonMonitorDiscoveryAdapter(),
-    createPerigonSearchDiscoveryAdapter(),
-    createGoogleNewsCyberDiscoveryAdapter(),
+    createGoogleNewsBaselineDiscoveryAdapter(),
     createOpenAiWebsearchDiscoveryAdapter(),
+    createOpenAiPerigonMcpDiscoveryAdapter(),
     createAnthropicWebsearchDiscoveryAdapter(),
+    createAnthropicPerigonMcpDiscoveryAdapter(),
     createGeminiGroundedDiscoveryAdapter(),
   ]
 }

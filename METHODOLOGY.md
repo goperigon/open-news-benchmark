@@ -6,7 +6,7 @@ Open News Benchmark measures how quickly **news data providers** surface stories
 
 The **latency** suite compares **news data APIs** (article search). News API adapters for web-search / RAG answer engines remain out of scope for that suite.
 
-The **cyber-breach** suite is a separate, pre-registered protocol that compares **live incident detection** by a user-configured **Perigon Monitor** against **general-purpose LLMs with web search** (plus Google News RSS and Perigon search as baselines). See [suites/cyber-breach/METHODOLOGY.md](suites/cyber-breach/METHODOLOGY.md).
+The **event-bench** harness (including legacy **cyber-breach**) compares **Perigon Monitor** to **LLM web search**, **LLM + Perigon MCP**, and optional RSS on a shared v2 protocol: **N=50 live** monitor events, **48h** collection ceiling, **15m** discovery, stratified **precision**, **pooled-union recall**, **F1**, and **cost**. See [suites/event-bench/METHODOLOGY.md](suites/event-bench/METHODOLOGY.md) and [suites/cyber-breach/METHODOLOGY.md](suites/cyber-breach/METHODOLOGY.md).
 
 ## Principles
 
@@ -21,7 +21,8 @@ The **cyber-breach** suite is a separate, pre-registered protocol that compares 
 | Suite ID | Status | Doc |
 | -------- | ------ | --- |
 | `latency` | Active (headline) | [suites/latency/METHODOLOGY.md](suites/latency/METHODOLOGY.md) |
-| `cyber-breach` | Active (optional) | [suites/cyber-breach/METHODOLOGY.md](suites/cyber-breach/METHODOLOGY.md) |
+| `event-bench` | Active (event types) | [suites/event-bench/METHODOLOGY.md](suites/event-bench/METHODOLOGY.md) |
+| `cyber-breach` | Active (legacy CLI; also `event:cyber-breach`) | [suites/cyber-breach/METHODOLOGY.md](suites/cyber-breach/METHODOLOGY.md) |
 
 Publish output includes the suites listed in [config/publishable.json](config/publishable.json).
 

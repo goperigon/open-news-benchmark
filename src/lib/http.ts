@@ -6,6 +6,23 @@ export interface TextResponse {
   ok: boolean
   text: string
   finalUrl: string
+  retryAfterMs?: number
+}
+
+function parseRetryAfterMs(header: string | null): number | undefined {
+  if (!header) {
+    return undefined
+  }
+  const seconds = Number(header.trim())
+  if (Number.isFinite(seconds) && seconds > 0) {
+    return Math.round(seconds * 1000)
+  }
+  const dateMs = Date.parse(header)
+  if (!Number.isNaN(dateMs)) {
+    const delta = dateMs - Date.now()
+    return delta > 0 ? delta : undefined
+  }
+  return undefined
 }
 
 /** Returns null when the request itself fails (network error or timeout). */
@@ -22,7 +39,8 @@ export async function fetchText(url: string, timeoutMs = 15_000): Promise<TextRe
       },
     })
     const text = await response.text()
-    return { status: response.status, ok: response.ok, text, finalUrl: response.url || url }
+    const retryAfterMs = parseRetryAfterMs(response.headers.get('retry-after'))
+    return { status: response.status, ok: response.ok, text, finalUrl: response.url || url, retryAfterMs }
   } catch {
     return null
   } finally {

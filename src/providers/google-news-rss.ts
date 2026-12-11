@@ -30,6 +30,7 @@ export function toProviderArticle(item: FeedItem): ProviderArticle {
     title: stripPublisherSuffix(item.title, item.sourceName),
     providerTimestamp: item.publishedAt,
     sourceDomain: item.sourceUrl ? (domainFromUrl(item.sourceUrl) ?? undefined) : undefined,
+    sourceUrl: item.sourceUrl,
   }
 }
 
@@ -79,17 +80,40 @@ function googleNewsWhenClause(sinceIso: string | undefined): string {
   return 'when:30d'
 }
 
+const RSS_RETRY_DELAYS_MS = [3_000, 8_000] as const
+const RSS_MAX_RETRY_DELAY_MS = 15_000
+
+function isRetryableStatus(status: number): boolean {
+  return status === 429 || status >= 500
+}
+
 async function googleNewsSearch(query: string): Promise<FetchRecentResult> {
   const q = encodeURIComponent(query)
   const url = `https://news.google.com/rss/search?q=${q}&hl=en-US&gl=US&ceid=US:en`
   const started = performance.now()
-  const response = await fetchText(url)
-  const responseMs = performance.now() - started
-  if (!response) {
+  let lastStatus: number | null = null
+
+  for (let attempt = 0; attempt <= RSS_RETRY_DELAYS_MS.length; attempt++) {
+    const response = await fetchText(url)
+    if (response?.ok) {
+      const responseMs = performance.now() - started
+      return { articles: parseRssOrAtom(response.text).map(toProviderArticle), responseMs }
+    }
+    lastStatus = response ? response.status : null
+    const retryable = response === null || isRetryableStatus(response.status)
+    const fallbackDelay = RSS_RETRY_DELAYS_MS[attempt]
+    if (!retryable || fallbackDelay === undefined) {
+      break
+    }
+    const waitMs =
+      response?.retryAfterMs !== undefined
+        ? Math.min(RSS_MAX_RETRY_DELAY_MS, response.retryAfterMs)
+        : fallbackDelay
+    await Bun.sleep(waitMs)
+  }
+
+  if (lastStatus === null) {
     throw new Error('[google_news_rss] request failed')
   }
-  if (!response.ok) {
-    throw new Error(`[google_news_rss] HTTP ${response.status}`)
-  }
-  return { articles: parseRssOrAtom(response.text).map(toProviderArticle), responseMs }
+  throw new Error(`[google_news_rss] HTTP ${lastStatus}`)
 }

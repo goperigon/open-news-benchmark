@@ -1,0 +1,18 @@
+{
+  "description": "Participant output for US mergers and acquisitions",
+  "response": {
+    "incidents": [
+      {
+        "companyName": "key (org)",
+        "dealSubtype": "key (label)",
+        "announcedDate": "eventDate",
+        "shortDescription": "summary",
+        "dealSizeUsd": "attribute",
+        "acquirerName": "attribute",
+        "citationUrls": [
+          "https://example.com/supporting-article"
+        ]
+      }
+    ]
+  }
+}

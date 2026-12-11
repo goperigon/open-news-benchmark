@@ -10,6 +10,7 @@ import { buildSummary } from './report/build-summary.ts'
 import { exportRunCsv } from './report/export-csv.ts'
 import { publishResults } from './report/publish.ts'
 import { handleCyberCommand } from './cli/cyber.ts'
+import { handleEventCommand } from './cli/event.ts'
 
 function usage(): void {
   console.log(`Open News Benchmark
@@ -17,7 +18,10 @@ function usage(): void {
 Usage:
   bun run bench doctor [--skip-probe]
   bun run bench run [--duration <ms|quick|default>] [--run-id <id>] [--db <path>] [--target-articles <n>] [--drain-ms <ms>]
-  bun run bench cyber run [--duration <ms|quick|default>] [--run-id <id>] [--db <path>] [--target-incidents <n>] [--tracking-ms <ms>]
+  bun run bench event <init|monitor create|calibrate|panel propose|panel approve|prompts render|doctor|run|drain|clock|judge|precision run|precision sample|precision grade|precision report|verify-plumbing|verify-smoke|report> --type <slug> [--run-id <id>] ...
+  bun run bench cyber run [--duration <ms|quick|plumbing|default>] [--run-id <id>] [--db <path>] [--target-incidents <n>] [--tracking-ms <ms>] [--discovery-interval-ms <ms>]
+  bun run bench cyber verify-plumbing --run-id <id> [--db <path>]
+  bun run bench cyber verify-smoke --run-id <id> [--db <path>]
   bun run bench cyber report --run-id <id> [--db <path>] [--publish]
   bun run bench cyber adjudicate export --run-id <id> [--db <path>]
   bun run bench cyber adjudicate import --run-id <id> --csv <path> [--db <path>]
@@ -94,6 +98,10 @@ async function main(): Promise<void> {
         console.log(`               missing: ${adapter.requiredEnv.join(', ')}`)
       }
     }
+    return
+  }
+
+  if (await handleEventCommand(command, args)) {
     return
   }
 

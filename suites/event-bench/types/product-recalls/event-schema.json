@@ -1,0 +1,20 @@
+{
+  "description": "Participant output for US product recalls",
+  "response": {
+    "incidents": [
+      {
+        "companyName": "key (org)",
+        "recallNumber": "key (label)",
+        "announcedDate": "eventDate",
+        "shortDescription": "summary",
+        "productName": "attribute",
+        "agency": "attribute",
+        "recallCategory": "attribute",
+        "unitsAffected": "attribute",
+        "citationUrls": [
+          "https://example.com/supporting-article"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "uuid": "70cc40ac-59ad-4907-909d-a685dd5f3942",
+  "name": "Benchmark: US Startup Funding",
+  "status": "ACTIVE",
+  "note": "Benchmark-owned US startup funding monitor.",
+  "monitoringObjective": "Track US startup equity funding rounds for named private companies. Include pre-seed through growth rounds as they appear in news.",
+  "prompt": "Emit one distinct event per completed equity funding round for a named private company headquartered in the United States. Set eventType to FUNDING_ROUND. Populate companyName, roundSeries when known, dealSizeUsd when stated, hqCountry, dealSubtype when inferable (SEED, PRE_SEED, SERIES, GROWTH, OTHER_ROUND), and announcedDate. When an article lists multiple companies, emit one event per company-round. Merge duplicate reports of the same company and same round; do not merge extensions. Exclude rumored rounds, M&A and buyouts, IPO-only stories, and debt-only financings without an equity tranche.",
+  "query": {
+    "q": "(\"funding round\" OR \"seed round\" OR \"pre-seed\" OR preseed OR \"series A\" OR \"series B\" OR \"series C\" OR \"venture funding\" OR \"equity funding\" OR \"growth funding\" OR \"capital raise\" OR \"angel round\" OR \"bridge round\" OR raises OR raised OR funding OR financing OR \"venture capital\" OR \"growth equity\" OR investment OR \"led by\" OR \"round led by\" OR \"secured funding\")",
+    "language": [
+      "en"
+    ],
+    "excludeLabel": [
+      "Non-news",
+      "Low"
+    ],
+    "searchTranslation": false
+  },
+  "dataSchema": {
+    "version": "V1",
+    "allowExtra": false,
+    "schema": {
+      "eventType": {
+        "type": "ENUM",
+        "required": true,
+        "nullable": false,
+        "values": [
+          "FUNDING_ROUND"
+        ]
+      },
+      "dealSubtype": {
+        "type": "ENUM",
+        "required": false,
+        "nullable": true,
+        "values": [
+          "SEED",
+          "PRE_SEED",
+          "SERIES",
+          "GROWTH",
+          "OTHER_ROUND",
+          "UNKNOWN"
+        ]
+      },
+      "companyName": {
+        "type": "STRING",
+        "required": true,
+        "nullable": false
+      },
+      "roundSeries": {
+        "type": "STRING",
+        "required": false,
+        "nullable": true
+      },
+      "announcedDate": {
+        "type": "DATE",
+        "required": true,
+        "nullable": false
+      },
+      "dealSizeUsd": {
+        "type": "NUMBER",
+        "required": false,
+        "nullable": true
+      },
+      "hqCountry": {
+        "type": "STRING",
+        "required": true,
+        "nullable": false
+      },
+      "shortDescription": {
+        "type": "STRING",
+        "required": true,
+        "nullable": false
+      }
+    }
+  },
+  "configSha256": "f9d38101a8ddc8e73dc992d49e3df1ce68191bdc9bfec11d7c6d3b94e40e8a42",
+  "classificationType": "EVENT"
+}

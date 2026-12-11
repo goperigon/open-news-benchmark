@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "registeredAt": "2026-10-26T00:00:00.000Z",
+  "description": "Cyber-breach clock panel (20 sources). First 20 outlets from the legacy 27-source cyber panel; series standard targetPanelSourceCount.",
+  "sources": [
+    {
+      "domain": "bleepingcomputer.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.bleepingcomputer.com/feed/"
+    },
+    {
+      "domain": "therecord.media",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://therecord.media/feed"
+    },
+    {
+      "domain": "securityweek.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.securityweek.com/feed/"
+    },
+    {
+      "domain": "cybernews.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://cybernews.com/feed/"
+    },
+    {
+      "domain": "scworld.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.scworld.com/feed/topic/latest"
+    },
+    {
+      "domain": "bankinfosecurity.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.bankinfosecurity.com/rss-feeds"
+    },
+    {
+      "domain": "krebsonsecurity.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://krebsonsecurity.com/feed/"
+    },
+    {
+      "domain": "darkreading.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.darkreading.com/rss.xml"
+    },
+    {
+      "domain": "thehackernews.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "IN",
+      "feedUrl": "https://feeds.feedburner.com/TheHackersNews"
+    },
+    {
+      "domain": "cyberscoop.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://cyberscoop.com/feed/"
+    },
+    {
+      "domain": "csoonline.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.csoonline.com/feed/"
+    },
+    {
+      "domain": "techcrunch.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://techcrunch.com/category/security/feed/",
+      "sitemapUrl": "https://techcrunch.com/news-sitemap.xml"
+    },
+    {
+      "domain": "zdnet.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.zdnet.com/topic/security/rss.xml"
+    },
+    {
+      "domain": "heise.de",
+      "sourceType": "non_english",
+      "language": "de",
+      "country": "DE",
+      "feedUrl": "https://www.heise.de/security/rss/news.rdf"
+    },
+    {
+      "domain": "itmedia.co.jp",
+      "sourceType": "non_english",
+      "language": "ja",
+      "country": "JP",
+      "feedUrl": "https://rss.itmedia.co.jp/rss/2.0/itm_security.xml"
+    },
+    {
+      "domain": "etnews.com",
+      "sourceType": "non_english",
+      "language": "ko",
+      "country": "KR",
+      "feedUrl": "https://rss.etnews.com/Section901.xml"
+    },
+    {
+      "domain": "cnbc.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+      "sitemapUrl": "https://www.cnbc.com/sitemap_news.xml"
+    },
+    {
+      "domain": "bloomberg.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "sitemapUrl": "https://www.bloomberg.com/sitemaps/news/index.xml"
+    },
+    {
+      "domain": "wsj.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "sitemapUrl": "https://www.wsj.com/wsjsitemaps/wsj_google_news.xml"
+    },
+    {
+      "domain": "ft.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "GB",
+      "feedUrl": "https://www.ft.com/rss/home/international"
+    }
+  ]
+}

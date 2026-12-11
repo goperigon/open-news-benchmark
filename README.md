@@ -1,8 +1,8 @@
 # Open News Benchmark
 
-Reproducible, open measurements of how quickly **news data APIs** index stories from a pre-registered panel of publishers (**latency**) and what share of those stories they surface at all (**coverage**).
+Reproducible, open measurements of how quickly **news data APIs** index stories from a pre-registered panel of publishers (**latency** / **coverage**), and how **Perigon Monitors** compare to **general-purpose LLMs** (web search, Perigon MCP, and RSS) on live event detection (**event-bench**).
 
-This benchmark compares news data providers only—not AI search or answer products built on top of them.
+The **latency** suite compares news data API adapters only. **Event-bench** and **cyber-breach** compare monitor-driven incident detection to LLM baselines on frozen prompts and shared methodology.
 
 ## Quickstart (< 10 minutes)
 
@@ -30,14 +30,30 @@ For a ~90-minute query sanity check before a full run, use `./scripts/run-smoke.
 
 ### Cyber-breach suite (Monitors vs LLMs)
 
-Answers: **“Why don’t I just use ChatGPT for this?”** — same live task, frozen prompts, pooled ground truth.
+Answers: **“Why don’t I just use ChatGPT for this?”** — same live task, frozen prompts, monitor events as the incident list.
 
 ```bash
 bun run bench cyber run --duration quick
 bun run bench cyber report --run-id <id> --publish
 ```
 
-Smoke: `./scripts/run-cyber-smoke.sh`. Full: `./scripts/run-cyber.sh`. Methodology: [suites/cyber-breach/METHODOLOGY.md](suites/cyber-breach/METHODOLOGY.md).
+Plumbing (~30m wiring): `./scripts/run-cyber-plumbing.sh`. Smoke (~2h, MCP lineup + `verify-smoke`): `./scripts/run-cyber-smoke.sh`. Full: `./scripts/run-cyber.sh`. Methodology: [suites/cyber-breach/METHODOLOGY.md](suites/cyber-breach/METHODOLOGY.md). Failure modes: [suites/cyber-breach/SMOKE-FAILURES.md](suites/cyber-breach/SMOKE-FAILURES.md).
+
+### Event-bench series (`bench event --type <slug>`)
+
+Plug-and-play event types under `suites/event-bench/types/`. Each type uses plumbing / smoke / full scripts at repo root:
+
+| Type | Plumbing | Smoke | Full |
+| ---- | -------- | ----- | ---- |
+| **funding-rounds** | `./run-funding-rounds-plumbing.sh` | `./run-funding-rounds-smoke.sh` | `./run-funding-rounds.sh` |
+| **ma-deals** | `./run-ma-deals-plumbing.sh` | `./run-ma-deals-smoke.sh` | `./run-ma-deals.sh` |
+| **product-recalls** | `./run-product-recalls-plumbing.sh` | `./run-product-recalls-smoke.sh` | `./run-product-recalls.sh` |
+| **exec-departures** | `./run-exec-departures-plumbing.sh` | `./run-exec-departures-smoke.sh` | `./run-exec-departures.sh` |
+| **cyber-breach** (event type) | `./run-cyber-breach-plumbing.sh` | `./run-cyber-breach-smoke.sh` | `./run-cyber-breach.sh` |
+
+Stratified precision, pooled-union recall, and F1: `./scripts/run-event-precision.sh <slug> --run-id <id> --db data/<id>.db`
+
+Methodology: [suites/event-bench/METHODOLOGY.md](suites/event-bench/METHODOLOGY.md). New types add matching `run-<slug>-*.sh` wrappers around `scripts/run-event-*.sh`.
 
 Results land in `results/latest.json` (schema in `src/schema/results.ts`).
 
@@ -54,10 +70,14 @@ Results land in `results/latest.json` (schema in `src/schema/results.ts`).
 | `bench export --run-id <id>` | Raw CSV export |
 | `bench audit-misses --run-id <id> --provider <id>` | Sample never-found articles for manual review |
 | `bench db merge-run --from-db <path> --run-id <id>` | Copy a run between databases |
-| `bench cyber run` | Cyber-breach live detection run |
+| `bench cyber run` | Cyber-breach live detection run (`--duration plumbing` for ~30m wiring preset) |
+| `bench cyber verify-plumbing` | Assert configured participants polled and MCP wiring looks sane |
 | `bench cyber report --run-id <id> --publish` | Cyber-breach summary + comparison card |
 | `bench cyber adjudicate export\|import` | Blind review CSV for claims |
 | `bench cyber extract-test` | Common-article enrichment test |
+| `bench event run --type <slug>` | Event-bench live detection (`--duration plumbing` for wiring preset) |
+| `bench event report --type <slug> --run-id <id> --publish` | Event-bench summary JSON |
+| `bench event precision run --type <slug> --run-id <id>` | Sample and grade claim precision (or use `./scripts/run-event-precision.sh`) |
 
 ## Methodology
 

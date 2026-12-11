@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "registeredAt": "2026-10-23T00:00:00.000Z",
-  "description": "Global multilingual cyber-news panel for the cyber-breach suite. Selected for RSS availability, not Perigon source coverage.",
+  "registeredAt": "2026-10-26T00:00:00.000Z",
+  "description": "Cyber-breach ground-truth panel. Every domain was confirmed against recent Perigon articles on 2026-10-26, using the source domain stored on those articles. Specialist security outlets are listed first. Wires and national desks that Perigon indexes are included so the panel is not limited to trade blogs. Feed URLs were checked with the benchmark user agent and return RSS or Atom.",
   "sources": [
     {
       "domain": "bleepingcomputer.com",
@@ -36,14 +36,7 @@
       "sourceType": "business",
       "language": "en",
       "country": "US",
-      "feedUrl": "https://www.scworld.com/rss/sc-world/rss.xml"
-    },
-    {
-      "domain": "darkreading.com",
-      "sourceType": "business",
-      "language": "en",
-      "country": "US",
-      "feedUrl": "https://www.darkreading.com/rss.xml"
+      "feedUrl": "https://www.scworld.com/feed/topic/latest"
     },
     {
       "domain": "bankinfosecurity.com",
@@ -60,6 +53,20 @@
       "feedUrl": "https://krebsonsecurity.com/feed/"
     },
     {
+      "domain": "darkreading.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.darkreading.com/rss.xml"
+    },
+    {
+      "domain": "thehackernews.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "IN",
+      "feedUrl": "https://feeds.feedburner.com/TheHackersNews"
+    },
+    {
       "domain": "cyberscoop.com",
       "sourceType": "business",
       "language": "en",
@@ -67,11 +74,19 @@
       "feedUrl": "https://cyberscoop.com/feed/"
     },
     {
+      "domain": "csoonline.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.csoonline.com/feed/"
+    },
+    {
       "domain": "techcrunch.com",
       "sourceType": "business",
       "language": "en",
       "country": "US",
-      "feedUrl": "https://techcrunch.com/category/security/feed/"
+      "feedUrl": "https://techcrunch.com/category/security/feed/",
+      "sitemapUrl": "https://techcrunch.com/news-sitemap.xml"
     },
     {
       "domain": "zdnet.com",
@@ -102,11 +117,86 @@
       "feedUrl": "https://rss.etnews.com/Section901.xml"
     },
     {
-      "domain": "thehackernews.com",
+      "domain": "cnbc.com",
       "sourceType": "business",
       "language": "en",
-      "country": "IN",
-      "feedUrl": "https://feeds.feedburner.com/TheHackersNews"
+      "country": "US",
+      "feedUrl": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+      "sitemapUrl": "https://www.cnbc.com/sitemap_news.xml"
+    },
+    {
+      "domain": "bloomberg.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "sitemapUrl": "https://www.bloomberg.com/sitemaps/news/index.xml"
+    },
+    {
+      "domain": "wsj.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "sitemapUrl": "https://www.wsj.com/wsjsitemaps/wsj_google_news.xml"
+    },
+    {
+      "domain": "ft.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "GB",
+      "feedUrl": "https://www.ft.com/rss/home/international"
+    },
+    {
+      "domain": "nytimes.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.nytimes.com/svc/collections/v1/publish/https://www.nytimes.com/section/business/rss.xml",
+      "sitemapUrl": "https://www.nytimes.com/sitemaps/new/news.xml.gz"
+    },
+    {
+      "domain": "bbc.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "GB",
+      "sitemapUrl": "https://www.bbc.com/sitemaps/https-index-com-news.xml"
+    },
+    {
+      "domain": "theguardian.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "GB",
+      "feedUrl": "https://www.theguardian.com/world/rss",
+      "sitemapUrl": "https://www.theguardian.com/sitemaps/news.xml"
+    },
+    {
+      "domain": "axios.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://api.axios.com/feed/"
+    },
+    {
+      "domain": "wired.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.wired.com/feed/rss",
+      "sitemapUrl": "https://www.wired.com/feed/google-latest-news/sitemap-google-news"
+    },
+    {
+      "domain": "arstechnica.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://arstechnica.com/feed/"
+    },
+    {
+      "domain": "theverge.com",
+      "sourceType": "business",
+      "language": "en",
+      "country": "US",
+      "feedUrl": "https://www.theverge.com/rss/index.xml",
+      "sitemapUrl": "https://www.theverge.com/sitemaps/google_news"
     }
   ]
 }

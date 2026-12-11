@@ -39,4 +39,8 @@ Return JSON matching `incident-schema.json` in this suite folder:
 
 Every incident must include at least one **citation URL** that supports the claim. List **all** organizations impacted when reported (victims, vendors, downstream customers).
 
+## Search budget
+
+Use at most **5** web searches or Perigon MCP news searches **per poll**, then return JSON. Prefer fewer, targeted queries over exhaustive browsing.
+
 Use web search to find incidents **reported since** the lookback timestamp provided in the user message.
