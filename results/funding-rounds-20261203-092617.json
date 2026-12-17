@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "benchmarkProductVersion": "v1",
-  "generatedAt": "2026-12-17T16:51:14.107Z",
+  "generatedAt": "2026-12-17T17:39:39.053Z",
   "harnessGitSha": "4590ef1",
   "region": "us-east",
   "suites": [
@@ -199,6 +199,27 @@
             },
             "unsupportedClaimsPer100": null,
             "adjudicatedClaimCount": 0,
+            "precision": {
+              "precisionRate": 90.2,
+              "badClaimsPer100": 9.8,
+              "wilson95": [
+                3.3,
+                24.9
+              ],
+              "gradedInSample": 31,
+              "unresolvedCount": 9
+            },
+            "pooledRecall": {
+              "pooledUniverseCount": 79,
+              "recallRate": 55.7,
+              "wilson95": [
+                44.7,
+                66.1
+              ],
+              "f1": 68.9,
+              "foundCount": 44,
+              "estimatedRealNotInMonitor": null
+            },
             "attributeFillRates": {
               "companyName": 1,
               "dealSubtype": 1,
@@ -297,6 +318,27 @@
             },
             "unsupportedClaimsPer100": null,
             "adjudicatedClaimCount": 0,
+            "precision": {
+              "precisionRate": 36.5,
+              "badClaimsPer100": 63.5,
+              "wilson95": [
+                44.9,
+                75.2
+              ],
+              "gradedInSample": 36,
+              "unresolvedCount": 4
+            },
+            "pooledRecall": {
+              "pooledUniverseCount": 79,
+              "recallRate": 58.2,
+              "wilson95": [
+                47.2,
+                68.5
+              ],
+              "f1": 44.9,
+              "foundCount": 46,
+              "estimatedRealNotInMonitor": 21
+            },
             "attributeFillRates": {
               "companyName": 1,
               "dealSubtype": 0.9989669421487604,
@@ -346,6 +388,27 @@
             },
             "unsupportedClaimsPer100": null,
             "adjudicatedClaimCount": 0,
+            "precision": {
+              "precisionRate": 87.3,
+              "badClaimsPer100": 12.7,
+              "wilson95": [
+                3.3,
+                24.9
+              ],
+              "gradedInSample": 31,
+              "unresolvedCount": 9
+            },
+            "pooledRecall": {
+              "pooledUniverseCount": 79,
+              "recallRate": 60.8,
+              "wilson95": [
+                49.7,
+                70.8
+              ],
+              "f1": 71.7,
+              "foundCount": 48,
+              "estimatedRealNotInMonitor": 28
+            },
             "attributeFillRates": {
               "companyName": 1,
               "dealSubtype": 0.9986772486772487,
@@ -395,6 +458,27 @@
             },
             "unsupportedClaimsPer100": null,
             "adjudicatedClaimCount": 0,
+            "precision": {
+              "precisionRate": 65.7,
+              "badClaimsPer100": 34.3,
+              "wilson95": [
+                19.4,
+                53.8
+              ],
+              "gradedInSample": 26,
+              "unresolvedCount": 14
+            },
+            "pooledRecall": {
+              "pooledUniverseCount": 79,
+              "recallRate": 41.8,
+              "wilson95": [
+                31.5,
+                52.8
+              ],
+              "f1": 51.1,
+              "foundCount": 33,
+              "estimatedRealNotInMonitor": 15
+            },
             "attributeFillRates": {
               "companyName": 1,
               "dealSubtype": 0.9949494949494949,
@@ -444,6 +528,27 @@
             },
             "unsupportedClaimsPer100": null,
             "adjudicatedClaimCount": 0,
+            "precision": {
+              "precisionRate": 68.2,
+              "badClaimsPer100": 31.8,
+              "wilson95": [
+                17.4,
+                47.3
+              ],
+              "gradedInSample": 33,
+              "unresolvedCount": 7
+            },
+            "pooledRecall": {
+              "pooledUniverseCount": 79,
+              "recallRate": 53.2,
+              "wilson95": [
+                42.3,
+                63.8
+              ],
+              "f1": 59.8,
+              "foundCount": 42,
+              "estimatedRealNotInMonitor": 16
+            },
             "attributeFillRates": {
               "companyName": 1,
               "dealSubtype": 0.9920382165605095,
@@ -493,6 +598,27 @@
             },
             "unsupportedClaimsPer100": null,
             "adjudicatedClaimCount": 0,
+            "precision": {
+              "precisionRate": 90.9,
+              "badClaimsPer100": 9.1,
+              "wilson95": [
+                2.1,
+                24.1
+              ],
+              "gradedInSample": 26,
+              "unresolvedCount": 13
+            },
+            "pooledRecall": {
+              "pooledUniverseCount": 79,
+              "recallRate": 39.2,
+              "wilson95": [
+                29.2,
+                50.3
+              ],
+              "f1": 54.8,
+              "foundCount": 31,
+              "estimatedRealNotInMonitor": 12
+            },
             "attributeFillRates": {
               "companyName": 1,
               "dealSubtype": 0.9892857142857143,
@@ -543,7 +669,7 @@
         "pricingVersion": "2026-11-v1",
         "estimatedUsdTotal": 191.26,
         "estimatedUsdPer24h": 88.27,
-        "estimatedUsdPerVerifiedEvent": null,
+        "estimatedUsdPerVerifiedEvent": 2.42,
         "inputTokens": 33580738,
         "outputTokens": 2203235,
         "cachedInputTokens": 32442442,
@@ -592,6 +718,9 @@
             "estimatedUsd": 1.8269
           }
         }
+      },
+      "precisionSummary": {
+        "generatedAt": "2026-12-17T17:39:36.484Z"
       }
     }
   ]

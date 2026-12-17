@@ -1,0 +1,322 @@
+{
+  "runId": "exec-departures-20261208-152256",
+  "eventTypeSlug": "exec-departures",
+  "generatedAt": "2026-12-17T17:34:42.799Z",
+  "perParticipant": [
+    {
+      "participantId": "anthropic_perigon_mcp",
+      "uniqueClaims": 34,
+      "gradedInSample": 29,
+      "unresolvedCount": 5,
+      "badClaimsPer100Weighted": 27.2,
+      "precisionRate": 72.8,
+      "sampleWilson95": [
+        14.7,
+        45.7
+      ],
+      "strata": [
+        {
+          "stratum": "matched",
+          "population": 13,
+          "graded": 10,
+          "bad": 2,
+          "unresolved": 3,
+          "badRate": 0.2,
+          "reasons": {
+            "unsupported:not_in_source": 2
+          }
+        },
+        {
+          "stratum": "unmatched",
+          "population": 21,
+          "graded": 19,
+          "bad": 6,
+          "unresolved": 2,
+          "badRate": 0.3157894736842105,
+          "reasons": {
+            "unsupported:stale": 1,
+            "unsupported:off_definition": 2,
+            "unsupported:not_in_source": 2,
+            "false:wrong_facts": 1
+          }
+        }
+      ],
+      "estimatedRealEventsNotInMonitorSet": 14,
+      "estimatedRealBreachesNotInMonitorSet": 14
+    },
+    {
+      "participantId": "anthropic_websearch",
+      "uniqueClaims": 38,
+      "gradedInSample": 26,
+      "unresolvedCount": 12,
+      "badClaimsPer100Weighted": 19.7,
+      "precisionRate": 80.3,
+      "sampleWilson95": [
+        8.5,
+        37.9
+      ],
+      "strata": [
+        {
+          "stratum": "matched",
+          "population": 20,
+          "graded": 14,
+          "bad": 0,
+          "unresolved": 6,
+          "badRate": 0,
+          "reasons": {}
+        },
+        {
+          "stratum": "unmatched",
+          "population": 18,
+          "graded": 12,
+          "bad": 5,
+          "unresolved": 6,
+          "badRate": 0.4166666666666667,
+          "reasons": {
+            "unsupported:stale": 1,
+            "unsupported:not_in_source": 1,
+            "unsupported:off_definition": 3
+          }
+        }
+      ],
+      "estimatedRealEventsNotInMonitorSet": 10,
+      "estimatedRealBreachesNotInMonitorSet": 10
+    },
+    {
+      "participantId": "gemini_grounded",
+      "uniqueClaims": 20,
+      "gradedInSample": 3,
+      "unresolvedCount": 17,
+      "badClaimsPer100Weighted": 27.5,
+      "precisionRate": 72.5,
+      "sampleWilson95": [
+        6.1,
+        79.2
+      ],
+      "strata": [
+        {
+          "stratum": "matched",
+          "population": 11,
+          "graded": 2,
+          "bad": 1,
+          "unresolved": 9,
+          "badRate": 0.5,
+          "reasons": {
+            "unsupported:not_in_source": 1
+          }
+        },
+        {
+          "stratum": "unmatched",
+          "population": 9,
+          "graded": 1,
+          "bad": 0,
+          "unresolved": 8,
+          "badRate": 0,
+          "reasons": {}
+        }
+      ],
+      "estimatedRealEventsNotInMonitorSet": 9,
+      "estimatedRealBreachesNotInMonitorSet": 9
+    },
+    {
+      "participantId": "openai_perigon_mcp",
+      "uniqueClaims": 31,
+      "gradedInSample": 31,
+      "unresolvedCount": 0,
+      "badClaimsPer100Weighted": 12.9,
+      "precisionRate": 87.1,
+      "sampleWilson95": [
+        5.1,
+        28.9
+      ],
+      "strata": [
+        {
+          "stratum": "matched",
+          "population": 14,
+          "graded": 14,
+          "bad": 0,
+          "unresolved": 0,
+          "badRate": 0,
+          "reasons": {}
+        },
+        {
+          "stratum": "unmatched",
+          "population": 17,
+          "graded": 17,
+          "bad": 4,
+          "unresolved": 0,
+          "badRate": 0.23529411764705882,
+          "reasons": {
+            "unsupported:not_in_source": 2,
+            "unsupported:stale": 1,
+            "unsupported:off_definition": 1
+          }
+        }
+      ],
+      "estimatedRealEventsNotInMonitorSet": 13,
+      "estimatedRealBreachesNotInMonitorSet": 13
+    },
+    {
+      "participantId": "openai_websearch",
+      "uniqueClaims": 39,
+      "gradedInSample": 30,
+      "unresolvedCount": 9,
+      "badClaimsPer100Weighted": 56.9,
+      "precisionRate": 43.1,
+      "sampleWilson95": [
+        39.2,
+        72.6
+      ],
+      "strata": [
+        {
+          "stratum": "matched",
+          "population": 18,
+          "graded": 14,
+          "bad": 5,
+          "unresolved": 4,
+          "badRate": 0.35714285714285715,
+          "reasons": {
+            "unsupported:not_in_source": 3,
+            "unsupported:off_definition": 1,
+            "unsupported:stale": 1
+          }
+        },
+        {
+          "stratum": "unmatched",
+          "population": 21,
+          "graded": 16,
+          "bad": 12,
+          "unresolved": 5,
+          "badRate": 0.75,
+          "reasons": {
+            "unsupported:not_in_source": 4,
+            "unsupported:stale": 7,
+            "unsupported:off_definition": 1
+          }
+        }
+      ],
+      "estimatedRealEventsNotInMonitorSet": 5,
+      "estimatedRealBreachesNotInMonitorSet": 5
+    },
+    {
+      "participantId": "perigon_monitor",
+      "uniqueClaims": 40,
+      "gradedInSample": 36,
+      "unresolvedCount": 4,
+      "badClaimsPer100Weighted": 19.4,
+      "precisionRate": 80.6,
+      "sampleWilson95": [
+        9.8,
+        35
+      ],
+      "strata": [
+        {
+          "stratum": "matched",
+          "population": 36,
+          "graded": 32,
+          "bad": 6,
+          "unresolved": 4,
+          "badRate": 0.1875,
+          "reasons": {
+            "unsupported:stale": 1,
+            "unsupported:off_definition": 3,
+            "unsupported:not_in_source": 2
+          }
+        },
+        {
+          "stratum": "unmatched",
+          "population": 4,
+          "graded": 4,
+          "bad": 1,
+          "unresolved": 0,
+          "badRate": 0.25,
+          "reasons": {
+            "unsupported:not_in_source": 1
+          }
+        }
+      ],
+      "estimatedRealEventsNotInMonitorSet": null,
+      "estimatedRealBreachesNotInMonitorSet": null
+    }
+  ],
+  "pooledRecall": [
+    {
+      "participantId": "anthropic_perigon_mcp",
+      "pooledUniverseCount": 49,
+      "foundCount": 23,
+      "recallRate": 46.9,
+      "wilson95": [
+        33.7,
+        60.6
+      ],
+      "f1": 57.1,
+      "precisionRate": 72.8,
+      "estimatedRealNotInMonitor": 14
+    },
+    {
+      "participantId": "anthropic_websearch",
+      "pooledUniverseCount": 49,
+      "foundCount": 32,
+      "recallRate": 65.3,
+      "wilson95": [
+        51.3,
+        77.1
+      ],
+      "f1": 72,
+      "precisionRate": 80.3,
+      "estimatedRealNotInMonitor": 10
+    },
+    {
+      "participantId": "gemini_grounded",
+      "pooledUniverseCount": 49,
+      "foundCount": 18,
+      "recallRate": 36.7,
+      "wilson95": [
+        24.7,
+        50.7
+      ],
+      "f1": 48.8,
+      "precisionRate": 72.5,
+      "estimatedRealNotInMonitor": 9
+    },
+    {
+      "participantId": "openai_perigon_mcp",
+      "pooledUniverseCount": 49,
+      "foundCount": 25,
+      "recallRate": 51,
+      "wilson95": [
+        37.5,
+        64.4
+      ],
+      "f1": 64.3,
+      "precisionRate": 87.1,
+      "estimatedRealNotInMonitor": 13
+    },
+    {
+      "participantId": "openai_websearch",
+      "pooledUniverseCount": 49,
+      "foundCount": 24,
+      "recallRate": 49,
+      "wilson95": [
+        35.6,
+        62.5
+      ],
+      "f1": 45.9,
+      "precisionRate": 43.1,
+      "estimatedRealNotInMonitor": 5
+    },
+    {
+      "participantId": "perigon_monitor",
+      "pooledUniverseCount": 49,
+      "foundCount": 34,
+      "recallRate": 69.4,
+      "wilson95": [
+        55.5,
+        80.5
+      ],
+      "f1": 74.6,
+      "precisionRate": 80.6,
+      "estimatedRealNotInMonitor": null
+    }
+  ]
+}

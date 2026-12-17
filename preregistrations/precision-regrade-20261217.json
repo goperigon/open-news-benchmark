@@ -1,0 +1,26 @@
+{
+  "kind": "precision-regrade",
+  "plannedStartUtc": "2026-12-17T00:00:00Z",
+  "commitment": "Results will be published regardless of outcome.",
+  "harnessGitSha": "686293d9c23c541bcd1908d2e2d86c8d1df92406",
+  "sampleSeed": 20261109,
+  "perStratum": 20,
+  "graderModels": {
+    "openai": "gpt-5.5-2026-04-23",
+    "anthropic": "claude-sonnet-5-5"
+  },
+  "runs": [
+    {
+      "slug": "exec-departures",
+      "runId": "exec-departures-20261208-152256",
+      "databaseSha256": "e31af766352eff0b77a69b61c7e1dd647406c33faddd16e4680e61bafc0f6ddd",
+      "script": "scripts/run-event-precision.sh exec-departures --run-id exec-departures-20261208-152256 --db data/exec-departures-20261208-152256.db"
+    },
+    {
+      "slug": "funding-rounds",
+      "runId": "funding-rounds-20261203-092617",
+      "databaseSha256": "ff9723ae3acf462a321e8fef94afc0dd67a2b126d9e9e04f5d13d1fdd44c18b6",
+      "script": "scripts/run-event-precision.sh funding-rounds --run-id funding-rounds-20261203-092617 --db data/funding-rounds-20261203-092617.db"
+    }
+  ]
+}
