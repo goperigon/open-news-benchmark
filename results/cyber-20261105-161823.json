@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 1,
+  "benchmarkProductVersion": "v1",
+  "generatedAt": "2026-12-17T16:52:07.985Z",
+  "harnessGitSha": "c6a0fe8",
+  "region": "us-east",
+  "suites": [
+    {
+      "id": "cyber-breach",
+      "runId": "cyber-20261105-161823",
+      "windowStart": "2026-11-05T22:18:23.607Z",
+      "windowEnd": "2026-11-07T02:19:10.714Z",
+      "panelHash": "b53edf7f30c913cf69b1ff5b8904a5694ed631f6bd41f74cdfcdd7cf624b6a29",
+      "configHash": "cff77afafacc68403aa5e6cbbb694c4ec05a6638b4e76d007500a0ca33dd384d",
+      "discoveryPollIntervalMs": 900000,
+      "trackingWindowMs": 14400000,
+      "targetIncidentCount": 100,
+      "scoredIncidentCount": 100,
+      "collectionStoppedAt": "2026-11-06T22:19:10.705Z",
+      "collectionStopReason": "target_reached",
+      "costControls": {
+        "mcpMaxToolCallsPerPoll": 5,
+        "mcpMaxToolResultChars": 20000,
+        "mcpMaxPollMs": 120000,
+        "mcpMaxTokenPressurePerPoll": 400000,
+        "anthropicWebSearchMaxUses": 5,
+        "anthropicMaxOutputTokens": 2048,
+        "webSearchMaxUsesHint": 5
+      },
+      "inRunIncidentCount": 75,
+      "preRunIncidentCount": 25,
+      "firstFoundPairs": [
+        {
+          "providerA": "perigon_monitor",
+          "providerB": "google_news_rss",
+          "aFirstShare": 0,
+          "medianLeadMinutesWhenAFirst": null,
+          "comparable": 3
+        },
+        {
+          "providerA": "perigon_monitor",
+          "providerB": "openai_websearch",
+          "aFirstShare": 0.5833333333333334,
+          "medianLeadMinutesWhenAFirst": 120.00036666666666,
+          "comparable": 12
+        },
+        {
+          "providerA": "perigon_monitor",
+          "providerB": "openai_perigon_mcp",
+          "aFirstShare": 0.4,
+          "medianLeadMinutesWhenAFirst": 60.00018333333333,
+          "comparable": 25
+        },
+        {
+          "providerA": "perigon_monitor",
+          "providerB": "anthropic_websearch",
+          "aFirstShare": 0.3076923076923077,
+          "medianLeadMinutesWhenAFirst": 60.00026666666667,
+          "comparable": 13
+        },
+        {
+          "providerA": "perigon_monitor",
+          "providerB": "anthropic_perigon_mcp",
+          "aFirstShare": 0.5,
+          "medianLeadMinutesWhenAFirst": 60.00018333333333,
+          "comparable": 29
+        },
+        {
+          "providerA": "perigon_monitor",
+          "providerB": "gemini_grounded",
+          "aFirstShare": 0.4375,
+          "medianLeadMinutesWhenAFirst": 60.00018333333333,
+          "comparable": 16
+        },
+        {
+          "providerA": "google_news_rss",
+          "providerB": "openai_websearch",
+          "aFirstShare": 0.75,
+          "medianLeadMinutesWhenAFirst": 225.00068333333334,
+          "comparable": 2
+        },
+        {
+          "providerA": "google_news_rss",
+          "providerB": "openai_perigon_mcp",
+          "aFirstShare": 0.6666666666666666,
+          "medianLeadMinutesWhenAFirst": 105.00031666666666,
+          "comparable": 3
+        },
+        {
+          "providerA": "google_news_rss",
+          "providerB": "anthropic_websearch",
+          "aFirstShare": 0.5,
+          "medianLeadMinutesWhenAFirst": 30.000083333333333,
+          "comparable": 3
+        },
+        {
+          "providerA": "google_news_rss",
+          "providerB": "anthropic_perigon_mcp",
+          "aFirstShare": 0.3333333333333333,
+          "medianLeadMinutesWhenAFirst": 105.00031666666666,
+          "comparable": 3
+        },
+        {
+          "providerA": "google_news_rss",
+          "providerB": "gemini_grounded",
+          "aFirstShare": 0.5,
+          "medianLeadMinutesWhenAFirst": 45.00013333333333,
+          "comparable": 2
+        },
+        {
+          "providerA": "openai_websearch",
+          "providerB": "openai_perigon_mcp",
+          "aFirstShare": 0.20833333333333334,
+          "medianLeadMinutesWhenAFirst": 1035.0033166666667,
+          "comparable": 12
+        },
+        {
+          "providerA": "openai_websearch",
+          "providerB": "anthropic_websearch",
+          "aFirstShare": 0.25,
+          "medianLeadMinutesWhenAFirst": 30.000083333333333,
+          "comparable": 8
+        },
+        {
+          "providerA": "openai_websearch",
+          "providerB": "anthropic_perigon_mcp",
+          "aFirstShare": 0.09090909090909091,
+          "medianLeadMinutesWhenAFirst": 1050.0033833333334,
+          "comparable": 11
+        },
+        {
+          "providerA": "openai_websearch",
+          "providerB": "gemini_grounded",
+          "aFirstShare": 1,
+          "medianLeadMinutesWhenAFirst": 165.00055,
+          "comparable": 6
+        },
+        {
+          "providerA": "openai_perigon_mcp",
+          "providerB": "anthropic_websearch",
+          "aFirstShare": 0.75,
+          "medianLeadMinutesWhenAFirst": 30.0001,
+          "comparable": 10
+        },
+        {
+          "providerA": "openai_perigon_mcp",
+          "providerB": "anthropic_perigon_mcp",
+          "aFirstShare": 0.4090909090909091,
+          "medianLeadMinutesWhenAFirst": 15.000066666666667,
+          "comparable": 22
+        },
+        {
+          "providerA": "openai_perigon_mcp",
+          "providerB": "gemini_grounded",
+          "aFirstShare": 0.6666666666666666,
+          "medianLeadMinutesWhenAFirst": 120.00035,
+          "comparable": 12
+        },
+        {
+          "providerA": "anthropic_websearch",
+          "providerB": "anthropic_perigon_mcp",
+          "aFirstShare": 0.18181818181818182,
+          "medianLeadMinutesWhenAFirst": 105.00031666666666,
+          "comparable": 11
+        },
+        {
+          "providerA": "anthropic_websearch",
+          "providerB": "gemini_grounded",
+          "aFirstShare": 0.6875,
+          "medianLeadMinutesWhenAFirst": 330.00101666666666,
+          "comparable": 8
+        },
+        {
+          "providerA": "anthropic_perigon_mcp",
+          "providerB": "gemini_grounded",
+          "aFirstShare": 0.6538461538461539,
+          "medianLeadMinutesWhenAFirst": 90.00028333333333,
+          "comparable": 13
+        }
+      ],
+      "providers": [
+        {
+          "id": "perigon_monitor",
+          "displayName": "Perigon Monitor (benchmark config)",
+          "status": "ran",
+          "timingResolutionMs": 900000,
+          "metrics": {
+            "incidentCount": 100,
+            "coveredWithin": {
+              "m15": 0.08,
+              "m60": 0.52,
+              "m240": 0.75
+            },
+            "medianTimeToFindMs": 2231638,
+            "neverFoundShare": 0,
+            "enrichment": {
+              "orgNamesRate": 1,
+              "peopleAffectedRate": 0.35690968443960824,
+              "dataTypesRate": 0.8030467899891186
+            },
+            "unsupportedClaimsPer100": null,
+            "adjudicatedClaimCount": 0
+          },
+          "inRunMetrics": {
+            "incidentCount": 75,
+            "coveredWithin": {
+              "m15": 0.10666666666666667,
+              "m60": 0.6933333333333334,
+              "m240": 0.9333333333333333
+            },
+            "medianTimeToFindMs": 2093770,
+            "neverFoundShare": 0,
+            "enrichment": {
+              "orgNamesRate": 1,
+              "peopleAffectedRate": 0.35690968443960824,
+              "dataTypesRate": 0.8030467899891186
+            },
+            "unsupportedClaimsPer100": null,
+            "adjudicatedClaimCount": 0
+          }
+        },
+        {
+          "id": "google_news_rss",
+          "displayName": "Google News RSS (event baseline query)",
+          "status": "ran",
+          "timingResolutionMs": 900000,
+          "metrics": {
+            "incidentCount": 100,
+            "coveredWithin": {
+              "m15": 0.03,
+              "m60": 0.03,
+              "m240": 0.03
+            },
+            "medianTimeToFindMs": 0,
+            "neverFoundShare": 0.94,
+            "enrichment": {
+              "orgNamesRate": 0,
+              "peopleAffectedRate": 0,
+              "dataTypesRate": 0
+            },
+            "unsupportedClaimsPer100": null,
+            "adjudicatedClaimCount": 0
+          },
+          "inRunMetrics": {
+            "incidentCount": 75,
+            "coveredWithin": {
+              "m15": 0.04,
+              "m60": 0.04,
+              "m240": 0.04
+            },
+            "medianTimeToFindMs": 0,
+            "neverFoundShare": 0.92,
+            "enrichment": {
+              "orgNamesRate": 0,
+              "peopleAffectedRate": 0,
+              "dataTypesRate": 0
+            },
+            "unsupportedClaimsPer100": null,
+            "adjudicatedClaimCount": 0
+          }
+        },
+        {
+          "id": "openai_websearch",
+          "displayName": "OpenAI (general-purpose LLM + web search)",
+          "status": "ran",
+          "timingResolutionMs": 900000,
+          "metrics": {
+            "incidentCount": 100,
+            "coveredWithin": {
+              "m15": 0.05,
+              "m60": 0.05,
+              "m240": 0.12
+            },
+            "medianTimeToFindMs": 5303766,
+            "neverFoundShare": 0.76,
+            "enrichment": {
+              "orgNamesRate": 1,
+              "peopleAffectedRate": 0.1246684350132626,
+              "dataTypesRate": 0.8037135278514589
+            },
+            "unsupportedClaimsPer100": null,
+            "adjudicatedClaimCount": 0
+          },
+          "inRunMetrics": {
+            "incidentCount": 75,
+            "coveredWithin": {
+              "m15": 0.06666666666666667,
+              "m60": 0.06666666666666667,
+              "m240": 0.16
+            },
+            "medianTimeToFindMs": 5303766,
+            "neverFoundShare": 0.7466666666666666,
+            "enrichment": {
+              "orgNamesRate": 1,
+              "peopleAffectedRate": 0.1246684350132626,
+              "dataTypesRate": 0.8037135278514589
+            },
+            "unsupportedClaimsPer100": null,
+            "adjudicatedClaimCount": 0
+          }
+        },
+        {
+          "id": "openai_perigon_mcp",
+          "displayName": "OpenAI ChatGPT + Perigon MCP",
+          "status": "ran",
+          "timingResolutionMs": 900000,
+          "metrics": {
+            "incidentCount": 100,
+            "coveredWithin": {
+              "m15": 0.11,
+              "m60": 0.19,
+              "m240": 0.25
+            },
+            "medianTimeToFindMs": 1246855,
+            "neverFoundShare": 0.69,
+            "enrichment": {
+              "orgNamesRate": 1,
+              "peopleAffectedRate": 0.1971326164874552,
+              "dataTypesRate": 0.9480286738351255
+            },
+            "unsupportedClaimsPer100": null,
+            "adjudicatedClaimCount": 0
+          },
+          "inRunMetrics": {
+            "incidentCount": 75,
+            "coveredWithin": {
+              "m15": 0.14666666666666667,
+              "m60": 0.25333333333333335,
+              "m240": 0.3333333333333333
+            },
+            "medianTimeToFindMs": 1246855,
+            "neverFoundShare": 0.6266666666666667,
+            "enrichment": {
+              "orgNamesRate": 1,
+              "peopleAffectedRate": 0.1971326164874552,
+              "dataTypesRate": 0.9480286738351255
+            },
+            "unsupportedClaimsPer100": null,
+            "adjudicatedClaimCount": 0
+          }
+        },
+        {
+          "id": "anthropic_websearch",
+          "displayName": "Anthropic Claude (general-purpose LLM + web search)",
+          "status": "ran",
+          "timingResolutionMs": 900000,
+          "metrics": {
+            "incidentCount": 100,
+            "coveredWithin": {
+              "m15": 0.09,
+              "m60": 0.1,
+              "m240": 0.13
+            },
+            "medianTimeToFindMs": 0,
+            "neverFoundShare": 0.77,
+            "enrichment": {
+              "orgNamesRate": 1,
+              "peopleAffectedRate": 0.07317073170731707,
+              "dataTypesRate": 0.975609756097561
+            },
+            "unsupportedClaimsPer100": null,
+            "adjudicatedClaimCount": 0
+          },
+          "inRunMetrics": {
+            "incidentCount": 75,
+            "coveredWithin": {
+              "m15": 0.12,
+              "m60": 0.13333333333333333,
+              "m240": 0.17333333333333334
+            },
+            "medianTimeToFindMs": 0,
+            "neverFoundShare": 0.7333333333333334,
+            "enrichment": {
+              "orgNamesRate": 1,
+              "peopleAffectedRate": 0.07317073170731707,
+              "dataTypesRate": 0.975609756097561
+            },
+            "unsupportedClaimsPer100": null,
+            "adjudicatedClaimCount": 0
+          }
+        },
+        {
+          "id": "anthropic_perigon_mcp",
+          "displayName": "Anthropic Claude + Perigon MCP",
+          "status": "ran",
+          "timingResolutionMs": 900000,
+          "metrics": {
+            "incidentCount": 100,
+            "coveredWithin": {
+              "m15": 0.11,
+              "m60": 0.2,
+              "m240": 0.29
+            },
+            "medianTimeToFindMs": 1651890,
+            "neverFoundShare": 0.61,
+            "enrichment": {
+              "orgNamesRate": 0,
+              "peopleAffectedRate": 0,
+              "dataTypesRate": 0
+            },
+            "unsupportedClaimsPer100": null,
+            "adjudicatedClaimCount": 0
+          },
+          "inRunMetrics": {
+            "incidentCount": 75,
+            "coveredWithin": {
+              "m15": 0.14666666666666667,
+              "m60": 0.26666666666666666,
+              "m240": 0.37333333333333335
+            },
+            "medianTimeToFindMs": 1651890,
+            "neverFoundShare": 0.5466666666666666,
+            "enrichment": {
+              "orgNamesRate": 0,
+              "peopleAffectedRate": 0,
+              "dataTypesRate": 0
+            },
+            "unsupportedClaimsPer100": null,
+            "adjudicatedClaimCount": 0
+          }
+        },
+        {
+          "id": "gemini_grounded",
+          "displayName": "Google Gemini (general-purpose LLM + search grounding)",
+          "status": "ran",
+          "timingResolutionMs": 900000,
+          "metrics": {
+            "incidentCount": 100,
+            "coveredWithin": {
+              "m15": 0.09,
+              "m60": 0.11,
+              "m240": 0.16
+            },
+            "medianTimeToFindMs": 0,
+            "neverFoundShare": 0.69,
+            "enrichment": {
+              "orgNamesRate": 0.9773584905660377,
+              "peopleAffectedRate": 0.17358490566037735,
+              "dataTypesRate": 0.7056603773584905
+            },
+            "unsupportedClaimsPer100": null,
+            "adjudicatedClaimCount": 0
+          },
+          "inRunMetrics": {
+            "incidentCount": 75,
+            "coveredWithin": {
+              "m15": 0.12,
+              "m60": 0.14666666666666667,
+              "m240": 0.21333333333333335
+            },
+            "medianTimeToFindMs": 0,
+            "neverFoundShare": 0.6533333333333333,
+            "enrichment": {
+              "orgNamesRate": 0.9773584905660377,
+              "peopleAffectedRate": 0.17358490566037735,
+              "dataTypesRate": 0.7056603773584905
+            },
+            "unsupportedClaimsPer100": null,
+            "adjudicatedClaimCount": 0
+          }
+        }
+      ],
+      "comparisonCard": "The monitor defined 100 cybersecurity breaches. Google News RSS (event baseline query) caught 6%. OpenAI (general-purpose LLM + web search) caught 24%. OpenAI ChatGPT + Perigon MCP caught 31%. Anthropic Claude (general-purpose LLM + web search) caught 23%. Anthropic Claude + Perigon MCP caught 39%. Google Gemini (general-purpose LLM + search grounding) caught 31%. Perigon Monitors found 94 more than Google News RSS (event baseline query), which caught 6 of 100. Perigon Monitors found 76 more than OpenAI (general-purpose LLM + web search), which caught 24 of 100. Perigon Monitors found 69 more than OpenAI ChatGPT + Perigon MCP, which caught 31 of 100. Perigon Monitors found 77 more than Anthropic Claude (general-purpose LLM + web search), which caught 23 of 100. Perigon Monitors found 61 more than Anthropic Claude + Perigon MCP, which caught 39 of 100. Perigon Monitors found 69 more than Google Gemini (general-purpose LLM + search grounding), which caught 31 of 100.",
+      "differential": "Perigon Monitors found 94 more than Google News RSS (event baseline query), which caught 6 of 100. Perigon Monitors found 76 more than OpenAI (general-purpose LLM + web search), which caught 24 of 100. Perigon Monitors found 69 more than OpenAI ChatGPT + Perigon MCP, which caught 31 of 100. Perigon Monitors found 77 more than Anthropic Claude (general-purpose LLM + web search), which caught 23 of 100. Perigon Monitors found 61 more than Anthropic Claude + Perigon MCP, which caught 39 of 100. Perigon Monitors found 69 more than Google Gemini (general-purpose LLM + search grounding), which caught 31 of 100."
+    }
+  ]
+}

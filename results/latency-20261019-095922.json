@@ -1,0 +1,1491 @@
+{
+  "schemaVersion": 1,
+  "benchmarkProductVersion": "v1",
+  "generatedAt": "2026-12-17T16:52:06.548Z",
+  "harnessGitSha": "57e4801",
+  "region": "us-east",
+  "suites": [
+    {
+      "id": "latency",
+      "runId": "latency-20261019-095922",
+      "windowStart": "2026-10-19T14:59:23.020Z",
+      "windowEnd": "2026-10-19T19:19:30.047Z",
+      "panelHash": "e6142ba3a9a2906fe796d6b4f919a21c8561ffc964a84f8c9ffe206f961f2032",
+      "configHash": "dc4adb562fcf0d76c30908de3bc786124579aae04cd3d420df12b9c6b97f4816",
+      "groundTruthPollIntervalMs": 30000,
+      "providerProbeIntervalMs": 60000,
+      "equalIndexWindowMs": 3600000,
+      "coverageWindowMs": 7200000,
+      "providers": [
+        {
+          "id": "perigon",
+          "displayName": "Perigon",
+          "status": "ran",
+          "declaredTier": "real-time",
+          "timingResolutionMs": 60000,
+          "metrics": {
+            "articleCount": 1000,
+            "foundWithinMinutes": {
+              "m5": 0.361,
+              "m15": 0.613,
+              "m60": 0.662
+            },
+            "medianTimeToIndexMs": 270725,
+            "p90TimeToIndexMs": 810069,
+            "neverFoundShare": 0.338,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0.083
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.361
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.613
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.65
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.662
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.662
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.662
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.662
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.662
+              }
+            ],
+            "medianApiResponseMs": 234,
+            "matchMethodShares": {
+              "url": 0.7900302114803626,
+              "canonical": 0.04984894259818731,
+              "slug": 0.1510574018126888,
+              "title": 0.0075528700906344415,
+              "fuzzy_title": 0.0015105740181268882
+            }
+          },
+          "coverageMetrics": {
+            "articleCount": 1000,
+            "foundWithinMinutes": {
+              "m5": 0.361,
+              "m15": 0.613,
+              "m60": 0.662
+            },
+            "medianTimeToIndexMs": 271086.5,
+            "p90TimeToIndexMs": 840751,
+            "neverFoundShare": 0.328,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0.083
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.361
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.613
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.65
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.662
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.672
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.672
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.672
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.672
+              }
+            ],
+            "medianApiResponseMs": 234
+          }
+        },
+        {
+          "id": "google_news_rss",
+          "displayName": "Google News RSS (reference baseline)",
+          "status": "ran",
+          "declaredTier": "public-rss",
+          "timingResolutionMs": 60000,
+          "metrics": {
+            "articleCount": 1000,
+            "foundWithinMinutes": {
+              "m5": 0.312,
+              "m15": 0.461,
+              "m60": 0.528
+            },
+            "medianTimeToIndexMs": 211781,
+            "p90TimeToIndexMs": 1170931,
+            "neverFoundShare": 0.472,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0.066
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.312
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.461
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.499
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.528
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.528
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.528
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.528
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.528
+              }
+            ],
+            "medianApiResponseMs": 101,
+            "matchMethodShares": {
+              "url": 0,
+              "canonical": 0,
+              "slug": 0,
+              "title": 0.946969696969697,
+              "fuzzy_title": 0.05303030303030303
+            }
+          },
+          "coverageMetrics": {
+            "articleCount": 1000,
+            "foundWithinMinutes": {
+              "m5": 0.312,
+              "m15": 0.461,
+              "m60": 0.528
+            },
+            "medianTimeToIndexMs": 211781,
+            "p90TimeToIndexMs": 1170931,
+            "neverFoundShare": 0.472,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0.066
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.312
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.461
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.499
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.528
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.528
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.528
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.528
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.528
+              }
+            ],
+            "medianApiResponseMs": 101
+          }
+        },
+        {
+          "id": "newscatcher",
+          "displayName": "NewsCatcher",
+          "status": "skipped_missing_key",
+          "declaredTier": "",
+          "timingResolutionMs": 60000
+        },
+        {
+          "id": "eventregistry",
+          "displayName": "NewsAPI.ai / Event Registry",
+          "status": "skipped_missing_key",
+          "declaredTier": "",
+          "timingResolutionMs": 60000
+        },
+        {
+          "id": "webz",
+          "displayName": "Webz.io",
+          "status": "skipped_missing_key",
+          "declaredTier": "",
+          "timingResolutionMs": 60000
+        },
+        {
+          "id": "newsdata",
+          "displayName": "NewsData.io",
+          "status": "skipped_missing_key",
+          "declaredTier": "",
+          "timingResolutionMs": 60000
+        },
+        {
+          "id": "newsapi_org",
+          "displayName": "NewsAPI.org",
+          "status": "skipped_missing_key",
+          "declaredTier": "",
+          "timingResolutionMs": 60000
+        },
+        {
+          "id": "gnews",
+          "displayName": "GNews",
+          "status": "skipped_missing_key",
+          "declaredTier": "",
+          "timingResolutionMs": 60000
+        }
+      ],
+      "firstFoundPairs": [
+        {
+          "providerA": "perigon",
+          "providerB": "google_news_rss",
+          "aFirstShare": 0.3581267217630854,
+          "medianLeadMinutesWhenAFirst": 5.003166666666667
+        }
+      ],
+      "breakdowns": [
+        {
+          "dimension": "sourceType",
+          "value": "perigon:business",
+          "metrics": {
+            "articleCount": 476,
+            "foundWithinMinutes": {
+              "m5": 0.38445378151260506,
+              "m15": 0.6764705882352942,
+              "m60": 0.7058823529411765
+            },
+            "medianTimeToIndexMs": 270777,
+            "p90TimeToIndexMs": 690989,
+            "neverFoundShare": 0.29411764705882354,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0.058823529411764705
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.38445378151260506
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.6764705882352942
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.6995798319327731
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.7058823529411765
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.7058823529411765
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.7058823529411765
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.7058823529411765
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.7058823529411765
+              }
+            ],
+            "medianApiResponseMs": 234
+          }
+        },
+        {
+          "dimension": "sourceType",
+          "value": "google_news_rss:business",
+          "metrics": {
+            "articleCount": 476,
+            "foundWithinMinutes": {
+              "m5": 0.35294117647058826,
+              "m15": 0.5462184873949579,
+              "m60": 0.6512605042016807
+            },
+            "medianTimeToIndexMs": 240801,
+            "p90TimeToIndexMs": 1230334,
+            "neverFoundShare": 0.3487394957983193,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0.0819327731092437
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.35294117647058826
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.5462184873949579
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.6134453781512605
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.6512605042016807
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.6512605042016807
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.6512605042016807
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.6512605042016807
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.6512605042016807
+              }
+            ],
+            "medianApiResponseMs": 101
+          }
+        },
+        {
+          "dimension": "sourceType",
+          "value": "perigon:regional",
+          "metrics": {
+            "articleCount": 151,
+            "foundWithinMinutes": {
+              "m5": 0.17880794701986755,
+              "m15": 0.33774834437086093,
+              "m60": 0.4105960264900662
+            },
+            "medianTimeToIndexMs": 362099,
+            "p90TimeToIndexMs": 1053788,
+            "neverFoundShare": 0.5894039735099338,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.17880794701986755
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.33774834437086093
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.4105960264900662
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.4105960264900662
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.4105960264900662
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.4105960264900662
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.4105960264900662
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.4105960264900662
+              }
+            ],
+            "medianApiResponseMs": 234
+          }
+        },
+        {
+          "dimension": "sourceType",
+          "value": "google_news_rss:regional",
+          "metrics": {
+            "articleCount": 151,
+            "foundWithinMinutes": {
+              "m5": 0.44370860927152317,
+              "m15": 0.5562913907284768,
+              "m60": 0.5761589403973509
+            },
+            "medianTimeToIndexMs": 150543,
+            "p90TimeToIndexMs": 512334,
+            "neverFoundShare": 0.423841059602649,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0.12582781456953643
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.44370860927152317
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.5562913907284768
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.5695364238410596
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.5761589403973509
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.5761589403973509
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.5761589403973509
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.5761589403973509
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.5761589403973509
+              }
+            ],
+            "medianApiResponseMs": 101
+          }
+        },
+        {
+          "dimension": "sourceType",
+          "value": "perigon:non_english",
+          "metrics": {
+            "articleCount": 300,
+            "foundWithinMinutes": {
+              "m5": 0.42,
+              "m15": 0.6633333333333333,
+              "m60": 0.7333333333333333
+            },
+            "medianTimeToIndexMs": 241648.5,
+            "p90TimeToIndexMs": 842213,
+            "neverFoundShare": 0.26666666666666666,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0.16
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.42
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.6633333333333333
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.7033333333333334
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.7333333333333333
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.7333333333333333
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.7333333333333333
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.7333333333333333
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.7333333333333333
+              }
+            ],
+            "medianApiResponseMs": 234
+          }
+        },
+        {
+          "dimension": "sourceType",
+          "value": "google_news_rss:non_english",
+          "metrics": {
+            "articleCount": 300,
+            "foundWithinMinutes": {
+              "m5": 0.13666666666666666,
+              "m15": 0.25666666666666665,
+              "m60": 0.2966666666666667
+            },
+            "medianTimeToIndexMs": 360368,
+            "p90TimeToIndexMs": 1984867,
+            "neverFoundShare": 0.7033333333333334,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0.02
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.13666666666666666
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.25666666666666665
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.26666666666666666
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.2966666666666667
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.2966666666666667
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.2966666666666667
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.2966666666666667
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.2966666666666667
+              }
+            ],
+            "medianApiResponseMs": 101
+          }
+        },
+        {
+          "dimension": "sourceType",
+          "value": "perigon:press_release_wire",
+          "metrics": {
+            "articleCount": 53,
+            "foundWithinMinutes": {
+              "m5": 0.20754716981132076,
+              "m15": 0.4528301886792453,
+              "m60": 0.5094339622641509
+            },
+            "medianTimeToIndexMs": 360239,
+            "p90TimeToIndexMs": 930104,
+            "neverFoundShare": 0.49056603773584906,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.20754716981132076
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.4528301886792453
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.5094339622641509
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.5094339622641509
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.5094339622641509
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.5094339622641509
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.5094339622641509
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.5094339622641509
+              }
+            ],
+            "medianApiResponseMs": 234
+          }
+        },
+        {
+          "dimension": "sourceType",
+          "value": "google_news_rss:press_release_wire",
+          "metrics": {
+            "articleCount": 53,
+            "foundWithinMinutes": {
+              "m5": 0.6792452830188679,
+              "m15": 0.7547169811320755,
+              "m60": 0.7924528301886793
+            },
+            "medianTimeToIndexMs": 180165.5,
+            "p90TimeToIndexMs": 420131,
+            "neverFoundShare": 0.20754716981132076,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0.03773584905660377
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.6792452830188679
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.7547169811320755
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.7735849056603774
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.7924528301886793
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.7924528301886793
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.7924528301886793
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.7924528301886793
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.7924528301886793
+              }
+            ],
+            "medianApiResponseMs": 101
+          }
+        },
+        {
+          "dimension": "sourceType",
+          "value": "perigon:wire",
+          "metrics": {
+            "articleCount": 20,
+            "foundWithinMinutes": {
+              "m5": 0.7,
+              "m15": 0.85,
+              "m60": 0.85
+            },
+            "medianTimeToIndexMs": 63171,
+            "p90TimeToIndexMs": 419947,
+            "neverFoundShare": 0.15,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0.35
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.7
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.85
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.85
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.85
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.85
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.85
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.85
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.85
+              }
+            ],
+            "medianApiResponseMs": 234
+          }
+        },
+        {
+          "dimension": "sourceType",
+          "value": "google_news_rss:wire",
+          "metrics": {
+            "articleCount": 20,
+            "foundWithinMinutes": {
+              "m5": 0,
+              "m15": 0,
+              "m60": 0
+            },
+            "medianTimeToIndexMs": null,
+            "p90TimeToIndexMs": null,
+            "neverFoundShare": 1,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0
+              }
+            ],
+            "medianApiResponseMs": 101
+          }
+        },
+        {
+          "dimension": "language",
+          "value": "perigon:en",
+          "metrics": {
+            "articleCount": 831,
+            "foundWithinMinutes": {
+              "m5": 0.3020457280385078,
+              "m15": 0.5752105896510229,
+              "m60": 0.6197352587244284
+            },
+            "medianTimeToIndexMs": 300732,
+            "p90TimeToIndexMs": 810697,
+            "neverFoundShare": 0.3802647412755716,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0.03730445246690734
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.3020457280385078
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.5752105896510229
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.6125150421179302
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.6197352587244284
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.6197352587244284
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.6197352587244284
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.6197352587244284
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.6197352587244284
+              }
+            ],
+            "medianApiResponseMs": 234
+          }
+        },
+        {
+          "dimension": "language",
+          "value": "google_news_rss:en",
+          "metrics": {
+            "articleCount": 831,
+            "foundWithinMinutes": {
+              "m5": 0.37063778580024065,
+              "m15": 0.5499398315282792,
+              "m60": 0.6305655836341757
+            },
+            "medianTimeToIndexMs": 213527.5,
+            "p90TimeToIndexMs": 1170931,
+            "neverFoundShare": 0.3694344163658243,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0.07821901323706378
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.37063778580024065
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.5499398315282792
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.5956678700361011
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.6305655836341757
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.6305655836341757
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.6305655836341757
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.6305655836341757
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.6305655836341757
+              }
+            ],
+            "medianApiResponseMs": 101
+          }
+        },
+        {
+          "dimension": "language",
+          "value": "perigon:de",
+          "metrics": {
+            "articleCount": 37,
+            "foundWithinMinutes": {
+              "m5": 0.2702702702702703,
+              "m15": 0.6756756756756757,
+              "m60": 0.8648648648648649
+            },
+            "medianTimeToIndexMs": 452600.5,
+            "p90TimeToIndexMs": 1412382,
+            "neverFoundShare": 0.13513513513513514,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0.08108108108108109
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.2702702702702703
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.6756756756756757
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.7837837837837838
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.8648648648648649
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.8648648648648649
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.8648648648648649
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.8648648648648649
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.8648648648648649
+              }
+            ],
+            "medianApiResponseMs": 234
+          }
+        },
+        {
+          "dimension": "language",
+          "value": "google_news_rss:de",
+          "metrics": {
+            "articleCount": 37,
+            "foundWithinMinutes": {
+              "m5": 0,
+              "m15": 0,
+              "m60": 0
+            },
+            "medianTimeToIndexMs": null,
+            "p90TimeToIndexMs": null,
+            "neverFoundShare": 1,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0
+              }
+            ],
+            "medianApiResponseMs": 101
+          }
+        },
+        {
+          "dimension": "language",
+          "value": "perigon:fr",
+          "metrics": {
+            "articleCount": 89,
+            "foundWithinMinutes": {
+              "m5": 0.7752808988764045,
+              "m15": 0.8314606741573034,
+              "m60": 0.8876404494382022
+            },
+            "medianTimeToIndexMs": 61412,
+            "p90TimeToIndexMs": 600250,
+            "neverFoundShare": 0.11235955056179775,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0.34831460674157305
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.7752808988764045
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.8314606741573034
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.8539325842696629
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.8876404494382022
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.8876404494382022
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.8876404494382022
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.8876404494382022
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.8876404494382022
+              }
+            ],
+            "medianApiResponseMs": 234
+          }
+        },
+        {
+          "dimension": "language",
+          "value": "google_news_rss:fr",
+          "metrics": {
+            "articleCount": 89,
+            "foundWithinMinutes": {
+              "m5": 0.0449438202247191,
+              "m15": 0.0449438202247191,
+              "m60": 0.0449438202247191
+            },
+            "medianTimeToIndexMs": 61690.5,
+            "p90TimeToIndexMs": 180708,
+            "neverFoundShare": 0.9550561797752809,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0.011235955056179775
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.0449438202247191
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.0449438202247191
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.0449438202247191
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.0449438202247191
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.0449438202247191
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.0449438202247191
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.0449438202247191
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.0449438202247191
+              }
+            ],
+            "medianApiResponseMs": 101
+          }
+        },
+        {
+          "dimension": "language",
+          "value": "perigon:es",
+          "metrics": {
+            "articleCount": 17,
+            "foundWithinMinutes": {
+              "m5": 0.8823529411764706,
+              "m15": 0.8823529411764706,
+              "m60": 0.8823529411764706
+            },
+            "medianTimeToIndexMs": 32936,
+            "p90TimeToIndexMs": 212883,
+            "neverFoundShare": 0.11764705882352941,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0.5882352941176471
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.8823529411764706
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.8823529411764706
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.8823529411764706
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.8823529411764706
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.8823529411764706
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.8823529411764706
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.8823529411764706
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.8823529411764706
+              }
+            ],
+            "medianApiResponseMs": 234
+          }
+        },
+        {
+          "dimension": "language",
+          "value": "google_news_rss:es",
+          "metrics": {
+            "articleCount": 17,
+            "foundWithinMinutes": {
+              "m5": 0,
+              "m15": 0,
+              "m60": 0
+            },
+            "medianTimeToIndexMs": null,
+            "p90TimeToIndexMs": null,
+            "neverFoundShare": 1,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0
+              }
+            ],
+            "medianApiResponseMs": 101
+          }
+        },
+        {
+          "dimension": "language",
+          "value": "perigon:it",
+          "metrics": {
+            "articleCount": 24,
+            "foundWithinMinutes": {
+              "m5": 0.625,
+              "m15": 0.7916666666666666,
+              "m60": 0.7916666666666666
+            },
+            "medianTimeToIndexMs": 63171,
+            "p90TimeToIndexMs": 419947,
+            "neverFoundShare": 0.20833333333333334,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0.3333333333333333
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.625
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0.7916666666666666
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0.7916666666666666
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0.7916666666666666
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0.7916666666666666
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0.7916666666666666
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0.7916666666666666
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0.7916666666666666
+              }
+            ],
+            "medianApiResponseMs": 234
+          }
+        },
+        {
+          "dimension": "language",
+          "value": "google_news_rss:it",
+          "metrics": {
+            "articleCount": 24,
+            "foundWithinMinutes": {
+              "m5": 0,
+              "m15": 0,
+              "m60": 0
+            },
+            "medianTimeToIndexMs": null,
+            "p90TimeToIndexMs": null,
+            "neverFoundShare": 1,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0
+              }
+            ],
+            "medianApiResponseMs": 101
+          }
+        },
+        {
+          "dimension": "language",
+          "value": "perigon:ja",
+          "metrics": {
+            "articleCount": 2,
+            "foundWithinMinutes": {
+              "m5": 0.5,
+              "m15": 1,
+              "m60": 1
+            },
+            "medianTimeToIndexMs": 334475,
+            "p90TimeToIndexMs": 391435,
+            "neverFoundShare": 0,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0.5
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 1
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 1
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 1
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 1
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 1
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 1
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 1
+              }
+            ],
+            "medianApiResponseMs": 234
+          }
+        },
+        {
+          "dimension": "language",
+          "value": "google_news_rss:ja",
+          "metrics": {
+            "articleCount": 2,
+            "foundWithinMinutes": {
+              "m5": 0,
+              "m15": 0,
+              "m60": 0
+            },
+            "medianTimeToIndexMs": null,
+            "p90TimeToIndexMs": null,
+            "neverFoundShare": 1,
+            "timeToIndexCurve": [
+              {
+                "minutes": 1,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 5,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 15,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 30,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 60,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 120,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 360,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 720,
+                "cumulativeShare": 0
+              },
+              {
+                "minutes": 1440,
+                "cumulativeShare": 0
+              }
+            ],
+            "medianApiResponseMs": 101
+          }
+        }
+      ]
+    }
+  ]
+}
