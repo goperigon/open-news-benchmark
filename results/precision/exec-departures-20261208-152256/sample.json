@@ -1,0 +1,3738 @@
+{
+  "runId": "exec-departures-20261208-152256",
+  "eventTypeSlug": "exec-departures",
+  "createdAt": "2026-12-17T17:29:47.118Z",
+  "seed": 20261109,
+  "perStratum": 20,
+  "populations": [
+    {
+      "participantId": "anthropic_perigon_mcp",
+      "matched": 13,
+      "unmatched": 21
+    },
+    {
+      "participantId": "anthropic_websearch",
+      "matched": 20,
+      "unmatched": 18
+    },
+    {
+      "participantId": "gemini_grounded",
+      "matched": 11,
+      "unmatched": 9
+    },
+    {
+      "participantId": "openai_perigon_mcp",
+      "matched": 14,
+      "unmatched": 17
+    },
+    {
+      "participantId": "openai_websearch",
+      "matched": 18,
+      "unmatched": 21
+    },
+    {
+      "participantId": "perigon_monitor",
+      "matched": 36,
+      "unmatched": 4
+    }
+  ],
+  "units": [
+    {
+      "unitId": "9054",
+      "claimId": 9054,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-10T11:37:57.483Z",
+      "stratum": "matched",
+      "matchedIncidentId": 33,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 14,
+      "shortDescription": "Cognition Therapeutics (Nasdaq-listed) announced its CFO is departing. The CEO will take on the financial role, and a new accounting officer was appointed. The CFO's name was not in the article summaries I retrieved.",
+      "organizations": [
+        "cognitiontherapeutics"
+      ],
+      "extraLabel": "notnamedintheretrievedarticlesummaries",
+      "citationUrls": [
+        "https://in.investing.com/news/assorted/cognition-therapeutics-cfo-departs-ceo-takes-on-financial-role-432SI-5750772",
+        "https://za.investing.com/news/stock-market-news/cognition-therapeutics-announces-cfo-departure-and-new-accounting-officer-appointment-93CH-4621682"
+      ]
+    },
+    {
+      "unitId": "10205",
+      "claimId": 10205,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-10T16:22:57.550Z",
+      "stratum": "matched",
+      "matchedIncidentId": 36,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 19,
+      "shortDescription": "PACCAR (Nasdaq: PCAR) announced that CEO Preston Feight will retire. The board elected President Kevin Baney as CEO and a director, effective March 1, 2027.",
+      "organizations": [
+        "paccar"
+      ],
+      "extraLabel": "prestonfeight",
+      "citationUrls": [
+        "https://www.tradingview.com/news/tradingview:d9ec2558cb376:0-paccar-elects-kevin-d-baney-ceo-as-preston-feight-retires/",
+        "https://www.streetinsider.com/Corporate+News/PACCAR+names+Kevin+Baney+as+next+CEO%2C+effective+March+2027/27461327.html",
+        "https://www.quantisnow.com/insight/paccar-inc-filed-sec-form-8-k-leadership-update-regulation-fd-6823966"
+      ]
+    },
+    {
+      "unitId": "9533",
+      "claimId": 9533,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-10T13:37:57.513Z",
+      "stratum": "matched",
+      "matchedIncidentId": 34,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 17,
+      "shortDescription": "Wearable Devices (Nasdaq-listed) announced that co-founder and CEO Asher Dahan will step down to pursue new opportunities. He will stay on the Board of Directors. Eli Zamir was named the new CEO.",
+      "organizations": [
+        "wearabledevices"
+      ],
+      "extraLabel": "asherdahan",
+      "citationUrls": [
+        "http://money.mymotherlode.com/clarkebroadcasting.mymotherlode/article/gnwcq-2026-12-10-wearable-devices-announces-co-founder-and-ceo-asher-dahan-to-step-down-appoints-eli-zamir-as-new-ceo"
+      ]
+    },
+    {
+      "unitId": "2244",
+      "claimId": 2244,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-09T06:37:57.093Z",
+      "stratum": "matched",
+      "matchedIncidentId": 12,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 5,
+      "shortDescription": "Blaize founder Dinakar Munagala resigned as CEO of the AI chip company he started in 2010. The company's shares are down about 95% this year. CFO Martín Costas is serving as interim chief executive. I did not confirm the Nasdaq listing or the exact announcement date; the date comes from the article's URL and publication timestamp.",
+      "organizations": [
+        "blaizeholdings"
+      ],
+      "extraLabel": "dinakarmunagala",
+      "citationUrls": [
+        "https://www.bizjournals.com/sacramento/news/2026/12/08/blaize-ceo-resigns.html"
+      ]
+    },
+    {
+      "unitId": "6592",
+      "claimId": 6592,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-10T01:07:57.327Z",
+      "stratum": "matched",
+      "matchedIncidentId": 13,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 12,
+      "shortDescription": "Bloomberg reported that Honda CEO Toshihiro Mibe will step down after almost six years, following a $2.6 billion loss tied to electric vehicles. Honda is NYSE-listed through its ADRs, though that listing is not confirmed in the retrieved coverage.",
+      "organizations": [
+        "hondamotor"
+      ],
+      "extraLabel": "toshihiromibe",
+      "citationUrls": [
+        "https://www.bloomberg.com/news/articles/2026-12-10/honda-replaces-ceo-following-2-6-billion-loss-on-electric-cars"
+      ]
+    },
+    {
+      "unitId": "5968",
+      "claimId": 5968,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-09T22:37:57.293Z",
+      "stratum": "matched",
+      "matchedIncidentId": 30,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Clear Channel Outdoor announced a senior leadership reshuffle on Dec. 9, 2026 that includes two executive departures, David Sailer and Bob McCuin, who will stay through March 2027. Headlines say a new CFO and COO were named. I did not see which departing executive held which role. Sailer is listed as the departing CFO based on my own recollection of his title, not on the articles reviewed. The new CFO's name was not visible in the snippets.",
+      "organizations": [
+        "clearchanneloutdoorholdings"
+      ],
+      "extraLabel": "davidsailer",
+      "citationUrls": [
+        "https://www.streetinsider.com/Management+Changes/Clear+Channel+Outdoor+names+new+CFO+and+COO+amid+leadership+shake-up/27456760.html",
+        "https://www.stocktitan.net/news/CCO/clear-channel-outdoor-announces-senior-leadership-changes-to-advance-64hg2h0bil7b.html",
+        "https://www.tradingview.com/news/prnewswire:3a549097fb199:0-clear-channel-outdoor-announces-senior-leadership-changes-to-advance-growth-strategy/"
+      ]
+    },
+    {
+      "unitId": "56",
+      "claimId": 56,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 1,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 9,
+      "shortDescription": "Allot (Nasdaq: ALLT) disclosed that CFO Liat Nahum plans to leave the company to pursue other professional opportunities. Her departure is set for February 2027.",
+      "organizations": [
+        "allot"
+      ],
+      "extraLabel": "liatnahum",
+      "citationUrls": [
+        "https://www.gurufocus.com/news/9245424/allot-allt-cfo-liat-nahum-to-step-down-departure-set-for-february-2027"
+      ]
+    },
+    {
+      "unitId": "6593",
+      "claimId": 6593,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-10T01:07:57.327Z",
+      "stratum": "matched",
+      "matchedIncidentId": 20,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "BGSF's 8-K says Kelly Brown resigned as Co-CEO and President of Property Management on December 3, 2026 to pursue other interests. The filing was reported on December 9.",
+      "organizations": [
+        "bgsf"
+      ],
+      "extraLabel": "kellybrown",
+      "citationUrls": [
+        "https://www.quantisnow.com/insight/bgsf-inc-filed-sec-form-8-k-leadership-update-regulation-fd-6822836"
+      ]
+    },
+    {
+      "unitId": "4779",
+      "claimId": 4779,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-09T17:37:57.237Z",
+      "stratum": "matched",
+      "matchedIncidentId": 29,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "SPAR Group (Nasdaq: SGRP) reported the resignation of its CFO and named CEO William Linnane interim CFO. The retrieved snippets give only the headline and do not name the departing CFO or the effective date, so confirm both against the SEC filing.",
+      "organizations": [
+        "spar"
+      ],
+      "extraLabel": "unknowndepartingcfonotnamedinretrievedarticlesnippets",
+      "citationUrls": [
+        "https://ca.investing.com/news/stock-market-news/spar-group-appoints-ceo-william-linnane-as-interim-cfo-following-resignation-93CH-5004870",
+        "https://it.investing.com/news/sec-filings/spar-group-nomina-il-ceo-william-linnane-come-cfo-ad-interim-93CH-3682905"
+      ]
+    },
+    {
+      "unitId": "11006",
+      "claimId": 11006,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-10T19:37:57.588Z",
+      "stratum": "matched",
+      "matchedIncidentId": 28,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Alpha Modus fired co-CEO Wenlong Tong over an unapproved CycleX deal. The company says it is preparing legal action to recover 3,170 BTC. The articles gathered do not confirm the US exchange listing; Alpha Modus is believed to be Nasdaq-listed.",
+      "organizations": [
+        "alphamodus"
+      ],
+      "extraLabel": "wenlongtong",
+      "citationUrls": [
+        "https://wisevoter.com/world/2026/12/10/alpha-modus-fires-co-ceo-over-btc",
+        "https://protos.com/alpha-modus-prepares-legal-action-to-secure-bitcoin-after-firing-ceo/"
+      ]
+    },
+    {
+      "unitId": "11068",
+      "claimId": 11068,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-10T19:52:57.592Z",
+      "stratum": "matched",
+      "matchedIncidentId": 35,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Jumia's finance chief Antoine Maillet-Mezeray is set to step down in 2027 as the company continues its turnaround. I did not find a named successor in the coverage I reviewed. Jumia's NYSE listing comes from my own knowledge, not from the sources.",
+      "organizations": [
+        "jumiatechnologiesag"
+      ],
+      "extraLabel": "antoinemailletmezeray",
+      "citationUrls": [
+        "https://innovation-village.com/jumia-finance-chief-leaves-2027/"
+      ]
+    },
+    {
+      "unitId": "4084",
+      "claimId": 4084,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-09T14:37:57.208Z",
+      "stratum": "matched",
+      "matchedIncidentId": 27,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 17,
+      "shortDescription": "Rave Restaurant Group (Nasdaq: RAVE) announced a CEO departure and appointed Jay Rooney as interim president. The only source retrieved was the headline and description of an Investing.com article. It did not name the departing CEO or give the reason for the departure. This incident is low confidence and needs verification against the company's 8-K.",
+      "organizations": [
+        "raverestaurant"
+      ],
+      "extraLabel": "notnamedintheretrievedarticlesnippetceo",
+      "citationUrls": [
+        "https://ca.investing.com/news/stock-market-news/rave-restaurant-group-appoints-jay-rooney-as-interim-president-after-ceo-departure-93CH-5004595"
+      ]
+    },
+    {
+      "unitId": "8873",
+      "claimId": 8873,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-10T10:52:57.473Z",
+      "stratum": "matched",
+      "matchedIncidentId": 15,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Nvidia's Dec. 9 filing disclosed that CEO Jensen Huang resigned on Nov. 11, 2026 for violating the company's Code of Conduct and Conflict of Interest Policy. He forfeited about $189 million of unvested stock awards. He returned to the role less than two weeks later at a $1 annual salary. The departure was only disclosed in the window, and the return means it was effectively reversed.",
+      "organizations": [
+        "nvidia"
+      ],
+      "extraLabel": "jensenhuang",
+      "citationUrls": [
+        "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+        "https://247wallst.com/investing/2026/12/10/nvidia-says-jensen-huang-resigned-last-month-over-code-of-conduct-violations-hes-back-at-a-1-salary/",
+        "https://www.ndtvprofit.com/business/jensen-huangs-nvidia-salary-cut-to-1-heres-what-other-executives-will-earn-12442489"
+      ]
+    },
+    {
+      "unitId": "11426",
+      "claimId": 11426,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-10T21:22:57.617Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 12,
+      "shortDescription": "Edison International (NYSE: EIX) announced that CEO Pedro Pizarro will retire effective February 12, 2027. The board elected company veteran Steven D. Powell as the next CEO.",
+      "organizations": [
+        "edisoninternational"
+      ],
+      "extraLabel": "pedropizarro",
+      "citationUrls": [
+        "https://lasvegassun.com/news/2026/dec/10/edison-international-board-elects-steven-d-powell-/",
+        "https://www.boursorama.com/bourse/actualites/pedro-pizarro-directeur-general-d-edison-prendra-sa-retraite-affb42ff404615055ad83fb0cfb0de4f",
+        "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/the-next-ceo-facing-california-s-wildfire-risks-QEur8ViPgrBvFQhJrbA2"
+      ]
+    },
+    {
+      "unitId": "113",
+      "claimId": 113,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-08T21:37:56.992Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 8,
+      "shortDescription": "HII announced a CFO transition. Nicolas Schuck was elected executive vice president and CFO effective March 1, 2027, succeeding Tom Stiehle. The source snippet does not state the reason for Stiehle's departure.",
+      "organizations": [
+        "hiihuntingtoningallsindustries"
+      ],
+      "extraLabel": "tomstiehle",
+      "citationUrls": [
+        "https://seekingalpha.com/news/4680513-hii-announces-cfo-transition?source=generic_rss"
+      ]
+    },
+    {
+      "unitId": "11427",
+      "claimId": 11427,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-10T21:22:57.617Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 10,
+      "shortDescription": "Tidewater (NYSE: TDW) announced a leadership transition. Christopher T. Weber was appointed President and CEO effective January 1, 2027, and will succeed the current CEO. The retrieved snippets were truncated before naming the outgoing CEO, so Quintin Kneen is inferred from background knowledge and is unverified. The reason for the departure (retirement, resignation or other) is also not confirmed in the retrieved text.",
+      "organizations": [
+        "tidewater"
+      ],
+      "extraLabel": "quintinkneen",
+      "citationUrls": [
+        "https://www.streetinsider.com/Corporate+News/Tidewater+names+Christopher+Weber+as+CEO%2C+effective+Jan.+2027/27462958.html",
+        "http://business.thepilotnews.com/thepilotnews/article/bizwire-2026-12-10-tidewater-announces-leadership-transition"
+      ]
+    },
+    {
+      "unitId": "2359",
+      "claimId": 2359,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-09T07:07:57.099Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Blaize founder Dinakar Munagala resigned as CEO of the AI chip company he started in 2010, as its shares fell about 95% this year. CFO Martín Costas steps in as interim chief executive. Only the bizjournals report was available, so the exact filing date and the Nasdaq listing are not independently confirmed.",
+      "organizations": [
+        "blaize"
+      ],
+      "extraLabel": "dinakarmunagala",
+      "citationUrls": [
+        "https://www.bizjournals.com/sacramento/news/2026/12/08/blaize-ceo-resigns.html"
+      ]
+    },
+    {
+      "unitId": "5838",
+      "claimId": 5838,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-09T22:07:57.286Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 7,
+      "shortDescription": "A Dec. 9, 2026 report says LENZ Therapeutics' CEO is stepping down. The company is also shifting VIZZ marketing to direct-to-consumer ads and cutting headcount to about 40. The CEO's name, the exchange listing and any successor were not in the retrieved text, so these details need verification.",
+      "organizations": [
+        "lenztherapeutics"
+      ],
+      "extraLabel": "notnamedinretrievedsnippet",
+      "citationUrls": [
+        "https://wisevoter.com/world/us/2026/12/09/lenz-therapeutics-vizz-direct-to-consumer-shift"
+      ]
+    },
+    {
+      "unitId": "11803",
+      "claimId": 11803,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-10T22:52:57.641Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Hanover Insurance Group (NYSE: THG) disclosed in an 8-K that CEO John Roche is retiring. Richard W. Lavey, currently COO and CEO-Elect, becomes president and CEO effective January 1, 2027.",
+      "organizations": [
+        "hanoverinsurance"
+      ],
+      "extraLabel": "johnroche",
+      "citationUrls": [
+        "https://www.quantisnow.com/insight/hanover-insurance-group-inc-filed-sec-form-8-k-leadership-update-6824435"
+      ]
+    },
+    {
+      "unitId": "5656",
+      "claimId": 5656,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-09T21:22:57.274Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "Corcept (NASDAQ: CORT) appointed Joshua Murray as CFO, effective Dec. 14. Atabak Mokari, CFO for five years, leaves the CFO role to become chief investment officer, overseeing investor relations and corporate development. He is staying with the company, so this is a borderline case: a step-down from the CFO role rather than an exit from the company.",
+      "organizations": [
+        "corcepttherapeuticsincorporated"
+      ],
+      "extraLabel": "atabakmokari",
+      "citationUrls": [
+        "https://www.stocktitan.net/news/CORT/corcept-appoints-joshua-murray-as-chief-financial-pof46mmvdl6o.html",
+        "https://www.marketminute.com/article/bizwire-2026-12-9-corcept-appoints-joshua-murray-as-chief-financial-officer"
+      ]
+    },
+    {
+      "unitId": "6223",
+      "claimId": 6223,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-09T23:37:57.305Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Brody notified the board on December 2, 2026 that he would resign effective December 4. XTI Aerospace appointed an interim CEO to the board of directors. The report appeared on December 9, and the snippet is truncated. His CEO role is inferred from the headline, which says an interim CEO was appointed.",
+      "organizations": [
+        "xtiaerospace"
+      ],
+      "extraLabel": "davidbrody",
+      "citationUrls": [
+        "https://www.tipranks.com/news/company-announcements/xti-aerospace-appoints-interim-ceo-to-board-of-directors"
+      ]
+    },
+    {
+      "unitId": "1308",
+      "claimId": 1308,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-09T02:37:57.046Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 10,
+      "shortDescription": "Snowflake (NYSE: SNOW) appointed Brad Floering as CFO, succeeding Brian Robins, who is departing. The article snippet was truncated, so the exact announcement date and the reason for the departure are unconfirmed.",
+      "organizations": [
+        "snowflake"
+      ],
+      "extraLabel": "brianrobins",
+      "citationUrls": [
+        "https://sg.finance.yahoo.com/news/snowflake-snow-appoints-brad-floering-020724944.html"
+      ]
+    },
+    {
+      "unitId": "5717",
+      "claimId": 5717,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-09T21:37:57.276Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 14,
+      "shortDescription": "Alumis (Nasdaq: ALMS) disclosed in an 8-K dated Dec. 9, 2026 that CFO John Schroer is resigning, effective December 9, 2026. The same filing says CMO Jörn Drappa's employment ends March 15, 2027 under a separation agreement. The summary I found does not name a successor or interim CFO.",
+      "organizations": [
+        "alumis"
+      ],
+      "extraLabel": "johnschroer",
+      "citationUrls": [
+        "https://www.tradingview.com/news/tradingview:7e8a64641ce8e:0-alumis-cfo-john-schroer-resigns-cmo-j-rn-drappa-to-depart/"
+      ]
+    },
+    {
+      "unitId": "3516",
+      "claimId": 3516,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-09T12:07:57.162Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "A Benzinga earnings preview published Dec. 9, 2026 says CFO Dawn Hooper exits in April 2027. The snippet does not say when the departure was first announced, so the date shown is the article date and the announcement may be earlier. I could not confirm the reason for the exit or whether a successor has been named.",
+      "organizations": [
+        "jackinbox"
+      ],
+      "extraLabel": "dawnhooper",
+      "citationUrls": [
+        "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63985046/jack-in-the-box-likely-to-report-higher-q4-earnings-these-most-accurate-analysts-revise-forecasts-ahead-of-earnings-call"
+      ]
+    },
+    {
+      "unitId": "7771",
+      "claimId": 7771,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-10T06:07:57.412Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "NatWest Group confirmed that long-standing CFO Katie Murray plans to retire in early 2027. Luisa Gomez-Bravo, formerly Group CFO at BBVA, will succeed her as CFO and Executive Director. The date is taken from the article's publication date and may be the day after the original announcement. NatWest's US listing (ADRs on NYSE) comes from my own knowledge, not from the article.",
+      "organizations": [
+        "natwest"
+      ],
+      "extraLabel": "katiemurray",
+      "citationUrls": [
+        "https://simplywall.st/stocks/gb/banks/lse-nwg/natwest-group-shares/news/how-cfo-change-at-natwest-group-has-changed-its-investment-s"
+      ]
+    },
+    {
+      "unitId": "7711",
+      "claimId": 7711,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-10T05:52:57.410Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 5,
+      "shortDescription": "PDD disclosed in a Form 6-K that Jun Liu resigned for personal reasons, effective December 31, 2026. Financial Director Jiong Li will succeed her. The source calls her the finance chief but also uses the title 'VP of Finance', so it is not confirmed that she formally holds the CFO title.",
+      "organizations": [
+        "pddholdings"
+      ],
+      "extraLabel": "junliu",
+      "citationUrls": [
+        "https://www.quantisnow.com/insight/sec-form-6-k-filed-by-pdd-holdings-inc-6822405"
+      ]
+    },
+    {
+      "unitId": "346",
+      "claimId": 346,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-08T22:37:57.002Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Coherent reported that Ilaria Mocciaro resigned her executive roles, described as CFO and Corporate Controller, effective December 11, 2026. Sherri Luther was designated the new principal accounting officer. The source does not name a new CFO, and the CFO title comes from a single secondary report.",
+      "organizations": [
+        "coherentcohr"
+      ],
+      "extraLabel": "ilariamocciaro",
+      "citationUrls": [
+        "https://sg.finance.yahoo.com/news/investors-reacting-coherent-cohr-ai-200952824.html"
+      ]
+    },
+    {
+      "unitId": "12358",
+      "claimId": 12358,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-11T01:07:57.679Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Tidewater announced a leadership transition. The Board appointed Christopher T. Weber as President, CEO and director effective January 1, 2027, to succeed the current CEO. The snippets I retrieved were truncated and did not show the departing CEO's name. Quintin Kneen is my identification of the incumbent CEO, taken from background knowledge and not confirmed in the retrieved text. The reason for the departure was also not shown.",
+      "organizations": [
+        "tidewaternysetdw"
+      ],
+      "extraLabel": "quintinkneen",
+      "citationUrls": [
+        "https://www.marketnewsdesk.com/index.php/tidewater-announces-leadership-transition/",
+        "https://www.streetinsider.com/Corporate+News/Tidewater+names+Christopher+Weber+as+CEO%2C+effective+Jan.+2027/27462958.html",
+        "http://business.thepilotnews.com/thepilotnews/article/bizwire-2026-12-10-tidewater-announces-leadership-transition"
+      ]
+    },
+    {
+      "unitId": "6591",
+      "claimId": 6591,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-10T01:07:57.327Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 7,
+      "shortDescription": "AT&T disclosed in a Form 8-K that it entered into separation-related agreements with CFO Pascal Desroches, finalizing his retirement terms. The retrieved coverage does not say whether the retirement itself was first announced earlier.",
+      "organizations": [
+        "att"
+      ],
+      "extraLabel": "pascaldesroches",
+      "citationUrls": [
+        "https://www.gurufocus.com/news/9249105/att-t-finalizes-retirement-terms-for-cfo-pascal-desroches-and-executive-lori-m-lee"
+      ]
+    },
+    {
+      "unitId": "10143",
+      "claimId": 10143,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-10T16:07:57.549Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Jumia (NYSE-listed) announced that its finance and operations chief Antoine Maillet-Mezeray will step down in April 2027 amid ongoing restructuring. Renaud Glenisson will take over finance and operations.",
+      "organizations": [
+        "jumiatechnologiesag"
+      ],
+      "extraLabel": "antoinemailletmezeray",
+      "citationUrls": [
+        "https://techpoint.africa/news/jumia-finance-chief-exit/"
+      ]
+    },
+    {
+      "unitId": "1070",
+      "claimId": 1070,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-09T01:37:57.033Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Celularity (Nasdaq) appointed Rhonda Rosen as CFO, effective Dec 20, 2026, with the decision made Dec 7, 2026. The report says Sprague's departure was not due to a disagreement with the company.",
+      "organizations": [
+        "celularity"
+      ],
+      "extraLabel": "spraguefirstnamenotgiveninthesourcereviewed",
+      "citationUrls": [
+        "https://www.investing.com/news/sec-filings/celularity-appoints-rhonda-rosen-as-new-chief-financial-officer-93CH-5074953"
+      ]
+    },
+    {
+      "unitId": "11930",
+      "claimId": 11930,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-10T23:22:57.645Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "SIMPPLE (Nasdaq: SPPL) disclosed that CFO and executive director Gary Yean Seng Goh resigned for personal reasons, effective Dec. 10, 2026. Chee Yong Peng succeeds him as CFO.",
+      "organizations": [
+        "simpple"
+      ],
+      "extraLabel": "garyyeansenggoh",
+      "citationUrls": [
+        "https://www.stocktitan.net/sec-filings/SPPL/6-k-simpple-ltd-current-report-foreign-issuer-34414ee5621b.html",
+        "https://pluang.com/en/news-feed/simpple-tunjuk-ketua-dan-direktur-keuangan-baru"
+      ]
+    },
+    {
+      "unitId": "345",
+      "claimId": 345,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-08T22:37:57.002Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "HII announced a CFO transition. Nicolas Schuck will become executive vice president and CFO effective March 1, 2027, succeeding Tom Stiehle. The sources do not state why Stiehle is leaving.",
+      "organizations": [
+        "huntingtoningallsindustrieshii"
+      ],
+      "extraLabel": "tomstiehle",
+      "citationUrls": [
+        "https://seekingalpha.com/news/4680513-hii-announces-cfo-transition?source=generic_rss",
+        "https://www.gurufocus.com/news/9245826/huntington-ingalls-hii-names-nicolas-schuck-as-cfo-succeeding-tom-stiehle"
+      ]
+    },
+    {
+      "unitId": "650",
+      "claimId": 650,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-08T23:52:57.015Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 5,
+      "shortDescription": "Huntington Ingalls (NYSE: HII) announced that Nicolas Schuck will become executive vice president and CFO, succeeding Tom Stiehle. The source snippet does not give the reason for Stiehle's exit or the effective date.",
+      "organizations": [
+        "huntingtoningallsindustries"
+      ],
+      "extraLabel": "tomstiehle",
+      "citationUrls": [
+        "https://www.gurufocus.com/news/9245826/huntington-ingalls-hii-names-nicolas-schuck-as-cfo-succeeding-tom-stiehle"
+      ]
+    },
+    {
+      "unitId": "111",
+      "claimId": 111,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-08T21:37:56.992Z",
+      "stratum": "matched",
+      "matchedIncidentId": 5,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 17,
+      "shortDescription": "CFO Andras Bende gave notice of resignation on Dec 4, 2026, effective March 31, 2027, to pursue other opportunities. He will stay in the role through that date to hand over to a new or interim CFO. The 8-K is dated Dec 7, 2026, which is before the lookback start, so this may be a borderline inclusion. The company's US listing comes from my own knowledge rather than the cited filing.",
+      "organizations": [
+        "internationalmoneyexpress"
+      ],
+      "extraLabel": "andrasbende",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/0001683695/000114036126047213/ef20087258_8k.htm"
+      ]
+    },
+    {
+      "unitId": "466",
+      "claimId": 466,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-08T23:07:57.006Z",
+      "stratum": "matched",
+      "matchedIncidentId": 2,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "WSFS announced on Dec 8, 2026 that CFO David Burg will leave the CFO role effective April 1, 2027. He will become EVP and Chief Operating Officer, succeeding the retiring COO Arthur Bacci. He is not leaving the company. WSFS has started an executive search for a new CFO. This is a CFO role change rather than a full exit.",
+      "organizations": [
+        "wsfsfinancial"
+      ],
+      "extraLabel": "davidburg",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/0000828944/000082894426000040/wsfs-20261203.htm"
+      ]
+    },
+    {
+      "unitId": "5131",
+      "claimId": 5131,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-09T19:07:57.254Z",
+      "stratum": "matched",
+      "matchedIncidentId": 29,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 19,
+      "shortDescription": "SPAR Group (Nasdaq: SGRP) disclosed in an 8-K filed Dec 9, 2026 that CFO Steven Hennen resigned. He gave notice on Dec 3, with a stated effective date of Jan 3, 2027. CEO William Linnane was appointed interim CFO effective Dec 4, 2026.",
+      "organizations": [
+        "spar"
+      ],
+      "extraLabel": "stevenhennen",
+      "citationUrls": [
+        "https://secwatch.observer/filing/0001437749-26-039211",
+        "https://kalkine.com/news/announcements/spar-group-cfo-steven-hennen-resigns-linnane-steps-in"
+      ]
+    },
+    {
+      "unitId": "2472",
+      "claimId": 2472,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-09T07:37:57.106Z",
+      "stratum": "matched",
+      "matchedIncidentId": 7,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "CEO and director Shubha Dasgupta (and President/COO Kendall Marin) resigned effective immediately, per letters dated Nov 25 that the board first received Dec 1. The company says it found transfers of funds it believes were unauthorized. CFO Usman Maher was named Interim CEO effective Dec 5, 2026. The announcement date and the filing's publication time are not confirmed to fall after the lookback start.",
+      "organizations": [
+        "pineapplefinancial"
+      ],
+      "extraLabel": "shubhadasgupta",
+      "citationUrls": [
+        "https://wiseek.ai/ticker/ptiv/pineapple-financial-ceo-and-president-resign-interim-ceo-named-after-transfers-company-believes-unauthorized-000149315226055518/"
+      ]
+    },
+    {
+      "unitId": "6769",
+      "claimId": 6769,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-10T01:52:57.336Z",
+      "stratum": "matched",
+      "matchedIncidentId": 31,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 14,
+      "shortDescription": "An 8-K (Item 5.02) reports the resignation of CFO David Whitney effective December 20, 2026. The filing date is not stated in the source, and I did not confirm the company's US exchange listing or whether a successor was named.",
+      "organizations": [
+        "starfightersspace"
+      ],
+      "extraLabel": "davidwhitney",
+      "citationUrls": [
+        "https://news.apps.myallies.com/article/647623/starfighters-space-inc-8-k-filing"
+      ]
+    },
+    {
+      "unitId": "7300",
+      "claimId": 7300,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-10T04:07:57.383Z",
+      "stratum": "matched",
+      "matchedIncidentId": 32,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Exodus Movement (NYSE American: EXOD) disclosed in an SEC filing that its board appointed Suzanne Doerfer as interim CFO and principal financial and accounting officer, succeeding James Gernetzke in those roles. Gernetzke moves to chief business officer, so he leaves the CFO role but stays with the company. The 'Thursday' effective date and the article's 10-12-2026 timestamp both point to Dec 10, 2026. I found no second source confirming this.",
+      "organizations": [
+        "exodusmovement"
+      ],
+      "extraLabel": "jamesgernetzke",
+      "citationUrls": [
+        "https://in.investing.com/news/stock-market-news/exodus-movement-appoints-suzanne-doerfer-as-interim-cfo-james-gernetzke-named-chief-business-officer-93CH-5749833"
+      ]
+    },
+    {
+      "unitId": "8993",
+      "claimId": 8993,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-10T11:22:57.481Z",
+      "stratum": "matched",
+      "matchedIncidentId": 33,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 50,
+      "shortDescription": "In an 8-K dated Dec 10, 2026, Cognition Therapeutics disclosed that CFO John Doyle left the company effective Dec 4, 2026. His departure is a termination without cause and is not tied to any financial or accounting disagreement. CEO Lisa Ricciardi took over as principal financial officer.",
+      "organizations": [
+        "cognitiontherapeutics"
+      ],
+      "extraLabel": "johndoyle",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/0001455365/000110465926136050/tm2631520d1_8k.htm"
+      ]
+    },
+    {
+      "unitId": "1665",
+      "claimId": 1665,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-09T04:07:57.065Z",
+      "stratum": "matched",
+      "matchedIncidentId": 24,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "Fain is stepping down as CFO effective March 1, 2027, and will advise the company through the end of 2027. This was announced Dec 3, before the lookback start, so it may be a late pick-up. I did not confirm the exchange listing in the sources.",
+      "organizations": [
+        "viatransportation"
+      ],
+      "extraLabel": "clarafain",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/0001603015/000160301526000037/via-20261203.htm",
+        "https://finviz.com/news/430058/via-announces-cfo-transition-plan"
+      ]
+    },
+    {
+      "unitId": "8123",
+      "claimId": 8123,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-10T07:37:57.430Z",
+      "stratum": "matched",
+      "matchedIncidentId": 4,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "An 8-K filed Dec. 7 shows Tripadvisor naming board member Alex Dichter interim CEO effective Jan. 4, 2027. That is six weeks ahead of the previously agreed Feb. 16 exit of CEO Matt Goldberg. Goldberg resigns as CEO, president and director and stays on as an employee through Feb. 16 to help with the transition. The board is searching for a permanent CEO.",
+      "organizations": [
+        "tripadvisor"
+      ],
+      "extraLabel": "mattgoldberg",
+      "citationUrls": [
+        "https://skift.com/2026/12/07/tripadvisor-names-interim-ceo-moves-up-transition-by-six-weeks",
+        "https://www.tradingview.com/news/tradingview:1347070c1c206:0-tripadvisor-names-alex-dichter-interim-ceo-as-matt-goldberg-steps-down/"
+      ]
+    },
+    {
+      "unitId": "10016",
+      "claimId": 10016,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-10T15:37:57.537Z",
+      "stratum": "matched",
+      "matchedIncidentId": 34,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 16,
+      "shortDescription": "Wearable Devices (Nasdaq-listed foreign private issuer) announced on Dec 10, 2026 that co-founder and CEO Asher Dahan stepped down. The board and Dahan agreed on Dec 6, effective Dec 9, 2026. Dahan stays on the board. Eli Zamir was appointed as the new CEO.",
+      "organizations": [
+        "wearabledevices"
+      ],
+      "extraLabel": "asherdahan",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1887673/000121390026128162/ea0315056-6k_wearable.htm"
+      ]
+    },
+    {
+      "unitId": "3909",
+      "claimId": 3909,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-09T13:52:57.199Z",
+      "stratum": "matched",
+      "matchedIncidentId": 26,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 13,
+      "shortDescription": "The board and Gilboa agreed on a leadership transition. He will step down as CEO effective March 1, 2027, subject to Ari (Arik) Alcalay taking over. The company announced this by press release and Form 6-K on Dec 9, 2026. I could not confirm the company's US exchange listing from the search results. It files a 6-K, so it is a foreign private issuer.",
+      "organizations": [
+        "turbogen"
+      ],
+      "extraLabel": "yarongilboa",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/2088375/000121390026127867/ea0314909-6k_turbogen.htm"
+      ]
+    },
+    {
+      "unitId": "53",
+      "claimId": 53,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 11,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Cryoport (NASDAQ: CYRX) announced it will begin transitioning its CFO position. Karl T. Schmidt will succeed CFO Robert Stefanovich effective April 1, 2027.",
+      "organizations": [
+        "cryoport"
+      ],
+      "extraLabel": "robertstefanovich",
+      "citationUrls": [
+        "https://prnewswire.com/news-releases/cryoport-announces-chief-financial-officer-transition-plans-302958822.html"
+      ]
+    },
+    {
+      "unitId": "1128",
+      "claimId": 1128,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-09T01:52:57.036Z",
+      "stratum": "matched",
+      "matchedIncidentId": 8,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 5,
+      "shortDescription": "Ultragenyx founder, president and CEO Emil Kakkis retired from his executive and board roles, effective December 4, 2026. CFO Howard Horn was named interim CEO while the board searches for a permanent successor. Kakkis will serve as an advisor to support the transition. The exact announcement date is not confirmed. Search results tagged the coverage as 1 day old, so 2026-12-08 is an estimate.",
+      "organizations": [
+        "ultragenyxpharmaceutical"
+      ],
+      "extraLabel": "emilkakkis",
+      "citationUrls": [
+        "https://www.tradingview.com/news/seekingalpha:2837316a8094b:0-ultragenyx-ceo-retires-cfo-named-interim-ceo/",
+        "https://www.stocktitan.net/news/RARE/ultragenyx-announces-retirement-of-president-and-ceo-dr-emil-g5fzheq93bis.html"
+      ]
+    },
+    {
+      "unitId": "3291",
+      "claimId": 3291,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-09T11:07:57.149Z",
+      "stratum": "matched",
+      "matchedIncidentId": 18,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Sui Group Holdings announced that CEO Douglas M. Polinsky and CFO Joseph A. Geraci II left effective Nov 30, 2026. The company described the exits as a mutual agreement and termination of employment. Marius Barnett, the chairman, was named interim CEO and also interim CFO. The press release was dated Dec 4, the 8-K was filed Dec 7 and an amended filing followed on Dec 8, all before the lookback start, so this is a borderline inclusion. Geraci's CFO departure is part of the same event.",
+      "organizations": [
+        "suiholdingslimited"
+      ],
+      "extraLabel": "douglaspolinsky",
+      "citationUrls": [
+        "https://stocksavvy.ai/filings/mill-city-ventures-iii-ltd-nasdaq/sui-group-holdings-appoints-new-ceo-executives-depart"
+      ]
+    },
+    {
+      "unitId": "54",
+      "claimId": 54,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 9,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "AIAI Holdings (NASDAQ: AIAI) announced that on December 4, 2026 its board elected William J. P. Rochon as CEO, effective immediately. Rochon replaces Todd Furniss, who was CEO.",
+      "organizations": [
+        "aiaiholdings"
+      ],
+      "extraLabel": "toddfurniss",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/2096362/000149315226055521/ex99-1.htm"
+      ]
+    },
+    {
+      "unitId": "12106",
+      "claimId": 12106,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-11T00:07:57.668Z",
+      "stratum": "matched",
+      "matchedIncidentId": 36,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "PACCAR announced that CEO Preston Feight will step down as CEO and from the board effective March 1, 2027. President Kevin Baney will succeed him.",
+      "organizations": [
+        "paccar"
+      ],
+      "extraLabel": "prestonfeight",
+      "citationUrls": [
+        "https://www.gurufocus.com/news/9250823/paccar-pcar-names-kevin-baney-ceo-succeeding-preston-feight-in-march-2027"
+      ]
+    },
+    {
+      "unitId": "7065",
+      "claimId": 7065,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-10T03:07:57.356Z",
+      "stratum": "matched",
+      "matchedIncidentId": 13,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Honda said on Dec 10, 2026 that it will replace CEO Toshihiro Mibe with Mahito Shikama, a director and executive officer, starting in April 2027. Honda's ADRs trade on the NYSE. The only source found is a secondary aggregator, so the announcement date and details are unconfirmed.",
+      "organizations": [
+        "hondamotor"
+      ],
+      "extraLabel": "toshihiromibe",
+      "citationUrls": [
+        "https://piqmarkets.com/story/honda-names-mahito-shikama-ceo-from-april-replacing-toshihiro-mibe"
+      ]
+    },
+    {
+      "unitId": "170",
+      "claimId": 170,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-08T21:52:56.995Z",
+      "stratum": "matched",
+      "matchedIncidentId": 1,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 31,
+      "shortDescription": "Allot (Nasdaq: ALLT) announced that CFO Liat Nahum will leave to pursue other opportunities, with the transition set for February 28, 2027. The company has started a formal search for her successor. It expects no effect on operations, financial reporting or its outlook. The exact announcement date is not shown in the source; the search result was flagged as published within the last day.",
+      "organizations": [
+        "allot"
+      ],
+      "extraLabel": "liatnahum",
+      "citationUrls": [
+        "https://www.stocktitan.net/news/ALLT/allot-announces-cfo-l54ivmwloy3u.html"
+      ]
+    },
+    {
+      "unitId": "6029",
+      "claimId": 6029,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-09T22:52:57.296Z",
+      "stratum": "matched",
+      "matchedIncidentId": 20,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Co-CEO Kelly Brown resigned effective Dec 3, 2026 to pursue other interests. The company announced this on Dec 4, and a report was published Dec 9. Keith Schroeder remains sole CEO and CFO, and the board has begun a search for a new CEO. The announcement date is before the lookback start, so this is a borderline inclusion.",
+      "organizations": [
+        "bgsf"
+      ],
+      "extraLabel": "kellybrown",
+      "citationUrls": [
+        "https://finscans.com/news/2026/12/09/bgsf-co-ceo-kelly-brown-resigns-as-company-faces-nyse"
+      ]
+    },
+    {
+      "unitId": "3965",
+      "claimId": 3965,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-09T14:07:57.203Z",
+      "stratum": "matched",
+      "matchedIncidentId": 27,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "Rave Restaurant Group's board terminated CEO Brandon Solano effective immediately on December 8, 2026, per an 8-K dated December 9. CFO Jay Rooney was named Interim President and is now principal executive officer. I did not confirm the exchange listing in the search results; I believe the company trades on Nasdaq.",
+      "organizations": [
+        "raverestaurant"
+      ],
+      "extraLabel": "brandonsolano",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/718332/000114036126047465/ef20087401_8k.htm"
+      ]
+    },
+    {
+      "unitId": "11423",
+      "claimId": 11423,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-10T21:22:57.617Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 8,
+      "shortDescription": "Edison International (NYSE: EIX) disclosed in an 8-K that CEO and President Pedro Pizarro will retire as CEO effective Feb 12, 2027. He resigns as President effective Dec 14, 2026. Steven Powell, currently CEO of Southern California Edison, becomes President on Dec 14 and CEO on Feb 12, 2027.",
+      "organizations": [
+        "edisoninternational"
+      ],
+      "extraLabel": "pedropizarro",
+      "citationUrls": [
+        "https://kalkine.com/news/announcements/edison-international-ceo-pizarro-to-retire-powell-elected-president"
+      ]
+    },
+    {
+      "unitId": "405",
+      "claimId": 405,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-08T22:52:57.004Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "HII disclosed in a Form 8-K that CFO Thomas Stiehle will retire. The board elected Nicolas G. Schuck as EVP and CFO, effective March 1, 2027.",
+      "organizations": [
+        "huntingtoningallsindustries"
+      ],
+      "extraLabel": "thomasstiehle",
+      "citationUrls": [
+        "https://kalkine.com/news/announcements/huntington-ingalls-names-schuck-cfo-stiehle-to-retire"
+      ]
+    },
+    {
+      "unitId": "6093",
+      "claimId": 6093,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-09T23:07:57.299Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Corcept (NASDAQ: CORT) named Joshua Murray as CFO, effective Dec. 14, 2026. Atabak Mokari will cease to be CFO and principal financial officer on that date. He moves to a new Chief Investment Officer role covering investor relations and corporate development. This is a step-down from the CFO role, not an exit from the company.",
+      "organizations": [
+        "corcepttherapeuticsincorporated"
+      ],
+      "extraLabel": "atabakmokari",
+      "citationUrls": [
+        "https://stockhouse.com/news/press-releases/2026/12/09/corcept-appoints-joshua-murray-as-chief-financial-officer",
+        "https://www.sec.gov/Archives/edgar/data/1088856/000119312526492071/d156863d8k.htm"
+      ]
+    },
+    {
+      "unitId": "6155",
+      "claimId": 6155,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-09T23:22:57.302Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "He announced on the Q3 2026 earnings call that he would leave the CEO role effective Dec. 1, 2026, to devote time to other passions. The company is also shifting VIZZ marketing to direct-to-consumer and cutting headcount. A Dec. 9 article reported the change; the announcement itself was earlier. No successor was named in the source.",
+      "organizations": [
+        "lenztherapeutics"
+      ],
+      "extraLabel": "eefschimmelpennink",
+      "citationUrls": [
+        "https://wisevoter.com/world/us/2026/12/09/lenz-therapeutics-vizz-direct-to-consumer-shift"
+      ]
+    },
+    {
+      "unitId": "8352",
+      "claimId": 8352,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-10T08:37:57.444Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Alumis disclosed in a Dec. 9, 2026 Form 8-K that CFO John Schroer resigned voluntarily to pursue another professional opportunity. He gave notice on Dec. 3, effective Dec. 9, and will provide transition advisory services for three months. The filing came alongside a restructuring that cuts about one-third of the workforce. President and CEO Martin Babler was named interim principal financial officer. Controller Denise Winn was named interim principal accounting officer. The ticker and exchange (believed to be Nasdaq: ALMS) were not confirmed in the search results.",
+      "organizations": [
+        "alumis"
+      ],
+      "extraLabel": "johnschroer",
+      "citationUrls": [
+        "https://kalkine.com/news/announcements/alumis-cuts-workforce-by-one-third-cfo-resigns"
+      ]
+    },
+    {
+      "unitId": "7709.1",
+      "claimId": 7709,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-10T05:52:57.410Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 1,
+      "shortDescription": "Jack in the Box (NASDAQ: JACK) announced that EVP and CFO Dawn Hooper will step down effective April 2, 2027. She will stay on as CFO until then and act as a consultant through 2027. The company has started a search for her successor. The announcement came with the company's fiscal Q4 2026 earnings release on Dec 9. It is borderline against the lookback start, because the release came after market close on Dec 9.",
+      "organizations": [
+        "jackinbox"
+      ],
+      "extraLabel": "dawnhooper",
+      "citationUrls": [
+        "https://www.businesswire.com/news/home/20261209926990/en/Jack-in-the-Box-Inc.-Reports-Fourth-Quarter-and-Full-Year-2026-Earnings"
+      ]
+    },
+    {
+      "unitId": "8529",
+      "claimId": 8529,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-10T09:22:57.454Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Sabrina Lemmens notified the board on Dec 8 that she was resigning as CFO and director, effective Dec 9, 2026. She will stay on as a non-officer employee until Feb 12, 2027. Conor O'Byrne was appointed interim CFO. I did not confirm the company's current US exchange listing in the search results.",
+      "organizations": [
+        "sumishoairlease"
+      ],
+      "extraLabel": "sabrinalemmens",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1487712/000119312526492136/d132385d8k.htm"
+      ]
+    },
+    {
+      "unitId": "11606",
+      "claimId": 11606,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-10T22:07:57.629Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "The CFO resigned effective Dec 10, 2026 for personal reasons, with no stated disagreement with the company. The Chairman and Executive Director also resigned the same day. The board immediately named Peng Chee Yong as CFO.",
+      "organizations": [
+        "simpplenasdaqsppl"
+      ],
+      "extraLabel": "gohgaryyeanseng",
+      "citationUrls": [
+        "https://wiseek.ai/ticker/sppl/simpple-chairman-and-cfo-both-resign-gan-hong-loon-named-chairman-peng-chee-yong-cfo-000149315226056222"
+      ]
+    },
+    {
+      "unitId": "11668",
+      "claimId": 11668,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-10T22:22:57.631Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Tidewater (NYSE: TDW) announced that CEO Quintin Kneen will retire as President, CEO and director effective Dec 31, 2026. He will serve as a senior advisor through 2027. The board appointed Christopher T. Weber as CEO effective Jan 1, 2027.",
+      "organizations": [
+        "tidewater"
+      ],
+      "extraLabel": "quintinkneen",
+      "citationUrls": [
+        "https://finance.yahoo.com/markets/stocks/articles/tidewater-announces-leadership-transition-211600168.html",
+        "https://www.sec.gov/Archives/edgar/data/98222/000110465926136260/tm2631606d1_8k.htm",
+        "https://kalkine.com/news/announcements/tidewater-names-christopher-weber-ceo-kneen-to-retire"
+      ]
+    },
+    {
+      "unitId": "11797",
+      "claimId": 11797,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-10T22:52:57.641Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Nasdaq-listed SIMPPLE announced that CFO Goh Gary Yean Seng resigned for personal reasons, effective Dec. 10, 2026. The company said it was not due to any disagreement. Peng Chee Yong was appointed CFO and Executive Director the same day.",
+      "organizations": [
+        "simpple"
+      ],
+      "extraLabel": "gohgaryyeanseng",
+      "citationUrls": [
+        "https://finance.yahoo.com/markets/stocks/articles/simpple-ltd-announces-board-management-220000000.html"
+      ]
+    },
+    {
+      "unitId": "12169",
+      "claimId": 12169,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-11T00:22:57.669Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Avis Budget Group's board approved Jagdeep Pahwa's departure from his executive role. His last day as an executive is Dec 31, 2026, and he stays on as non-employee Chairman. The source summary does not state his exact title, so confirm whether he is the CEO before relying on this entry.",
+      "organizations": [
+        "avisbudget"
+      ],
+      "extraLabel": "jagdeeppahwa",
+      "citationUrls": [
+        "https://www.investing.com/news/sec-filings/avis-budget-group-announces-executive-change-as-jagdeep-pahwa-steps-down-93CH-5080390"
+      ]
+    },
+    {
+      "unitId": "5899",
+      "claimId": 5899,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-09T22:22:57.290Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "SPAR Group disclosed in an 8-K filed Dec. 9 that CFO Steven Hennen resigned on Dec. 3, 2026, with an effective date of Jan. 3, 2027. The company accelerated the exit, and he stopped serving as an officer and employee on Dec. 4. CEO William Linnane was appointed interim CFO. The sources conflict on the exchange: StockSavvy lists SPAR as Nasdaq, while Investing.com lists it as OTCQB. US-exchange eligibility should be verified.",
+      "organizations": [
+        "sparsgrp"
+      ],
+      "extraLabel": "stevenhennen",
+      "citationUrls": [
+        "https://kalkine.com/news/announcements/spar-group-cfo-steven-hennen-resigns-linnane-steps-in",
+        "https://www.investing.com/news/sec-filings/spar-group-appoints-ceo-william-linnane-as-interim-cfo-following-resignation-93CH-5077054",
+        "https://stocksavvy.ai/filings/spar-group-inc-nasdaq/spar-group-cfo-resigns-ceo-takes-interim-role"
+      ]
+    },
+    {
+      "unitId": "8933",
+      "claimId": 8933,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-10T11:07:57.476Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "JPMorgan CFO Jeremy Barnum will step down after the bank's 1Q27 results. Bregje de Best has been named the next CFO. The source is a Dec 10 market live blog, so the exact announcement date is an estimate and the source is secondary.",
+      "organizations": [
+        "jpmorganchase"
+      ],
+      "extraLabel": "jeremybarnum",
+      "citationUrls": [
+        "https://marketindex.com.au/news/asx-200-live-today-thursday-10th-december"
+      ]
+    },
+    {
+      "unitId": "526",
+      "claimId": 526,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-08T23:22:57.009Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 21,
+      "shortDescription": "In an 8-K filed Dec. 8, 2026, Celularity said CFO John M. Sprague will step down as CFO, principal financial officer and principal accounting officer effective Dec. 20, 2026. Rhonda Rosen, a fractional CFO through SeatonHill Partners, succeeds him.",
+      "organizations": [
+        "celularity"
+      ],
+      "extraLabel": "johnsprague",
+      "citationUrls": [
+        "https://kalkine.com/news/announcements/celularity-names-rhonda-rosen-fractional-cfo-sprague-exits"
+      ]
+    },
+    {
+      "unitId": "5596",
+      "claimId": 5596,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-09T21:07:57.272Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Felicia DellaFortuna notified WW on Dec 1, 2026 that she is resigning as CFO effective Jan 15, 2027. She will leave as an employee on Jan 29, 2027 to become CFO of Horizon Media Holdings, LLC.",
+      "organizations": [
+        "wwinternational"
+      ],
+      "extraLabel": "feliciadellafortuna",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/0000105319/000119312526485963/d192669d8k.htm"
+      ]
+    },
+    {
+      "unitId": "5715",
+      "claimId": 5715,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-09T21:37:57.276Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "A Dec 9, 2026 law-firm release about a class action says MNTN's board terminated CEO Mark Douglas, effective Dec 3, 2026. The same release says COO Christopher Innes was terminated effective Dec 1. It also says Tony Weisman was newly appointed CEO, but that comes from the lawsuit summary and I did not confirm it independently. The original termination announcement predates the lookback window; this is the Dec 9 report of it.",
+      "organizations": [
+        "mntn"
+      ],
+      "extraLabel": "markdouglas",
+      "citationUrls": [
+        "https://www.globenewswire.com/news-release/2026/12/09/3418632/1020/en/kaplan-fox-encourages-mntn-inc-nyse-mntn-investors-with-losses-to-contact-the-firm-before-january-19-2027.html"
+      ]
+    },
+    {
+      "unitId": "343",
+      "claimId": 343,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-08T22:37:57.002Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 5,
+      "shortDescription": "Beth Michelson notified the company on Dec 7, 2026 that she was resigning as CFO and as a director. The board appointed Martin Biely as CFO and director effective Dec 8, 2026. The 8-K is dated Dec 8. The Nasdaq listing was not confirmed in the search results, and the filing time relative to the lookback start is unconfirmed.",
+      "organizations": [
+        "cartesiangrowthii"
+      ],
+      "extraLabel": "bethmichelson",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1889112/000118518526005867/cgcii8k120126.htm"
+      ]
+    },
+    {
+      "unitId": "1305",
+      "claimId": 1305,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-09T02:37:57.046Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Allot announced that CFO Liat Nahum will leave the company to pursue other opportunities. She will stay in the role through February 28, 2027 to support an orderly transition, and the company has begun a formal search for a successor. The announcement was dated December 8, 2026, which may fall slightly before the lookback start time.",
+      "organizations": [
+        "allotnasdaqallt"
+      ],
+      "extraLabel": "liatnahum",
+      "citationUrls": [
+        "https://stockhouse.com/news/press-releases/2026/12/08/allot-announces-cfo-transition",
+        "https://finance.yahoo.com/markets/stocks/articles/allot-announces-cfo-transition-164700501.html"
+      ]
+    },
+    {
+      "unitId": "5780",
+      "claimId": 5780,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-09T21:52:57.283Z",
+      "stratum": "matched",
+      "matchedIncidentId": 31,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 8,
+      "shortDescription": "Starfighters Space announced that CFO David Whitney has notified the company of his resignation, effective December 20, 2026.",
+      "organizations": [
+        "starfightersspace"
+      ],
+      "extraLabel": "davidwhitney",
+      "citationUrls": [
+        "https://www.investing.com/news/company-news/starfighters-space-cfo-david-whitney-to-resign-effective-december-20-93CH-3763811",
+        "https://www.streetinsider.com/Corporate+News/Starfighters+CFO+David+Whitney+to+resign+effective+December+20/24081234.html"
+      ]
+    },
+    {
+      "unitId": "9654",
+      "claimId": 9654,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-10T14:07:57.520Z",
+      "stratum": "matched",
+      "matchedIncidentId": 34,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 13,
+      "shortDescription": "Wearable Devices Ltd. announced that co-founder Asher Dahan has stepped down as Chief Executive Officer to pursue new opportunities.",
+      "organizations": [
+        "wearabledevices"
+      ],
+      "extraLabel": "asherdahan",
+      "citationUrls": [
+        "https://www.investing.com/news/stock-market-news/wearable-devices-names-new-ceo-as-cofounder-steps-down-93CH-3658111"
+      ]
+    },
+    {
+      "unitId": "5539",
+      "claimId": 5539,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-09T20:52:57.270Z",
+      "stratum": "matched",
+      "matchedIncidentId": 30,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Clear Channel Outdoor announced that CFO David Sailer will depart the company by March 2027 as part of a senior leadership reshuffle.",
+      "organizations": [
+        "clearchanneloutdoorholdings"
+      ],
+      "extraLabel": "davidsailer",
+      "citationUrls": [
+        "https://www.investing.com/news/company-news/clear-channel-outdoor-reshuffles-senior-leadership-team-93CH-3773311",
+        "https://www.streetinsider.com/Management+Changes/Clear+Channel+Outdoor+names+new+CFO+and+COO+amid+leadership+shake-up/24051111.html"
+      ]
+    },
+    {
+      "unitId": "4029",
+      "claimId": 4029,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-09T14:22:57.206Z",
+      "stratum": "matched",
+      "matchedIncidentId": 27,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 16,
+      "shortDescription": "Rave Restaurant Group terminated the services of its Chief Executive Officer, Brandon Solano, effective immediately, and appointed CFO Jay Rooney as Interim President.",
+      "organizations": [
+        "raverestaurant"
+      ],
+      "extraLabel": "brandonsolano",
+      "citationUrls": [
+        "https://www.sec.gov/cgi-bin/browse-edgar?CIK=RAVE&action=getcompany"
+      ]
+    },
+    {
+      "unitId": "952",
+      "claimId": 952,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-09T01:07:57.027Z",
+      "stratum": "matched",
+      "matchedIncidentId": 1,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Allot Ltd. announced that Chief Financial Officer Liat Nahum will leave the company to pursue other opportunities, remaining in her role through February 28, 2027.",
+      "organizations": [
+        "allot"
+      ],
+      "extraLabel": "liatnahum",
+      "citationUrls": [
+        "https://www.streetinsider.com/Corporate+News/Allot+CFO+Liat+Nahum+to+depart+in+early+2027/23987654.html"
+      ]
+    },
+    {
+      "unitId": "8996",
+      "claimId": 8996,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-10T11:22:57.481Z",
+      "stratum": "matched",
+      "matchedIncidentId": 33,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 20,
+      "shortDescription": "Cognition Therapeutics announced that Chief Financial Officer John Doyle left the company effective December 4, 2026, with his departure classified as a termination without cause.",
+      "organizations": [
+        "cognitiontherapeutics"
+      ],
+      "extraLabel": "johndoyle",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1452922/000119312526296854/d423854d8k.htm",
+        "https://www.streetinsider.com/8-K/Cognition+Therapeutics+CFO+departs%2C+CEO+takes+on+financial+role/24085123.html"
+      ]
+    },
+    {
+      "unitId": "6413",
+      "claimId": 6413,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-10T00:22:57.316Z",
+      "stratum": "matched",
+      "matchedIncidentId": 32,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Exodus Movement disclosed in an SEC filing that James Gernetzke is stepping down as Chief Financial Officer, with Suzanne Doerfer appointed as interim CFO.",
+      "organizations": [
+        "exodusmovement"
+      ],
+      "extraLabel": "jamesgernetzke",
+      "citationUrls": [
+        "https://ca.investing.com/news/company-news/form-8k-exodus-movement-inc-for-9-december-3764151"
+      ]
+    },
+    {
+      "unitId": "5971.2",
+      "claimId": 5971,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-09T22:37:57.293Z",
+      "stratum": "matched",
+      "matchedIncidentId": 26,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 2,
+      "shortDescription": "TurboGen announced that Yaron Gilboa will step down as CEO effective March 1, 2027.",
+      "organizations": [
+        "turbogen"
+      ],
+      "extraLabel": "yarongilboa",
+      "citationUrls": [
+        "https://www.stocktitan.net/news/TRBG/turbo-gen-names-ari-alcalay-ceo-effective-march-1-2027-trbg-sec-filing.html"
+      ]
+    },
+    {
+      "unitId": "4781.2",
+      "claimId": 4781,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-09T17:37:57.237Z",
+      "stratum": "matched",
+      "matchedIncidentId": 29,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 13,
+      "shortDescription": "SPAR Group announced the resignation of CFO Steven Hennen, with CEO William Linnane appointed as Interim CFO.",
+      "organizations": [
+        "spar"
+      ],
+      "extraLabel": "stevenhennen",
+      "citationUrls": [
+        "https://quantisnow.com/insight/sgrp-spar-group-inc-filed-sec-form-8-k-leadership-update"
+      ]
+    },
+    {
+      "unitId": "6225",
+      "claimId": 6225,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-09T23:37:57.305Z",
+      "stratum": "matched",
+      "matchedIncidentId": 20,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "BGSF, Inc. announced that Co-Chief Executive Officer Kelly Brown resigned from her position to pursue other interests.",
+      "organizations": [
+        "bgsf"
+      ],
+      "extraLabel": "kellybrown",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1474903/000147490326000107/bgsf-20261209.htm"
+      ]
+    },
+    {
+      "unitId": "10397",
+      "claimId": 10397,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-10T17:07:57.560Z",
+      "stratum": "matched",
+      "matchedIncidentId": 36,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 12,
+      "shortDescription": "PACCAR Inc announced that Chief Executive Officer Preston Feight will retire from the company and its Board of Directors on March 1, 2027, to be succeeded by Kevin D. Baney.",
+      "organizations": [
+        "paccar"
+      ],
+      "extraLabel": "prestonfeight",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/75362/000007536226000114/pcar-20261208.htm"
+      ]
+    },
+    {
+      "unitId": "11611",
+      "claimId": 11611,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-10T22:07:57.629Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "SIMPPLE Ltd. announced the resignation of CFO Goh Gary Yean Seng, effective December 10, 2026, and the appointment of Peng Chee Yong as his successor.",
+      "organizations": [
+        "simpple"
+      ],
+      "extraLabel": "gohgaryyeanseng",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPodIvqJcTemBi7-H7Jd4eIJwReqCqfCQeenmrr9syrgcN62dOSY886RIjTCSSA2ORvZq458mYscDymyV5keszGMa0eOh2AGwoDD-Bf5WI7iEl1nNx7eKp_WtqBCdFoC2p_GrH9bdL658Iee3LhA4NG2EzilvBbr82NlunTkJjGdjlIDLbp9DORNSg45yYjC6-AUhmmEY2WwdTcDN6hA7vRosdrl7AnsVgRYvKHgdAww=="
+      ]
+    },
+    {
+      "unitId": "6348",
+      "claimId": 6348,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-10T00:07:57.311Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Sumisho Air Lease Corporation announced the resignation of CFO Sabrina Lemmens, effective December 9, 2026.",
+      "organizations": [
+        "sumishoairlease"
+      ],
+      "extraLabel": "sabrinalemmens",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdR4c0Qqv_sZjjrmkqUIId_dU2afNQPhrdD51JTl9k93SVjQOmDSTA7jdPdYwLss7BfSVTgi9p0ha4Fvw5og-xNf2w2A85ib7fF0-S1LnbkHcjVkJrqx4sSHxZilo5qAfk10zSmx5PlQj-tDtkDVLJEAUwzvAGcB35HE_VDVAaYS3h4T9pjfJMUucHlKHatufRq2Ea5Abh0sSEbLG-Eq_Fni4="
+      ]
+    },
+    {
+      "unitId": "7010",
+      "claimId": 7010,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-10T02:52:57.348Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Rank One Computing Corporation announced a separation agreement with former CFO Cody Barnes following his resignation.",
+      "organizations": [
+        "rankonecomputing"
+      ],
+      "extraLabel": "codybarnes",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8OQNtMH-7necNOFQTKpHkZ5wJ_SZqqu7u4IVWSikz7cUt6zNZYC5qmfT_xa7p-HeJdIXxnmbdR5qdVrDT0PiYR3zatZv0_v7uVbrQJWUDbdfdyLkk4L-TDbEDa8hDmEtnjgFeuLzRpbzwawbt7X2c2D15X5777ENfg9W7Dv_QVMzreynSIlUW0qWM-QU4NZAJqU-DMpZfvcVnkxyt0MdaRz-DBsbau1Tib7qYYiNpMiwpCSZdEZlpcg=="
+      ]
+    },
+    {
+      "unitId": "11491.2",
+      "claimId": 11491,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-10T21:37:57.620Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 5,
+      "shortDescription": "Tidewater Inc. announced that CEO Quintin V. Kneen will retire effective December 31, 2026.",
+      "organizations": [
+        "tidewater"
+      ],
+      "extraLabel": "quintinkneen",
+      "citationUrls": [
+        "https://www.businesswire.com/news/home/20261210000000/en/Tidewater-Announces-Leadership-Transition"
+      ]
+    },
+    {
+      "unitId": "5781",
+      "claimId": 5781,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-09T21:52:57.283Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Corcept Therapeutics announced that CFO Atabak Mokari will step down to transition to the role of Chief Investment Officer, effective December 14, 2026.",
+      "organizations": [
+        "corcepttherapeuticsincorporated"
+      ],
+      "extraLabel": "atabakmokari",
+      "citationUrls": [
+        "https://www.businesswire.com/news/home/20261209005001/en/Corcept-Appoints-Joshua-Murray-as-Chief-Financial-Officer",
+        "https://www.investing.com/news/company-news/corcept-names-joshua-murray-as-cfo-mokari-shifts-to-new-role-93CH-3763798"
+      ]
+    },
+    {
+      "unitId": "6034.2",
+      "claimId": 6034,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-09T22:52:57.296Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 5,
+      "shortDescription": "Alumis Inc. announced that Chief Financial Officer John Schroer voluntarily resigned to pursue another professional opportunity, effective December 9, 2026. President and CEO Martin Babler was appointed interim principal financial officer.",
+      "organizations": [
+        "alumis"
+      ],
+      "extraLabel": "johnschroer",
+      "citationUrls": [
+        "https://www.stocktitan.net/news/ALMS/alumis-plans-to-cut-about-one-third-of-its-workforce-alms-8-k-20261209.html"
+      ]
+    },
+    {
+      "unitId": "11367.1",
+      "claimId": 11367,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-10T21:07:57.612Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 7,
+      "shortDescription": "Edison International announced that CEO Pedro J. Pizarro will retire on February 12, 2027, after 27 years with the company.",
+      "organizations": [
+        "edisoninternational"
+      ],
+      "extraLabel": "pedropizarro",
+      "citationUrls": [
+        "https://www.businesswire.com/news/home/20261210317603/en/Edison-International-Board-Elects-Steven-D.-Powell-as-Next-CEO-SCE-Board-Elects-Jill-C.-Anderson-President"
+      ]
+    },
+    {
+      "unitId": "409",
+      "claimId": 409,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-08T22:52:57.004Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 20,
+      "shortDescription": "Celularity Inc. announced that John M. Sprague will step down as Chief Financial Officer, effective December 20, 2026.",
+      "organizations": [
+        "celularity"
+      ],
+      "extraLabel": "johnsprague",
+      "citationUrls": [
+        "https://ca.investing.com/news/company-news/celularity-appoints-rhonda-rosen-as-new-chief-financial-officer-93CH-3762800"
+      ]
+    },
+    {
+      "unitId": "470",
+      "claimId": 470,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-08T23:07:57.006Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 5,
+      "shortDescription": "Huntington Ingalls Industries announced that CFO Tom Stiehle will retire after 40 years of service, effective March 1, 2027.",
+      "organizations": [
+        "huntingtoningallsindustries"
+      ],
+      "extraLabel": "tomstiehle",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1ahbzoYJO6RA95CIEUoLzIlQjWoe8gYDJO_6k-FvIVCv6gY0HxyZLnLR4JjI5mLoGWQVZEmTqVDpJrYMTrvtiRuzfA6iT-P0jg9OkWJSK8CDkIoEfUJ_5YF9t9u9t8WJyOjeJF8MhAj66-CtboxjcCpuY7M8x7JhoKXoGcHP7EQd29KYL8sSbfYd7X3H4CgdCL2cD1GSoC03_TmB6z1gLqlXUROYxSfKxs9v3f_Y="
+      ]
+    },
+    {
+      "unitId": "3796",
+      "claimId": 3796,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-09T13:22:57.193Z",
+      "stratum": "matched",
+      "matchedIncidentId": 26,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "TurboGen announced a leadership transition under which Ari (Arik) Alcalay will become Chief Executive Officer effective March 1, 2027, with Yaron Gilboa continuing as President.",
+      "organizations": [
+        "turbogen"
+      ],
+      "extraLabel": "yarongilboa",
+      "citationUrls": [
+        "http://business.thepilotnews.com/thepilotnews/article/gnwcq-2026-12-9-turbogen-announces-leadership-transition-to-support-shift-to-industrial-manufacturing-and-installations-in-the-us-and-europe"
+      ]
+    },
+    {
+      "unitId": "5834",
+      "claimId": 5834,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-09T22:07:57.286Z",
+      "stratum": "matched",
+      "matchedIncidentId": 20,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 11,
+      "shortDescription": "BGSF, Inc. filed an SEC Form 8-K reporting a leadership update: Kelly Brown resigned as Co-Chief Executive Officer and President of Property Management to pursue other interests.",
+      "organizations": [
+        "bgsf"
+      ],
+      "extraLabel": "kellybrown",
+      "citationUrls": [
+        "https://www.quantisnow.com/insight/bgsf-inc-filed-sec-form-8-k-leadership-update-regulation-fd-6822836"
+      ]
+    },
+    {
+      "unitId": "10199",
+      "claimId": 10199,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-10T16:22:57.550Z",
+      "stratum": "matched",
+      "matchedIncidentId": 36,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 17,
+      "shortDescription": "PACCAR announced that CEO Preston Feight will retire, with President Kevin D. Baney elected to succeed him as CEO and join the board effective March 1, 2027.",
+      "organizations": [
+        "paccar"
+      ],
+      "extraLabel": "prestonfeight",
+      "citationUrls": [
+        "https://www.tradingview.com/news/tradingview:d9ec2558cb376:0-paccar-elects-kevin-d-baney-ceo-as-preston-feight-retires/",
+        "https://www.quantisnow.com/insight/paccar-inc-filed-sec-form-8-k-leadership-update-regulation-fd-6823966"
+      ]
+    },
+    {
+      "unitId": "10511",
+      "claimId": 10511,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-10T17:37:57.564Z",
+      "stratum": "matched",
+      "matchedIncidentId": 35,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Jumia Technologies AG announced that Antoine Maillet-Mezeray, its finance and operations chief, will step down in 2027, with Renaud Glenisson named to take over finance and operations in April 2027.",
+      "organizations": [
+        "jumiatechnologiesag"
+      ],
+      "extraLabel": "antoinemailletmezeray",
+      "citationUrls": [
+        "https://techpoint.africa/news/jumia-finance-chief-exit/",
+        "https://innovation-village.com/jumia-finance-chief-leaves-2027/"
+      ]
+    },
+    {
+      "unitId": "4141",
+      "claimId": 4141,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-09T14:52:57.212Z",
+      "stratum": "matched",
+      "matchedIncidentId": 27,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 8,
+      "shortDescription": "Rave Restaurant Group announced a CEO departure and appointed Jay Rooney as interim president following the departure.",
+      "organizations": [
+        "raverestaurant"
+      ],
+      "extraLabel": "brandonsolano",
+      "citationUrls": [
+        "https://ca.investing.com/news/stock-market-news/rave-restaurant-group-appoints-jay-rooney-as-interim-president-after-ceo-departure-93CH-5004595"
+      ]
+    },
+    {
+      "unitId": "5893",
+      "claimId": 5893,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-09T22:22:57.290Z",
+      "stratum": "matched",
+      "matchedIncidentId": 15,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 38,
+      "shortDescription": "NVIDIA disclosed that CEO Jensen Huang had resigned effective Nov. 11, 2026 over code-of-conduct violations, forfeiting unvested equity, and was later reinstated as CEO with a $1 salary.",
+      "organizations": [
+        "nvidia"
+      ],
+      "extraLabel": "jensenhuang",
+      "citationUrls": [
+        "https://www.marketscreener.com/news/nvidia-ceo-huang-forfeited-189-million-in-unvested-equity-upon-resignation-bloomberg-reports-ce7850dbdd8cf727",
+        "https://www.morningstar.com/news/dow-jones/202612099452/nvidia-ceo-huang-reduces-salary-to-1-will-not-get-equity-grants-after-reinstatements"
+      ]
+    },
+    {
+      "unitId": "7239",
+      "claimId": 7239,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-10T03:52:57.380Z",
+      "stratum": "matched",
+      "matchedIncidentId": 13,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 6,
+      "shortDescription": "Honda announced a leadership change in which Toshihiro Mibe will leave the president and CEO role and move to chairperson, with Mahito Shikama appointed president and CEO effective April 1, 2027.",
+      "organizations": [
+        "hondamotor"
+      ],
+      "extraLabel": "toshihiromibe",
+      "citationUrls": [
+        "https://www.ainvest.com/news/honda-ousts-ceo-amid-2-point-6-billion-electric-vehicle-loss-2612/",
+        "https://www.business-standard.com/world-news/honda-replaces-ceo-after-2-6-bn-loss-on-evs-mahito-shikama-to-take-over-126121000121_1.html"
+      ]
+    },
+    {
+      "unitId": "9050",
+      "claimId": 9050,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-10T11:37:57.483Z",
+      "stratum": "matched",
+      "matchedIncidentId": 33,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "Cognition Therapeutics announced that its chief financial officer departed, with CEO Lisa Ricciardi taking on the financial role and a new accounting officer appointed.",
+      "organizations": [
+        "cognitiontherapeutics"
+      ],
+      "extraLabel": "johndoyle",
+      "citationUrls": [
+        "https://in.investing.com/news/assorted/cognition-therapeutics-cfo-departs-ceo-takes-on-financial-role-432SI-5750772",
+        "https://za.investing.com/news/stock-market-news/cognition-therapeutics-announces-cfo-departure-and-new-accounting-officer-appointment-93CH-4621682"
+      ]
+    },
+    {
+      "unitId": "2124",
+      "claimId": 2124,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-09T06:07:57.086Z",
+      "stratum": "matched",
+      "matchedIncidentId": 12,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 8,
+      "shortDescription": "Blaize founder Dinakar Munagala resigned as CEO of the AI chip company; CFO Martín Costas was named interim chief executive.",
+      "organizations": [
+        "blaizeholdings"
+      ],
+      "extraLabel": "dinakarmunagala",
+      "citationUrls": [
+        "https://www.bizjournals.com/sacramento/news/2026/12/08/blaize-ceo-resigns.html"
+      ]
+    },
+    {
+      "unitId": "885",
+      "claimId": 885,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-09T00:52:57.026Z",
+      "stratum": "matched",
+      "matchedIncidentId": 1,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 9,
+      "shortDescription": "Allot Ltd. confirmed a CFO transition, with Chief Financial Officer Liat Nahum departing by February 28, 2027.",
+      "organizations": [
+        "allot"
+      ],
+      "extraLabel": "liatnahum",
+      "citationUrls": [
+        "https://www.financial-news.co.uk/allot-announces-cfo-transition-as-nahum-departs-by-feb-2027/"
+      ]
+    },
+    {
+      "unitId": "4776",
+      "claimId": 4776,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-09T17:37:57.237Z",
+      "stratum": "matched",
+      "matchedIncidentId": 29,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 14,
+      "shortDescription": "SPAR Group announced that CEO William Linnane was appointed interim CFO following the resignation of its chief financial officer.",
+      "organizations": [
+        "spar"
+      ],
+      "extraLabel": "koribelzer",
+      "citationUrls": [
+        "https://www.investing.com/news/sec-filings/spar-group-appoints-ceo-william-linnane-as-interim-cfo-following-resignation-93CH-5077054",
+        "https://ca.investing.com/news/stock-market-news/spar-group-appoints-ceo-william-linnane-as-interim-cfo-following-resignation-93CH-5004870"
+      ]
+    },
+    {
+      "unitId": "9708",
+      "claimId": 9708,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-10T14:22:57.523Z",
+      "stratum": "matched",
+      "matchedIncidentId": 34,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 15,
+      "shortDescription": "Wearable Devices announced that co-founder and CEO Asher Dahan stepped down effective December 9, 2026, while remaining on the board. The company appointed Eli Zamir as its new CEO.",
+      "organizations": [
+        "wearabledevices"
+      ],
+      "extraLabel": "asherdahan",
+      "citationUrls": [
+        "https://www.stocktitan.net/sec-filings/WLDS/6-k-wearable-devices-ltd-current-report-foreign-issuer-bce00be02a58.html",
+        "https://uk.investing.com/news/assorted/wearable-devices-names-eli-zamir-as-ceo-dahan-steps-down-432SI-5030104",
+        "http://money.mymotherlode.com/clarkebroadcasting.mymotherlode/article/gnwcq-2026-12-10-wearable-devices-announces-co-founder-and-ceo-asher-dahan-to-step-down-appoints-eli-zamir-as-new-ceo"
+      ]
+    },
+    {
+      "unitId": "4835",
+      "claimId": 4835,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-09T17:52:57.239Z",
+      "stratum": "matched",
+      "matchedIncidentId": 28,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 6,
+      "shortDescription": "Alpha Modus Holdings disclosed a settlement agreement with CEO William Alessi under which Alessi agreed to resign from all positions upon a cash payment, according to coverage of the company's Form 8-K filing.",
+      "organizations": [
+        "alphamodusholdings"
+      ],
+      "extraLabel": "williamalessi",
+      "citationUrls": [
+        "https://www.ainvest.com/news/wire/item/alpha-modus-william-alessi-agrees-to-resign-from-all-positions-upon-cash-payment-sec-filing-2612/",
+        "https://kalkinemedia.com/us/news/announcements/alpha-modus-holdings-announces-ceo-settlement-subsidiary-transfer-co-ceo-dismissal-and-bitcoin-strategy"
+      ]
+    },
+    {
+      "unitId": "5960",
+      "claimId": 5960,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-09T22:37:57.293Z",
+      "stratum": "matched",
+      "matchedIncidentId": 31,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Starfighters Space announced that Chief Financial Officer David Whitney will resign effective December 20, 2026.",
+      "organizations": [
+        "starfightersspace"
+      ],
+      "extraLabel": "davidwhitney",
+      "citationUrls": [
+        "https://ng.investing.com/news/stock-market-news/starfighters-space-cfo-david-whitney-to-resign-effective-december-20-93CH-2852886"
+      ]
+    },
+    {
+      "unitId": "11860",
+      "claimId": 11860,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-10T23:07:57.643Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "The Hanover Insurance Group announced that Richard W. Lavey will become president and chief executive officer effective January 1, 2027, succeeding the current CEO, John C. Roche.",
+      "organizations": [
+        "hanoverinsurance"
+      ],
+      "extraLabel": "johnroche",
+      "citationUrls": [
+        "https://www.streetinsider.com/Corporate+News/Hanover+Insurance+names+Richard+Lavey+as+CEO+effective+January+2027/27463053.html",
+        "https://www.quantisnow.com/insight/hanover-insurance-group-inc-filed-sec-form-8-k-leadership-update-6824435"
+      ]
+    },
+    {
+      "unitId": "285",
+      "claimId": 285,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-08T22:22:56.999Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 7,
+      "shortDescription": "Huntington Ingalls Industries announced that Nicolas Schuck will become executive vice president and chief financial officer effective March 1, 2027, succeeding current CFO Tom Stiehle.",
+      "organizations": [
+        "huntingtoningallsindustries"
+      ],
+      "extraLabel": "tomstiehle",
+      "citationUrls": [
+        "https://www.gurufocus.com/news/9245826/huntington-ingalls-hii-names-nicolas-schuck-as-cfo-succeeding-tom-stiehle",
+        "https://seekingalpha.com/news/4680513-hii-announces-cfo-transition?source=generic_rss"
+      ]
+    },
+    {
+      "unitId": "11421",
+      "claimId": 11421,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-10T21:22:57.617Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 12,
+      "shortDescription": "Edison International announced that its board elected Steven D. Powell as the company’s next Chief Executive Officer, indicating a CEO transition from Pedro J. Pizarro.",
+      "organizations": [
+        "edisoninternational"
+      ],
+      "extraLabel": "pedropizarro",
+      "citationUrls": [
+        "https://lasvegassun.com/news/2026/dec/10/edison-international-board-elects-steven-d-powell-/"
+      ]
+    },
+    {
+      "unitId": "6766",
+      "claimId": 6766,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-10T01:52:57.336Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "AT&T disclosed separation-related retirement terms for CFO Pascal Desroches in a Form 8-K filing, indicating his departure/retirement from the CFO role.",
+      "organizations": [
+        "att"
+      ],
+      "extraLabel": "pascaldesroches",
+      "citationUrls": [
+        "https://www.gurufocus.com/news/9249105/att-t-finalizes-retirement-terms-for-cfo-pascal-desroches-and-executive-lori-m-lee"
+      ]
+    },
+    {
+      "unitId": "2529",
+      "claimId": 2529,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-09T07:52:57.110Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Blaize founder Dinakar Munagala resigned as CEO of the AI chip company; CFO Martín Costas was named interim chief executive.",
+      "organizations": [
+        "blaize"
+      ],
+      "extraLabel": "dinakarmunagala",
+      "citationUrls": [
+        "https://www.bizjournals.com/sacramento/news/2026/12/08/blaize-ceo-resigns.html"
+      ]
+    },
+    {
+      "unitId": "11666",
+      "claimId": 11666,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-10T22:22:57.631Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 10,
+      "shortDescription": "SIMPPLE Ltd. announced management changes including the resignation of Goh Gary Yean Seng as chief financial officer and the appointment of Peng Chee Yong as CFO and executive director.",
+      "organizations": [
+        "simpple"
+      ],
+      "extraLabel": "gohgaryyeanseng",
+      "citationUrls": [
+        "https://pluang.com/en/news-feed/simpple-tunjuk-ketua-dan-direktur-keuangan-baru",
+        "https://finance.yahoo.com/markets/stocks/articles/simpple-ltd-announces-board-management-220000000.html"
+      ]
+    },
+    {
+      "unitId": "168",
+      "claimId": 168,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-08T21:52:56.995Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "HII announced a CFO transition, electing Nicolas Schuck as executive vice president and chief financial officer effective March 1, 2027, succeeding current CFO Tom Stiehle.",
+      "organizations": [
+        "hii"
+      ],
+      "extraLabel": "tomstiehle",
+      "citationUrls": [
+        "https://www.globenewswire.com/news-release/2026/12/08/3417785/14858/en/hii-elects-nicolas-schuck-as-executive-vice-president-and-chief-financial-officer.html",
+        "https://seekingalpha.com/news/4680513-hii-announces-cfo-transition?source=generic_rss"
+      ]
+    },
+    {
+      "unitId": "5895",
+      "claimId": 5895,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-09T22:22:57.290Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "LENZ Therapeutics announced a CEO transition as it shifted VIZZ marketing toward direct-to-consumer advertising and reduced headcount.",
+      "organizations": [
+        "lenztherapeutics"
+      ],
+      "extraLabel": "eefschimmelpennink",
+      "citationUrls": [
+        "https://wisevoter.com/world/us/2026/12/09/lenz-therapeutics-vizz-direct-to-consumer-shift",
+        "https://www.fool.com/earnings/takeaways/2026/12/09/lenz-therapeutics-3-key-takeaways-for-long-term-investors/"
+      ]
+    },
+    {
+      "unitId": "5773",
+      "claimId": 5773,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-09T21:52:57.283Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 10,
+      "shortDescription": "Alumis disclosed that Chief Financial Officer John Schroer resigned effective December 9, 2026.",
+      "organizations": [
+        "alumis"
+      ],
+      "extraLabel": "johnschroer",
+      "citationUrls": [
+        "https://www.tradingview.com/news/tradingview:7e8a64641ce8e:0-alumis-cfo-john-schroer-resigns-cmo-j-rn-drappa-to-depart/"
+      ]
+    },
+    {
+      "unitId": "10136",
+      "claimId": 10136,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-10T16:07:57.549Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Jumia Technologies AG announced that finance and operations chief Antoine Maillet-Mezeray will step down in April 2027, with Renaud Glenisson named to take over finance and operations.",
+      "organizations": [
+        "jumiatechnologiesag"
+      ],
+      "extraLabel": "antoinemailletmezeray",
+      "citationUrls": [
+        "https://techpoint.africa/news/jumia-finance-chief-exit/"
+      ]
+    },
+    {
+      "unitId": "11420",
+      "claimId": 11420,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-10T21:22:57.617Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 11,
+      "shortDescription": "Tidewater announced a leadership transition in which Christopher T. Weber was appointed President and Chief Executive Officer effective January 1, 2027, succeeding Quintin V. Kneen.",
+      "organizations": [
+        "tidewater"
+      ],
+      "extraLabel": "quintinkneen",
+      "citationUrls": [
+        "https://www.streetinsider.com/Corporate+News/Tidewater+names+Christopher+Weber+as+CEO%2C+effective+Jan.+2027/27462958.html",
+        "http://business.thepilotnews.com/thepilotnews/article/bizwire-2026-12-10-tidewater-announces-leadership-transition"
+      ]
+    },
+    {
+      "unitId": "3513",
+      "claimId": 3513,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-09T12:07:57.162Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Jack in the Box Inc. was reported to have CFO Dawn Hooper exiting in April 2027.",
+      "organizations": [
+        "jackinbox"
+      ],
+      "extraLabel": "dawnhooper",
+      "citationUrls": [
+        "https://www.benzinga.com/analyst-stock-ratings/price-target/26/12/63985046/jack-in-the-box-likely-to-report-higher-q4-earnings-these-most-accurate-analysts-revise-forecasts-ahead-of-earnings-call"
+      ]
+    },
+    {
+      "unitId": "8586",
+      "claimId": 8586,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-10T09:37:57.458Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Halliburton Company, listed on the NYSE under ticker HAL, was reported to have announced a planned chief executive succession/CEO transition.",
+      "organizations": [
+        "halliburton"
+      ],
+      "extraLabel": "jeffmiller",
+      "citationUrls": [
+        "https://kalkinemedia.com/us/stocks/value/what-did-halliburton-nysehal-announce-about-its-planned-ceo-transition"
+      ]
+    },
+    {
+      "unitId": "6026",
+      "claimId": 6026,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-09T22:52:57.296Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Rank One Computing entered into a separation agreement with former CFO Cody Barnes, reflecting his departure from the chief financial officer role.",
+      "organizations": [
+        "rankonecomputing"
+      ],
+      "extraLabel": "codybarnes",
+      "citationUrls": [
+        "https://www.investing.com/news/sec-filings/rank-one-computing-enters-separation-agreement-with-former-cfo-cody-barnes-93CH-5077646"
+      ]
+    },
+    {
+      "unitId": "1302",
+      "claimId": 1302,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-09T02:37:57.046Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 9,
+      "shortDescription": "Snowflake appointed Brad Floering as chief financial officer, succeeding Brian Robins, who departed for personal reasons.",
+      "organizations": [
+        "snowflake"
+      ],
+      "extraLabel": "brianrobins",
+      "citationUrls": [
+        "https://sg.finance.yahoo.com/news/snowflake-snow-appoints-brad-floering-020724944.html"
+      ]
+    },
+    {
+      "unitId": "5653",
+      "claimId": 5653,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-09T21:22:57.274Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 10,
+      "shortDescription": "Corcept announced that Atabak Mokari, its CFO for five years, will move out of the CFO role to become chief investment officer, with Joshua Murray taking over as chief financial officer on December 14, 2026.",
+      "organizations": [
+        "corcepttherapeuticsincorporated"
+      ],
+      "extraLabel": "atabakmokari",
+      "citationUrls": [
+        "https://www.stocktitan.net/news/CORT/corcept-appoints-joshua-murray-as-chief-financial-pof46mmvdl6o.html"
+      ]
+    },
+    {
+      "unitId": "6150",
+      "claimId": 6150,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-09T23:22:57.302Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "XTI Aerospace disclosed that David E. Brody notified the board on December 2, 2026 that he would resign, effective December 4, 2026; the company also reported an interim CEO-related board appointment.",
+      "organizations": [
+        "xtiaerospace"
+      ],
+      "extraLabel": "davidbrody",
+      "citationUrls": [
+        "https://www.tipranks.com/news/company-announcements/xti-aerospace-appoints-interim-ceo-to-board-of-directors"
+      ]
+    },
+    {
+      "unitId": "4023",
+      "claimId": 4023,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T14:22:57.206Z",
+      "stratum": "matched",
+      "matchedIncidentId": 11,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Cryoport announced the retirement of Chief Financial Officer Robert S. Stefanovich and the appointment of Karl Schmidt as new CFO effective April 1, 2027.",
+      "organizations": [
+        "cryoport"
+      ],
+      "extraLabel": "robertstefanovich",
+      "citationUrls": [
+        "https://equireason.com/lists/executive-changes"
+      ]
+    },
+    {
+      "unitId": "224",
+      "claimId": 224,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-08T22:07:56.997Z",
+      "stratum": "matched",
+      "matchedIncidentId": 1,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 10,
+      "shortDescription": "Allot announced that Chief Financial Officer Liat Nahum will leave the company to pursue other opportunities, continuing in her role through February 28, 2027 to support an orderly transition. The company has begun a formal search for a successor.",
+      "organizations": [
+        "allot"
+      ],
+      "extraLabel": "liatnahum",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1365767/000117891326005576/zk2636591.htm",
+        "https://www.sec.gov/Archives/edgar/data/1365767/000117891326005576/exhibit_99-1.htm"
+      ]
+    },
+    {
+      "unitId": "461",
+      "claimId": 461,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-08T23:07:57.006Z",
+      "stratum": "matched",
+      "matchedIncidentId": 2,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 9,
+      "shortDescription": "WSFS Financial Corporation announced that David Burg will transition from Executive Vice President and Chief Financial Officer to Executive Vice President and Chief Operating Officer, effective April 1, 2027. The company said it has commenced a search for a new Chief Financial Officer.",
+      "organizations": [
+        "wsfsfinancial"
+      ],
+      "extraLabel": "davidburg",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/828944/000082894426000040/wsfs-20261203.htm"
+      ]
+    },
+    {
+      "unitId": "9289",
+      "claimId": 9289,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-10T12:37:57.499Z",
+      "stratum": "matched",
+      "matchedIncidentId": 33,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 15,
+      "shortDescription": "Cognition Therapeutics disclosed that CFO John Doyle left the company effective December 4, 2026; CEO Lisa Ricciardi was appointed principal financial officer effective the same date, and Robert Horn was appointed principal accounting officer effective December 7, 2026.",
+      "organizations": [
+        "cognitiontherapeutics"
+      ],
+      "extraLabel": "johndoyle",
+      "citationUrls": [
+        "https://www.stocktitan.net/sec-filings/CGTX/8-k-cognition-therapeutics-inc-reports-material-event-5c1eaa6ec811.html"
+      ]
+    },
+    {
+      "unitId": "581",
+      "claimId": 581,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-08T23:37:57.012Z",
+      "stratum": "matched",
+      "matchedIncidentId": 18,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Sui Group Holdings disclosed that its board approved the termination of Douglas M. Polinsky as Chief Executive Officer, by mutual agreement, effective November 30, 2026.",
+      "organizations": [
+        "suiholdingslimited"
+      ],
+      "extraLabel": "douglaspolinsky",
+      "citationUrls": [
+        "https://oqro.io/red-flags/ceo-cfo-departures",
+        "https://www.vestalchemy.com/stock-analysis/corporate-action?ticker=&type=management_change"
+      ]
+    },
+    {
+      "unitId": "4482",
+      "claimId": 4482,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T16:22:57.226Z",
+      "stratum": "matched",
+      "matchedIncidentId": 27,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 8,
+      "shortDescription": "Rave Restaurant Group filed a Form 8-K disclosing that its board terminated the services of CEO Brandon Solano effective immediately on December 8, 2026. CFO Jay Rooney was appointed interim president and principal executive officer while retaining his CFO role.",
+      "organizations": [
+        "raverestaurant"
+      ],
+      "extraLabel": "brandonsolano",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/718332/000114036126047465/ef20087401_8k.htm",
+        "https://www.stocktitan.net/sec-filings/RAVE/8-k-rave-restaurant-group-inc-reports-material-event-3b2717b562be.html"
+      ]
+    },
+    {
+      "unitId": "7705",
+      "claimId": 7705,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-10T05:52:57.410Z",
+      "stratum": "matched",
+      "matchedIncidentId": 32,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Exodus Movement disclosed a CFO transition in which Suzanne Doerfer was appointed interim Chief Financial Officer and principal financial and accounting officer, succeeding James Gernetzke, effective December 4, 2026. Gernetzke will move to Chief Business Officer effective December 9, 2026.",
+      "organizations": [
+        "exodusmovement"
+      ],
+      "extraLabel": "jamesgernetzke",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1821534/000119312526492213/d180912d8k.htm",
+        "https://www.investing.com/news/sec-filings/exodus-movement-appoints-suzanne-doerfer-as-interim-cfo-james-gernetzke-named-chief-business-officer-93CH-5077768"
+      ]
+    },
+    {
+      "unitId": "8466",
+      "claimId": 8466,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-10T09:07:57.450Z",
+      "stratum": "matched",
+      "matchedIncidentId": 15,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "NVIDIA disclosed in a Form 8-K that Jen-Hsun Huang resigned as President and Chief Executive Officer on November 11, 2026 due to violations of the company's Code of Conduct and Conflict of Interest Policy, forfeiting unvested equity awards; the filing also states he was later reinstated as President and CEO after an interim period in which CFO Colette Kress served as interim CEO.",
+      "organizations": [
+        "nvidia"
+      ],
+      "extraLabel": "jenhsunhuang",
+      "citationUrls": [
+        "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001045810/0ad2360f-2210-48b0-be27-c38b3268abbf.pdf",
+        "https://signal8.ai/sec-filings/0001045810-26-000100"
+      ]
+    },
+    {
+      "unitId": "10073",
+      "claimId": 10073,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-10T15:52:57.544Z",
+      "stratum": "matched",
+      "matchedIncidentId": 34,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 8,
+      "shortDescription": "Wearable Devices Ltd. announced that co-founder and CEO Asher Dahan stepped down from the CEO role to pursue new challenges and opportunities, while continuing to serve on the board. Eli Zamir succeeded him as CEO effective December 9, 2026.",
+      "organizations": [
+        "wearabledevices"
+      ],
+      "extraLabel": "asherdahan",
+      "citationUrls": [
+        "https://www.globenewswire.com/de/news-release/2026/12/10/3419100/0/en/wearable-devices-announces-co-founder-and-ceo-asher-dahan-to-step-down-appoints-eli-zamir-as-new-ceo.html"
+      ]
+    },
+    {
+      "unitId": "462",
+      "claimId": 462,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-08T23:07:57.006Z",
+      "stratum": "matched",
+      "matchedIncidentId": 7,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 6,
+      "shortDescription": "Pineapple Financial disclosed that CEO Shubha Dasgupta resigned as Chief Executive Officer and director, effective immediately, based on resignation letters dated November 25, 2026 and received by the board on December 1, 2026. The board appointed Usman Maher, previously CFO and Chief Strategy Officer, as Interim CEO on December 5, 2026.",
+      "organizations": [
+        "pineapplefinancial"
+      ],
+      "extraLabel": "shubhadasgupta",
+      "citationUrls": [
+        "https://stockdocs.dev/news/papl-2026-12-07-pineapple-financial-ceo-and-operating-chief-resign-company-alleges-una"
+      ]
+    },
+    {
+      "unitId": "763",
+      "claimId": 763,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T00:22:57.020Z",
+      "stratum": "matched",
+      "matchedIncidentId": 20,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 9,
+      "shortDescription": "BGSF announced that Co-Chief Executive Officer and President of Property Management Kelly Brown resigned to pursue other interests; Keith Schroeder remains chief executive officer and chief financial officer while the board begins a search for a new CEO.",
+      "organizations": [
+        "bgsf"
+      ],
+      "extraLabel": "kellybrown",
+      "citationUrls": [
+        "https://www.quantisnow.com/news?ticker=BOE"
+      ]
+    },
+    {
+      "unitId": "3626",
+      "claimId": 3626,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T12:37:57.168Z",
+      "stratum": "matched",
+      "matchedIncidentId": 4,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Tripadvisor disclosed that Matt Goldberg will resign as Chief Executive Officer, President and director effective January 4, 2027, with Alex Dichter appointed interim CEO effective the same date while the board searches for a permanent successor.",
+      "organizations": [
+        "tripadvisor"
+      ],
+      "extraLabel": "mattgoldberg",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1526520/000119312526489916/trip-20261204.htm"
+      ]
+    },
+    {
+      "unitId": "4955",
+      "claimId": 4955,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T18:22:57.242Z",
+      "stratum": "matched",
+      "matchedIncidentId": 29,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "SPAR Group disclosed that Steven Hennen notified the company of his resignation as Chief Financial Officer, Secretary and Treasurer, with the company electing an earlier effective date so he ceased serving as an officer and employee on December 4, 2026; CEO William Linnane was appointed Interim CFO.",
+      "organizations": [
+        "spar"
+      ],
+      "extraLabel": "stevenhennen",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1004989/000143774926039211/0001437749-26-039211.txt"
+      ]
+    },
+    {
+      "unitId": "4310",
+      "claimId": 4310,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T15:37:57.219Z",
+      "stratum": "matched",
+      "matchedIncidentId": 26,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "TurboGen announced that Yaron Gilboa will step down as Chief Executive Officer effective March 1, 2027, while continuing as President for at least nine months; Ari (Arik) Alcalay was appointed to succeed him as CEO.",
+      "organizations": [
+        "turbogen"
+      ],
+      "extraLabel": "yarongilboa",
+      "citationUrls": [
+        "https://www.advfn.com/stock-market/NASDAQ/TRBG/stock-news/99870490/form-6-k-report-of-foreign-issuer-rules-13a-16"
+      ]
+    },
+    {
+      "unitId": "5126",
+      "claimId": 5126,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T19:07:57.254Z",
+      "stratum": "matched",
+      "matchedIncidentId": 28,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "Alpha Modus Holdings disclosed that its board terminated Wenlong Tong as Co-CEO of the company on December 8, 2026, after the board said it had not approved a press release announcing an agreement to acquire a 51% stake in CycleX.",
+      "organizations": [
+        "alphamodusholdings"
+      ],
+      "extraLabel": "wenlongtong",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1862463/000149315226055968/form8-k.htm"
+      ]
+    },
+    {
+      "unitId": "3172",
+      "claimId": 3172,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T10:37:57.143Z",
+      "stratum": "matched",
+      "matchedIncidentId": 21,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Loop Industries disclosed that Daniel Solomita resigned as CEO, President and Board member on November 25, 2026, and that Adel Essaddam was appointed Interim CEO and director effective the same date.",
+      "organizations": [
+        "loopindustries"
+      ],
+      "extraLabel": "danielsolomita",
+      "citationUrls": [
+        "https://newsfilter.io/articles/loop-industries-inc-8-k-item-5-02-00f362a2ce5e5519a30d875b148134e1"
+      ]
+    },
+    {
+      "unitId": "2990",
+      "claimId": 2990,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T09:52:57.134Z",
+      "stratum": "matched",
+      "matchedIncidentId": 23,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Air Products and Chemicals disclosed that the company and Chief Financial Officer Melissa Schaeffer mutually agreed that she will resign effective December 31, 2026, with Benjamin M. Hussa to succeed her as CFO effective January 1, 2027.",
+      "organizations": [
+        "airproductsandchemicals"
+      ],
+      "extraLabel": "melissaschaeffer",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/2969/000119312526487753/d200108d8k.htm"
+      ]
+    },
+    {
+      "unitId": "7703",
+      "claimId": 7703,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-10T05:52:57.410Z",
+      "stratum": "matched",
+      "matchedIncidentId": 31,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 5,
+      "shortDescription": "Starfighters Space disclosed that David Whitney notified the company on December 3, 2026 of his resignation as Chief Financial Officer, effective December 20, 2026. The company said it has begun a search for a replacement.",
+      "organizations": [
+        "starfightersspace"
+      ],
+      "extraLabel": "davidwhitney",
+      "citationUrls": [
+        "https://ph.investing.com/news/stock-market-news/starfighters-space-cfo-david-whitney-to-resign-effective-december-20-93CH-2745195",
+        "https://www.sec.gov/Archives/edgar/data/1947016/000106299326006459/form8k.htm"
+      ]
+    },
+    {
+      "unitId": "12226",
+      "claimId": 12226,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-11T00:37:57.672Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Tidewater announced a CEO transition in which Christopher Weber will become Chief Executive Officer effective January 1, 2027, succeeding retiring CEO Quintin Kneen, who will serve as an advisor through December 2027.",
+      "organizations": [
+        "tidewater"
+      ],
+      "extraLabel": "quintinkneen",
+      "citationUrls": [
+        "https://newsfilter.io/"
+      ]
+    },
+    {
+      "unitId": "4024",
+      "claimId": 4024,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T14:22:57.206Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "CONMED Corp. reported that Sheri Savage resigned as Chief Financial Officer effective December 3, 2026.",
+      "organizations": [
+        "conmed"
+      ],
+      "extraLabel": "sherisavage",
+      "citationUrls": [
+        "https://theesa.io/management-changes"
+      ]
+    },
+    {
+      "unitId": "3171",
+      "claimId": 3171,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T10:37:57.143Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Avai Bio disclosed that Vitalis Racius resigned as Chief Financial Officer, Treasurer and Board Director effective November 30, 2026, citing personal reasons; Natalija Tunevic was appointed Interim Chief Financial Officer and Treasurer effective the same date.",
+      "organizations": [
+        "avaibio"
+      ],
+      "extraLabel": "vitalisracius",
+      "citationUrls": [
+        "https://newsfilter.io/articles/avai-bio-inc-8-k-item-5-02-49653d86be9450a7a7327a3d0bc30065"
+      ]
+    },
+    {
+      "unitId": "3168",
+      "claimId": 3168,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T10:37:57.143Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Progress Software disclosed that Loren Jarrett was appointed President and CEO effective December 1, 2026, succeeding retiring CEO Yogesh K. Gupta, who will serve as a non-officer strategic advisor through fiscal 2027 and remain on the board through his current term.",
+      "organizations": [
+        "progresssoftware"
+      ],
+      "extraLabel": "yogeshgupta",
+      "citationUrls": [
+        "https://newsfilter.io/articles/progress-software-corp-ma-8-k-item-5-02-63c285b97a445045980eb6c917d65430"
+      ]
+    },
+    {
+      "unitId": "12225",
+      "claimId": 12225,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-11T00:37:57.672Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "SIMPPLE Ltd. announced that Goh Gary Yean Seng resigned as Chief Financial Officer, effective December 10, 2026, for personal reasons and not due to any disagreement with the company. Peng Chee Yong was appointed Chief Financial Officer and Executive Director effective the same date.",
+      "organizations": [
+        "simpple"
+      ],
+      "extraLabel": "gohgaryyeanseng",
+      "citationUrls": [
+        "https://www.quantisnow.com/news?ticker=AMPG",
+        "https://www.streetinsider.com/Globe%2BNewswire/27088938.html"
+      ]
+    },
+    {
+      "unitId": "1891",
+      "claimId": 1891,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T05:07:57.076Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "HII announced that Tom Stiehle will retire after 40 years of service; Nicolas Schuck was elected executive vice president and chief financial officer effective March 1, 2027.",
+      "organizations": [
+        "hii"
+      ],
+      "extraLabel": "tomstiehle",
+      "citationUrls": [
+        "https://www.quantisnow.com/news?ticker=CRWV"
+      ]
+    },
+    {
+      "unitId": "584",
+      "claimId": 584,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-08T23:37:57.012Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 8,
+      "shortDescription": "Dermata Therapeutics disclosed that it terminated all remaining employees and executive officers without cause, including Gerald Proehl, its President and Chief Executive Officer, effective concurrent with its bankruptcy filing.",
+      "organizations": [
+        "dermatatherapeutics"
+      ],
+      "extraLabel": "geraldproehl",
+      "citationUrls": [
+        "https://oqro.io/red-flags/ceo-cfo-departures"
+      ]
+    },
+    {
+      "unitId": "3166",
+      "claimId": 3166,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T10:37:57.143Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Remix Therapeutics disclosed that William Chou resigned as principal executive officer and director on November 24, 2026, at closing, and that Peter G. Smith was appointed President, CEO and Board Chair.",
+      "organizations": [
+        "remixtherapeutics"
+      ],
+      "extraLabel": "williamchou",
+      "citationUrls": [
+        "https://newsfilter.io/articles/remix-therapeutics-inc-8-k-item-5-02-c82d0a1384415a6aa5c5c7c61432d85d"
+      ]
+    },
+    {
+      "unitId": "3167",
+      "claimId": 3167,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T10:37:57.143Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Northrop Grumman disclosed that Thomas H. Jones will retire effective February 19, 2027, remain in his role through 2026, and then serve in an advisory capacity until retirement.",
+      "organizations": [
+        "northropgrumman"
+      ],
+      "extraLabel": "thomasjones",
+      "citationUrls": [
+        "https://newsfilter.io/articles/northrop-grumman-corp-de-8-k-item-5-02-a614b292d2de58afacda2e473c43f1de"
+      ]
+    },
+    {
+      "unitId": "764",
+      "claimId": 764,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T00:22:57.020Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Valion Bio disclosed that Lisa Wolf notified the special committee of her voluntary resignation from her positions as president, chief operating officer and chief financial officer, effective December 11, 2026.",
+      "organizations": [
+        "valionbio"
+      ],
+      "extraLabel": "lisawolf",
+      "citationUrls": [
+        "https://www.stockwatch.live/us"
+      ]
+    },
+    {
+      "unitId": "3170",
+      "claimId": 3170,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T10:37:57.143Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Dynatrace disclosed a CFO transition in which Brian Mulroy was appointed Executive Vice President, Chief Financial Officer, Treasurer and Principal Financial Officer effective December 1, 2026, replacing former CFO James Benson, who will remain as an advisor through June 2027.",
+      "organizations": [
+        "dynatrace"
+      ],
+      "extraLabel": "jamesbenson",
+      "citationUrls": [
+        "https://newsfilter.io/articles/dynatrace-inc-8-k-item-5-02-0fd817a7c63f5fc8bb5157e882055142"
+      ]
+    },
+    {
+      "unitId": "225",
+      "claimId": 225,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-08T22:07:56.997Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "Dave & Buster's announced the appointment of Reid Grandle as Chief Financial Officer, effective December 7, 2026; in connection with the appointment, Cory Hatton ceased serving as Interim Chief Financial Officer and principal financial officer and will continue in a senior finance leadership role.",
+      "organizations": [
+        "davebustersentertainment"
+      ],
+      "extraLabel": "coryhatton",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1525769/000152576926000045/play-20261203.htm",
+        "https://www.sec.gov/Archives/edgar/data/1525769/000152576926000045/play-202612726transitionxe.htm"
+      ]
+    },
+    {
+      "unitId": "3163",
+      "claimId": 3163,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T10:37:57.143Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Ur-Energy disclosed that Roger L. Smith retired as Chief Financial Officer and Chief Administrative Officer effective December 1, 2026, and that Jade Walle was appointed Chief Financial Officer effective December 2, 2026.",
+      "organizations": [
+        "urenergy"
+      ],
+      "extraLabel": "rogersmith",
+      "citationUrls": [
+        "https://newsfilter.io/articles/ur-energy-inc-8-k-a-item-5-02-d62d0ba2aba95d098dfec62e1016e1d9"
+      ]
+    },
+    {
+      "unitId": "7178",
+      "claimId": 7178,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-10T03:37:57.368Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 5,
+      "shortDescription": "Corcept Therapeutics announced that Joshua Murray will become Chief Financial Officer effective December 14, 2026, and that current CFO Atabak Mokari will transition to the new role of Chief Investment Officer, responsible for investor relations and corporate development.",
+      "organizations": [
+        "corcepttherapeuticsincorporated"
+      ],
+      "extraLabel": "atabakmokari",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1088856/000119312526492071/d156863dex991.htm"
+      ]
+    },
+    {
+      "unitId": "8927",
+      "claimId": 8927,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-10T11:07:57.476Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Alumis Inc. disclosed that Chief Financial Officer John Schroer voluntarily resigned to pursue another professional opportunity, effective December 9, 2026; Martin Babler was appointed interim principal financial officer and Denise Winn interim principal accounting officer.",
+      "organizations": [
+        "alumis"
+      ],
+      "extraLabel": "johnschroer",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1847367/000110465926135956/tm2631443d1_8k.htm"
+      ]
+    },
+    {
+      "unitId": "3164",
+      "claimId": 3164,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T10:37:57.143Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "Toppoint Holdings disclosed that Hok C Chan resigned as CEO, chair and director effective November 23, 2026, with Chung Ming Bruce Hui appointed CEO and chair effective the same date.",
+      "organizations": [
+        "toppointholdings"
+      ],
+      "extraLabel": "hokchan",
+      "citationUrls": [
+        "https://newsfilter.io/articles/toppoint-holdings-inc-8-k-item-5-02-29e08112bb9a51ed916c0ef4e6bf0bc7"
+      ]
+    },
+    {
+      "unitId": "283",
+      "claimId": 283,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-08T22:22:56.999Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 10,
+      "shortDescription": "Huntington Ingalls Industries announced that Thomas E. Stiehle, its Executive Vice President and Chief Financial Officer, will retire effective March 1, 2027. Nicolas G. Schuck was elected Executive Vice President and Chief Financial Officer, effective March 1, 2027.",
+      "organizations": [
+        "huntingtoningallsindustries"
+      ],
+      "extraLabel": "thomasstiehle",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/1501585/000150158526000063/hii-20261204.htm",
+        "https://www.sec.gov/Archives/edgar/data/1501585/000150158526000063/hiiform8-kxex991120826.htm"
+      ]
+    },
+    {
+      "unitId": "6086",
+      "claimId": 6086,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T23:07:57.299Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Sumisho Air Lease reported that Sabrina Lemmens resigned from her CFO, principal financial officer, principal accounting officer, and director roles, effective December 9, 2026, while remaining a non-officer employee through February 12, 2027 to assist the transition. Conor O'Byrne was appointed interim CFO, principal financial officer, and principal accounting officer.",
+      "organizations": [
+        "sumishoairlease"
+      ],
+      "extraLabel": "sabrinalemmens",
+      "citationUrls": [
+        "https://www.stocktitan.net/sec-filings/AL/8-k-sumisho-air-lease-corp-reports-material-event-a4243b2b00cd.html"
+      ]
+    },
+    {
+      "unitId": "3169",
+      "claimId": 3169,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T10:37:57.143Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Protara Therapeutics disclosed that Jesse Shefferman ceased serving as CEO and director and transitioned to a non-employee Founder and Advisor role effective November 30, 2026; Barry Flannelly was appointed CEO and principal executive officer effective the same date.",
+      "organizations": [
+        "protaratherapeutics"
+      ],
+      "extraLabel": "jesseshefferman",
+      "citationUrls": [
+        "https://newsfilter.io/articles/protara-therapeutics-inc-8-k-item-5-02-fe234a58b18a5c878657c144c53a058a"
+      ]
+    },
+    {
+      "unitId": "644",
+      "claimId": 644,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-08T23:52:57.015Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 6,
+      "shortDescription": "Celularity disclosed that CFO John M. Sprague will leave the role effective December 20, 2026, and Rhonda Rosen will succeed him as fractional CFO, principal financial officer and principal accounting officer via SeatonHill Partners.",
+      "organizations": [
+        "celularity"
+      ],
+      "extraLabel": "johnsprague",
+      "citationUrls": [
+        "https://www.quantisnow.com/insight/celularity-inc-filed-sec-form-8-k-leadership-update-6821282"
+      ]
+    },
+    {
+      "unitId": "4139",
+      "claimId": 4139,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-09T14:52:57.212Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Cartesian Growth Corporation II disclosed that Beth Michelson notified the company on December 7, 2026 of her resignation as Chief Financial Officer and director; the board appointed Martin Biely as Chief Financial Officer and director effective December 8, 2026.",
+      "organizations": [
+        "cartesiangrowthii"
+      ],
+      "extraLabel": "bethmichelson",
+      "citationUrls": [
+        "https://www.stocktitan.net/sec-filings/RENEF/8-k-cartesian-growth-corp-ii-reports-material-event-98397588d541.html",
+        "https://signal8.ai/sec-filings/0001185185-26-005867"
+      ]
+    },
+    {
+      "unitId": "4031",
+      "claimId": 4031,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-09T14:37:57.208Z",
+      "stratum": "matched",
+      "matchedIncidentId": 27,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 139,
+      "shortDescription": "CEO terminated",
+      "organizations": [
+        "raverestaurant"
+      ],
+      "extraLabel": "brandonsolano",
+      "citationUrls": [
+        "https://ca.investing.com/news/stock-market-news/rave-restaurant-group-appoints-jay-rooney-as-interim-president-after-ceo-departure-93CH-5004595"
+      ]
+    },
+    {
+      "unitId": "11",
+      "claimId": 11,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 11,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 195,
+      "shortDescription": "CFO Retirement",
+      "organizations": [
+        "cryoport"
+      ],
+      "extraLabel": "robertstefanovich",
+      "citationUrls": [
+        "https://www.prnewswire.com/news-releases/cryoport-announces-chief-financial-officer-transition-plans-302958822.html"
+      ]
+    },
+    {
+      "unitId": "16",
+      "claimId": 16,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 16,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 161,
+      "shortDescription": "CEO retirement",
+      "organizations": [
+        "brunswick"
+      ],
+      "extraLabel": "davidfoulkes",
+      "citationUrls": [
+        "https://kalkinemedia.com/us/news/announcements/brunswick-corporation-announces-30000-monthly-consulting-contract-with-retiring-ceo-david-m-foulkes"
+      ]
+    },
+    {
+      "unitId": "3576",
+      "claimId": 3576,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-09T12:37:57.168Z",
+      "stratum": "matched",
+      "matchedIncidentId": 25,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 147,
+      "shortDescription": "CEO transition to executive chairman",
+      "organizations": [
+        "glasshousebrands"
+      ],
+      "extraLabel": "kylekazan",
+      "citationUrls": [
+        "https://kalkine.ca/news/healthcare/leadership-handover-at-glass-house-brands-inc-neoglasau-graham-farrar-named-ceo-as-headquarters-shifts-to-camarillo-farm"
+      ]
+    },
+    {
+      "unitId": "14",
+      "claimId": 14,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 14,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 176,
+      "shortDescription": "CEO departure at transaction closing",
+      "organizations": [
+        "bumble"
+      ],
+      "extraLabel": "whitneywolfeherd",
+      "citationUrls": [
+        "https://finance.biggo.com/news/bb98abb9-da64-4c72-a354-d8e5acbf46ac"
+      ]
+    },
+    {
+      "unitId": "2",
+      "claimId": 2,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 2,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 208,
+      "shortDescription": "Burg to become COO",
+      "organizations": [
+        "wsfsfinancial"
+      ],
+      "extraLabel": "davidburg",
+      "citationUrls": [
+        "https://www.quantisnow.com/insight/wsfs-financial-corporation-filed-sec-form-8-k-leadership-update-regulation-6820339"
+      ]
+    },
+    {
+      "unitId": "5783",
+      "claimId": 5783,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-09T22:07:57.286Z",
+      "stratum": "matched",
+      "matchedIncidentId": 31,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 109,
+      "shortDescription": "CFO resignation",
+      "organizations": [
+        "starfightersspace"
+      ],
+      "extraLabel": "davidwhitney",
+      "citationUrls": [
+        "https://ng.investing.com/news/stock-market-news/starfighters-space-cfo-david-whitney-to-resign-effective-december-20-93CH-2852886"
+      ]
+    },
+    {
+      "unitId": "6162",
+      "claimId": 6162,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-09T23:37:57.305Z",
+      "stratum": "matched",
+      "matchedIncidentId": 32,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 103,
+      "shortDescription": "Transitioned to chief business officer",
+      "organizations": [
+        "exodusmovement"
+      ],
+      "extraLabel": "jamesgernetzke",
+      "citationUrls": [
+        "https://www.investing.com/news/sec-filings/exodus-movement-appoints-suzanne-doerfer-as-interim-cfo-james-gernetzke-named-chief-business-officer-93CH-5077768"
+      ]
+    },
+    {
+      "unitId": "4724",
+      "claimId": 4724,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-09T17:37:57.237Z",
+      "stratum": "matched",
+      "matchedIncidentId": 28,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 127,
+      "shortDescription": "Co-CEO termination",
+      "organizations": [
+        "alphamodusholdings"
+      ],
+      "extraLabel": "wenlongtong",
+      "citationUrls": [
+        "https://kalkinemedia.com/us/news/announcements/alpha-modus-holdings-announces-ceo-settlement-subsidiary-transfer-co-ceo-dismissal-and-bitcoin-strategy"
+      ]
+    },
+    {
+      "unitId": "3745",
+      "claimId": 3745,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-09T13:22:57.193Z",
+      "stratum": "matched",
+      "matchedIncidentId": 26,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 144,
+      "shortDescription": "CEO transition to president",
+      "organizations": [
+        "turbogen"
+      ],
+      "extraLabel": "yarongilboa",
+      "citationUrls": [
+        "http://business.thepilotnews.com/thepilotnews/article/gnwcq-2026-12-9-turbogen-announces-leadership-transition-to-support-shift-to-industrial-manufacturing-and-installations-in-the-us-and-europe"
+      ]
+    },
+    {
+      "unitId": "1",
+      "claimId": 1,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 1,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 208,
+      "shortDescription": "CFO departure",
+      "organizations": [
+        "allot"
+      ],
+      "extraLabel": "liatnahum",
+      "citationUrls": [
+        "https://markets.financialcontent.com/stocks/article/gnwcq-2026-12-8-allot-announces-cfo-transition"
+      ]
+    },
+    {
+      "unitId": "24",
+      "claimId": 24,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 23,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 64,
+      "shortDescription": "CFO Departure",
+      "organizations": [
+        "airproducts"
+      ],
+      "extraLabel": "melissaschaeffer",
+      "citationUrls": [
+        "https://www.stocktitan.net/news/APD/air-products-appoints-ben-hussa-chief-financial-d7faurueslz5.html"
+      ]
+    },
+    {
+      "unitId": "10337",
+      "claimId": 10337,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-10T17:07:57.560Z",
+      "stratum": "matched",
+      "matchedIncidentId": 35,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 33,
+      "shortDescription": "CFO Departure",
+      "organizations": [
+        "jumia"
+      ],
+      "extraLabel": "antoinemailletmezeray",
+      "citationUrls": [
+        "https://innovation-village.com/jumia-finance-chief-leaves-2027/"
+      ]
+    },
+    {
+      "unitId": "10",
+      "claimId": 10,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 10,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 196,
+      "shortDescription": "Fired for cause",
+      "organizations": [
+        "accenture"
+      ],
+      "extraLabel": "johnwalsh",
+      "citationUrls": [
+        "https://cwibc.co.id/en/accenture-jio-ai-expansion",
+        "https://www.ndtvprofit.com/business/fired-for-cause-why-accentures-ousted-americas-ceo-walks-away-with-nothing-12429937"
+      ]
+    },
+    {
+      "unitId": "12",
+      "claimId": 12,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 12,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 193,
+      "shortDescription": "CEO resignation",
+      "organizations": [
+        "blaizeholdings"
+      ],
+      "extraLabel": "dinakarmunagala",
+      "citationUrls": [
+        "https://www.marketminute.com/article/gnwcq-2026-12-7-blaize-appoints-martn-costas-interim-chief-executive-officer"
+      ]
+    },
+    {
+      "unitId": "4",
+      "claimId": 4,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 4,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 208,
+      "shortDescription": "CEO resignation",
+      "organizations": [
+        "tripadvisor"
+      ],
+      "extraLabel": "mattgoldberg",
+      "citationUrls": [
+        "https://www.stocktitan.net/sec-filings/TRIP/8-k-trip-advisor-inc-reports-material-event-2887b14d5917.html"
+      ]
+    },
+    {
+      "unitId": "22",
+      "claimId": 22,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 21,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 81,
+      "shortDescription": "Stepped down as CEO",
+      "organizations": [
+        "loopindustries"
+      ],
+      "extraLabel": "danielsolomita",
+      "citationUrls": [
+        "https://wwd.com/sourcing-journal/industry-news/shuffle-board-loop-industries-levi-strauss-guess-1239480198/"
+      ]
+    },
+    {
+      "unitId": "8940",
+      "claimId": 8940,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-10T11:22:57.481Z",
+      "stratum": "matched",
+      "matchedIncidentId": 33,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 56,
+      "shortDescription": "Termination Without Cause",
+      "organizations": [
+        "cognitiontherapeutics"
+      ],
+      "extraLabel": "johndoyle",
+      "citationUrls": [
+        "https://in.investing.com/news/assorted/cognition-therapeutics-cfo-departs-ceo-takes-on-financial-role-432SI-5750772"
+      ]
+    },
+    {
+      "unitId": "23",
+      "claimId": 23,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 22,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 69,
+      "shortDescription": "CFO role transition",
+      "organizations": [
+        "investarholding"
+      ],
+      "extraLabel": "johncampbell",
+      "citationUrls": [
+        "https://www.quantisnow.com/insight/investar-holding-corporation-filed-sec-form-8-k-leadership-update-regulation-6816958"
+      ]
+    },
+    {
+      "unitId": "4725",
+      "claimId": 4725,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-09T17:37:57.237Z",
+      "stratum": "matched",
+      "matchedIncidentId": 29,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 127,
+      "shortDescription": "CFO resignation",
+      "organizations": [
+        "spar"
+      ],
+      "extraLabel": "stevenhennen",
+      "citationUrls": [
+        "https://ca.investing.com/news/stock-market-news/spar-group-appoints-ceo-william-linnane-as-interim-cfo-following-resignation-93CH-5004870"
+      ]
+    },
+    {
+      "unitId": "5",
+      "claimId": 5,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 5,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 208,
+      "shortDescription": "CFO resignation",
+      "organizations": [
+        "internationalmoneyexpress"
+      ],
+      "extraLabel": "andrasbende",
+      "citationUrls": [
+        "https://www.streetinsider.com/Corporate+News/IMXI+CFO+to+resign%2C+Latin+America+president+to+retire/27445854.html"
+      ]
+    },
+    {
+      "unitId": "6",
+      "claimId": 6,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 6,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 208,
+      "shortDescription": "CEO retirement",
+      "organizations": [
+        "electromed"
+      ],
+      "extraLabel": "jimcunniff",
+      "citationUrls": [
+        "https://www.gurufocus.com/news/9242352/electromed-elmd-shares-slide-32-premarket-after-ceo-succession-announcement"
+      ]
+    },
+    {
+      "unitId": "17",
+      "claimId": 17,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 17,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 152,
+      "shortDescription": "Interim CEO to leave officer roles",
+      "organizations": [
+        "forwardindustries"
+      ],
+      "extraLabel": "michaelpruitt",
+      "citationUrls": [
+        "https://za.investing.com/news/stock-market-news/forward-industries-names-ryan-navi-as-next-ceo-michael-pruitt-to-step-down-93CH-4612619"
+      ]
+    },
+    {
+      "unitId": "7",
+      "claimId": 7,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 7,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 208,
+      "shortDescription": "CEO Resignation",
+      "organizations": [
+        "pineapplefinancial"
+      ],
+      "extraLabel": "shubhadasgupta",
+      "citationUrls": [
+        "https://ca.investing.com/news/stock-market-news/pineapple-financial-ceo-and-coo-resign-interim-ceo-appointed-board-investigates-unauthorized-transactions-93CH-4999460"
+      ]
+    },
+    {
+      "unitId": "20",
+      "claimId": 20,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 19,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 94,
+      "shortDescription": "CFO resignation",
+      "organizations": [
+        "jyongbiotech"
+      ],
+      "extraLabel": "weivivizhang",
+      "citationUrls": [
+        "https://www.quantisnow.com/insight/sec-form-6-k-filed-by-jyong-biotech-ltd-6817442"
+      ]
+    },
+    {
+      "unitId": "18",
+      "claimId": 18,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 18,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 204,
+      "shortDescription": "CFO departure",
+      "organizations": [
+        "suiholdingslimited"
+      ],
+      "extraLabel": "josephgeraci",
+      "citationUrls": [
+        "http://business.theeveningleader.com/theeveningleader/article/bizwire-2026-12-4-sui-group-appoints-chairman-of-the-board-marius-barnett-as-chief-executive-officer"
+      ]
+    },
+    {
+      "unitId": "9",
+      "claimId": 9,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 9,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 208,
+      "shortDescription": "CEO Replacement",
+      "organizations": [
+        "aiaiholdings"
+      ],
+      "extraLabel": "toddfurniss",
+      "citationUrls": [
+        "https://www.newswire.com/newsroom/en/computers-technology-and-internet/aiai-holdings-announces-management-change-1549864"
+      ]
+    },
+    {
+      "unitId": "3",
+      "claimId": 3,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 3,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 208,
+      "shortDescription": "CEO retirement",
+      "organizations": [
+        "ctb"
+      ],
+      "extraLabel": "victormancinelli",
+      "citationUrls": [
+        "https://www.fwbusiness.com/news/article_4a0d9e8b-8a91-4626-a237-defd64296cf3.html"
+      ]
+    },
+    {
+      "unitId": "21",
+      "claimId": 21,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 20,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 81,
+      "shortDescription": "Co-CEO resignation",
+      "organizations": [
+        "bgsf"
+      ],
+      "extraLabel": "kellybrown",
+      "citationUrls": [
+        "https://www.streetinsider.com/Globe+Newswire/BGSF+Announces+Resignation+of+Co-Chief+Executive+Officer/27439550.html"
+      ]
+    },
+    {
+      "unitId": "9477",
+      "claimId": 9477,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-10T13:37:57.513Z",
+      "stratum": "matched",
+      "matchedIncidentId": 34,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 47,
+      "shortDescription": "CEO step-down",
+      "organizations": [
+        "wearabledevices"
+      ],
+      "extraLabel": "asherdahan",
+      "citationUrls": [
+        "http://money.mymotherlode.com/clarkebroadcasting.mymotherlode/article/gnwcq-2026-12-10-wearable-devices-announces-co-founder-and-ceo-asher-dahan-to-step-down-appoints-eli-zamir-as-new-ceo"
+      ]
+    },
+    {
+      "unitId": "13",
+      "claimId": 13,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 13,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 192,
+      "shortDescription": "CEO replacement",
+      "organizations": [
+        "hondamotor"
+      ],
+      "extraLabel": "toshihiromibe",
+      "citationUrls": [
+        "https://www.vietnam.vn/en/honda-bo-nhiem-ky-su-49-tuoi-len-lam-ceo-moi-sau-cu-truot-dai-hang-ty-usd-o-mang-xe-dien"
+      ]
+    },
+    {
+      "unitId": "25",
+      "claimId": 25,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 24,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 61,
+      "shortDescription": "CFO transition",
+      "organizations": [
+        "viatransportation"
+      ],
+      "extraLabel": "clarafain",
+      "citationUrls": [
+        "https://www.marketminute.com/article/bizwire-2026-12-3-via-announces-cfo-transition-plan"
+      ]
+    },
+    {
+      "unitId": "15",
+      "claimId": 15,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 15,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 175,
+      "shortDescription": "CEO resigned",
+      "organizations": [
+        "nvidia"
+      ],
+      "extraLabel": "jensenhuang",
+      "citationUrls": [
+        "https://www.europesays.com/unitedstates/181354/"
+      ]
+    },
+    {
+      "unitId": "5481",
+      "claimId": 5481,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-09T20:52:57.270Z",
+      "stratum": "matched",
+      "matchedIncidentId": 30,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 114,
+      "shortDescription": "CFO Departure",
+      "organizations": [
+        "clearchanneloutdoorholdings"
+      ],
+      "extraLabel": "davidsailer",
+      "citationUrls": [
+        "https://uk.investing.com/news/stock-market-news/clear-channel-outdoor-reshuffles-senior-leadership-team-93CH-5028115",
+        "https://www.streetinsider.com/Management+Changes/Clear+Channel+Outdoor+names+new+CFO+and+COO+amid+leadership+shake-up/27456760.html",
+        "https://www.stocktitan.net/news/CCO/clear-channel-outdoor-announces-senior-leadership-changes-to-advance-64hg2h0bil7b.html"
+      ]
+    },
+    {
+      "unitId": "8",
+      "claimId": 8,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-08T21:22:56.989Z",
+      "stratum": "matched",
+      "matchedIncidentId": 8,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 208,
+      "shortDescription": "CEO Retirement",
+      "organizations": [
+        "ultragenyxpharmaceutical"
+      ],
+      "extraLabel": "emilkakkis",
+      "citationUrls": [
+        "https://www.streetinsider.com/Corporate+News/Ultragenyx+founder+and+CEO+Emil+Kakkis+retires+after+16+years/27442755.html"
+      ]
+    },
+    {
+      "unitId": "10399",
+      "claimId": 10399,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-10T17:22:57.561Z",
+      "stratum": "matched",
+      "matchedIncidentId": 36,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 32,
+      "shortDescription": "CEO retirement",
+      "organizations": [
+        "paccar"
+      ],
+      "extraLabel": "prestonfeight",
+      "citationUrls": [
+        "https://finance.yahoo.com/markets/stocks/articles/paccar-names-kevin-d-baney-170000283.html"
+      ]
+    },
+    {
+      "unitId": "11551",
+      "claimId": 11551,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-10T22:07:57.629Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 13,
+      "shortDescription": "CEO retirement",
+      "organizations": [
+        "bassettfurniture"
+      ],
+      "extraLabel": "robspilman",
+      "citationUrls": [
+        "https://businessofhome.com/articles/bassett-furniture-goes-outside-the-family-for-its-next-ceo"
+      ]
+    },
+    {
+      "unitId": "11368",
+      "claimId": 11368,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-10T21:22:57.617Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 16,
+      "shortDescription": "CEO Retirement",
+      "organizations": [
+        "edisoninternational"
+      ],
+      "extraLabel": "pedropizarro",
+      "citationUrls": [
+        "https://www.nytimes.com/2026/12/10/business/energy-environment/southern-california-ediso-ceo-eaton-fire.html"
+      ]
+    },
+    {
+      "unitId": "11613",
+      "claimId": 11613,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-10T22:22:57.631Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 12,
+      "shortDescription": "CFO resignation",
+      "organizations": [
+        "simpple"
+      ],
+      "extraLabel": "gohgaryyeanseng",
+      "citationUrls": [
+        "https://ca.investing.com/news/stock-market-news/simpple-ltd-names-new-chairman-and-cfo-amid-leadership-changes-93CH-5008076"
+      ]
+    },
+    {
+      "unitId": "11430",
+      "claimId": 11430,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-10T21:37:57.620Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 15,
+      "shortDescription": "CEO retirement",
+      "organizations": [
+        "tidewater"
+      ],
+      "extraLabel": "quintinkneen",
+      "citationUrls": [
+        "http://money.mymotherlode.com/clarkebroadcasting.mymotherlode/article/bizwire-2026-12-10-tidewater-announces-leadership-transition",
+        "https://www.streetinsider.com/Corporate+News/Tidewater+names+Christopher+Weber+as+CEO%2C+effective+Jan.+2027/27462958.html",
+        "http://business.thepilotnews.com/thepilotnews/article/bizwire-2026-12-10-tidewater-announces-leadership-transition"
+      ]
+    }
+  ]
+}

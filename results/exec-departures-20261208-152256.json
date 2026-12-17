@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "benchmarkProductVersion": "v1",
-  "generatedAt": "2026-12-17T16:51:18.686Z",
+  "generatedAt": "2026-12-17T17:34:44.957Z",
   "harnessGitSha": "8829b8b",
   "region": "us-east",
   "suites": [
@@ -199,6 +199,27 @@
             },
             "unsupportedClaimsPer100": null,
             "adjudicatedClaimCount": 0,
+            "precision": {
+              "precisionRate": 80.6,
+              "badClaimsPer100": 19.4,
+              "wilson95": [
+                9.8,
+                35
+              ],
+              "gradedInSample": 36,
+              "unresolvedCount": 4
+            },
+            "pooledRecall": {
+              "pooledUniverseCount": 49,
+              "recallRate": 69.4,
+              "wilson95": [
+                55.5,
+                80.5
+              ],
+              "f1": 74.6,
+              "foundCount": 34,
+              "estimatedRealNotInMonitor": null
+            },
             "attributeFillRates": {
               "companyName": 1,
               "personName": 1,
@@ -297,6 +318,27 @@
             },
             "unsupportedClaimsPer100": null,
             "adjudicatedClaimCount": 0,
+            "precision": {
+              "precisionRate": 43.1,
+              "badClaimsPer100": 56.9,
+              "wilson95": [
+                39.2,
+                72.6
+              ],
+              "gradedInSample": 30,
+              "unresolvedCount": 9
+            },
+            "pooledRecall": {
+              "pooledUniverseCount": 49,
+              "recallRate": 49,
+              "wilson95": [
+                35.6,
+                62.5
+              ],
+              "f1": 45.9,
+              "foundCount": 24,
+              "estimatedRealNotInMonitor": 5
+            },
             "attributeFillRates": {
               "companyName": 1,
               "personName": 1,
@@ -346,6 +388,27 @@
             },
             "unsupportedClaimsPer100": null,
             "adjudicatedClaimCount": 0,
+            "precision": {
+              "precisionRate": 87.1,
+              "badClaimsPer100": 12.9,
+              "wilson95": [
+                5.1,
+                28.9
+              ],
+              "gradedInSample": 31,
+              "unresolvedCount": 0
+            },
+            "pooledRecall": {
+              "pooledUniverseCount": 49,
+              "recallRate": 51,
+              "wilson95": [
+                37.5,
+                64.4
+              ],
+              "f1": 64.3,
+              "foundCount": 25,
+              "estimatedRealNotInMonitor": 13
+            },
             "attributeFillRates": {
               "companyName": 1,
               "personName": 1,
@@ -395,6 +458,27 @@
             },
             "unsupportedClaimsPer100": null,
             "adjudicatedClaimCount": 0,
+            "precision": {
+              "precisionRate": 80.3,
+              "badClaimsPer100": 19.7,
+              "wilson95": [
+                8.5,
+                37.9
+              ],
+              "gradedInSample": 26,
+              "unresolvedCount": 12
+            },
+            "pooledRecall": {
+              "pooledUniverseCount": 49,
+              "recallRate": 65.3,
+              "wilson95": [
+                51.3,
+                77.1
+              ],
+              "f1": 72,
+              "foundCount": 32,
+              "estimatedRealNotInMonitor": 10
+            },
             "attributeFillRates": {
               "companyName": 1,
               "personName": 1,
@@ -444,6 +528,27 @@
             },
             "unsupportedClaimsPer100": null,
             "adjudicatedClaimCount": 0,
+            "precision": {
+              "precisionRate": 72.8,
+              "badClaimsPer100": 27.2,
+              "wilson95": [
+                14.7,
+                45.7
+              ],
+              "gradedInSample": 29,
+              "unresolvedCount": 5
+            },
+            "pooledRecall": {
+              "pooledUniverseCount": 49,
+              "recallRate": 46.9,
+              "wilson95": [
+                33.7,
+                60.6
+              ],
+              "f1": 57.1,
+              "foundCount": 23,
+              "estimatedRealNotInMonitor": 14
+            },
             "attributeFillRates": {
               "companyName": 1,
               "personName": 1,
@@ -493,6 +598,27 @@
             },
             "unsupportedClaimsPer100": null,
             "adjudicatedClaimCount": 0,
+            "precision": {
+              "precisionRate": 72.5,
+              "badClaimsPer100": 27.5,
+              "wilson95": [
+                6.1,
+                79.2
+              ],
+              "gradedInSample": 3,
+              "unresolvedCount": 17
+            },
+            "pooledRecall": {
+              "pooledUniverseCount": 49,
+              "recallRate": 36.7,
+              "wilson95": [
+                24.7,
+                50.7
+              ],
+              "f1": 48.8,
+              "foundCount": 18,
+              "estimatedRealNotInMonitor": 9
+            },
             "attributeFillRates": {
               "companyName": 1,
               "personName": 1,
@@ -543,7 +669,7 @@
         "pricingVersion": "2026-11-v1",
         "estimatedUsdTotal": 215.56,
         "estimatedUsdPer24h": 99.49,
-        "estimatedUsdPerVerifiedEvent": null,
+        "estimatedUsdPerVerifiedEvent": 4.4,
         "inputTokens": 39917207,
         "outputTokens": 2521399,
         "cachedInputTokens": 33611950,
@@ -592,6 +718,9 @@
             "estimatedUsd": 7.8511
           }
         }
+      },
+      "precisionSummary": {
+        "generatedAt": "2026-12-17T17:34:42.799Z"
       }
     }
   ]

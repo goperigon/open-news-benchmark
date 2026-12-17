@@ -1,0 +1,4400 @@
+{
+  "runId": "funding-rounds-20261203-092617",
+  "eventTypeSlug": "funding-rounds",
+  "createdAt": "2026-12-17T17:30:39.664Z",
+  "seed": 20261109,
+  "perStratum": 20,
+  "populations": [
+    {
+      "participantId": "anthropic_perigon_mcp",
+      "matched": 29,
+      "unmatched": 35
+    },
+    {
+      "participantId": "anthropic_websearch",
+      "matched": 25,
+      "unmatched": 27
+    },
+    {
+      "participantId": "gemini_grounded",
+      "matched": 23,
+      "unmatched": 16
+    },
+    {
+      "participantId": "openai_perigon_mcp",
+      "matched": 30,
+      "unmatched": 37
+    },
+    {
+      "participantId": "openai_websearch",
+      "matched": 31,
+      "unmatched": 67
+    },
+    {
+      "participantId": "perigon_monitor",
+      "matched": 46,
+      "unmatched": 1
+    }
+  ],
+  "units": [
+    {
+      "unitId": "964",
+      "claimId": 964,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T18:26:18.104Z",
+      "stratum": "matched",
+      "matchedIncidentId": 29,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 58,
+      "shortDescription": "AI software-engineering startup reportedly raised $3B at a $78B valuation.",
+      "organizations": [
+        "cognition"
+      ],
+      "extraLabel": "growthequity",
+      "citationUrls": [
+        "https://za.investing.com/news/stock-market-news/cognition-ai-raises-3b-at-78b-valuation-4609477"
+      ]
+    },
+    {
+      "unitId": "5949",
+      "claimId": 5949,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-04T11:41:18.293Z",
+      "stratum": "matched",
+      "matchedIncidentId": 40,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 5,
+      "shortDescription": "Panthalassa, a company developing wave-powered floating data centers, was reported on Dec 4, 2026 to have raised $250M. The coverage describes it as getting 'more cash' from backers including Peter Thiel. Round series and lead investor were not visible in the retrieved snippet. Headquarters (Portland, Oregon) is from background knowledge, not from the retrieved article.",
+      "organizations": [
+        "panthalassa"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/"
+      ]
+    },
+    {
+      "unitId": "206.5",
+      "claimId": 206,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T15:56:18.083Z",
+      "stratum": "matched",
+      "matchedIncidentId": 5,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 67,
+      "shortDescription": "NYC-based AI cyber mission systems company founded by former Palantir leaders raised $140M. Elad Gil and Thrive Capital are named as backers. The round series is not stated in the sources reviewed.",
+      "organizations": [
+        "methodsecurity"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/method-security-raises-140-million-to-shift-the-balance-of-cyber-1548130"
+      ]
+    },
+    {
+      "unitId": "592.9",
+      "claimId": 592,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T17:11:18.092Z",
+      "stratum": "matched",
+      "matchedIncidentId": 39,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 19,
+      "shortDescription": "New York AI software company for risk and compliance teams emerged from stealth with $30M in total funding.",
+      "organizations": [
+        "narrative"
+      ],
+      "extraLabel": "venture",
+      "citationUrls": [
+        "https://pulse2.com/narrative-raises-30-million-to-build-ai-for-risk-and-compliance-teams/"
+      ]
+    },
+    {
+      "unitId": "9393",
+      "claimId": 9393,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-04T23:11:18.408Z",
+      "stratum": "matched",
+      "matchedIncidentId": 46,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Fort Lauderdale-based fractional aircraft ownership startup BOND secured $30 million in a new funding round ahead of its 2027 launch. The $30 million is the equity portion of a $95 million package. The remaining $65 million is a KKR-provided debt facility, which is not counted here.",
+      "organizations": [
+        "bond"
+      ],
+      "extraLabel": "venture",
+      "citationUrls": [
+        "https://www.ch-aviation.com/news/174731-uss-bond-secures-additional-95mn-ahead-of-2027-launch"
+      ]
+    },
+    {
+      "unitId": "2170.3",
+      "claimId": 2170,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T22:26:18.147Z",
+      "stratum": "matched",
+      "matchedIncidentId": 37,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 60,
+      "shortDescription": "Panthalassa, which builds ocean-based data centers, raised $250M. Arena Private Wealth co-led the round.",
+      "organizations": [
+        "panthalassa"
+      ],
+      "extraLabel": "pricedequity",
+      "citationUrls": [
+        "https://www.linkedin.com/news/story/startup-raises-250m-to-send-data-centers-out-to-sea-9023705/",
+        "https://www.alternativeswatch.com/2026/12/03/arena-private-wealth-panthalassa-positron-ai/"
+      ]
+    },
+    {
+      "unitId": "206.6",
+      "claimId": 206,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T15:56:18.083Z",
+      "stratum": "matched",
+      "matchedIncidentId": 26,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 23,
+      "shortDescription": "NYC-based AI workforce platform for hospital supply chain financial performance raised a $7M seed round. Anne Wojcicki participated.",
+      "organizations": [
+        "resolvd"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://endpoints.news/resolvd-raises-7m-to-fix-hospital-supply-chains-with-ai/",
+        "https://www.finsmes.com/2026/12/resolvd-raises-7m-in-seed-funding.html"
+      ]
+    },
+    {
+      "unitId": "11643",
+      "claimId": 11643,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-05T07:41:18.515Z",
+      "stratum": "matched",
+      "matchedIncidentId": 36,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 7,
+      "shortDescription": "Padel Haus raised an oversubscribed $5M Series C, bringing total funding to about $25M since 2022. It plans to use the money for US expansion and M&A. The source snippet was truncated, so the lead investor is not confirmed.",
+      "organizations": [
+        "padelhaus"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://tennistonic.com/tennis-news/1086524/this-round-gives-us-the-flexibility-to-act-quickly-padel-haus-raises-5m-for-us-expansion/"
+      ]
+    },
+    {
+      "unitId": "6875.1",
+      "claimId": 6875,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-04T14:41:18.330Z",
+      "stratum": "matched",
+      "matchedIncidentId": 42,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 49,
+      "shortDescription": "Covenant announced a $500M Series C at a $4B valuation to build and deliver Anthem, its deep precision strike system, at scale. US headquarters is inferred from the article's US defense framing and not confirmed in the source.",
+      "organizations": [
+        "covenant"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.marketminute.com/article/bizwire-2026-12-4-covenant-raises-500m-series-c-at-4b-valuation-to-deliver-anthem-its-deep-precision-strike-system-by-the-thousands"
+      ]
+    },
+    {
+      "unitId": "6734.3",
+      "claimId": 6734,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-04T14:11:18.323Z",
+      "stratum": "matched",
+      "matchedIncidentId": 41,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 17,
+      "shortDescription": "Applied AI company Baba raised a $40M Series A to improve the Medicare experience. CVS Health Ventures also participated.",
+      "organizations": [
+        "baba"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.healthcareittoday.com/2026/12/04/baba-raises-40-million-series-a-sunlight-ai-launches-with-17-4m-in-funding-siggy-raises-6m/"
+      ]
+    },
+    {
+      "unitId": "14421",
+      "claimId": 14421,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-05T18:26:18.663Z",
+      "stratum": "matched",
+      "matchedIncidentId": 13,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Los Angeles-based Listener, an AI-powered omni-channel campaign reporting platform for podcast advertising, announced a $500,000 pre-seed round. Based on the headline and snippet only; the full article was not reviewed.",
+      "organizations": [
+        "listener"
+      ],
+      "extraLabel": "preseed",
+      "citationUrls": [
+        "http://money.mymotherlode.com/clarkebroadcasting.mymotherlode/article/newsfile-2026-12-5-listenercom-raises-500000-pre-seed-round-for-ai-powered-podcast-campaign-reporting"
+      ]
+    },
+    {
+      "unitId": "286",
+      "claimId": 286,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T16:11:18.084Z",
+      "stratum": "matched",
+      "matchedIncidentId": 27,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "San Francisco enterprise AI company building the context and governance layer for AI agents announced a $1.1M seed round.",
+      "organizations": [
+        "scopedlayerai"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://www.openpr.com/news/4707153/scopedlayer-ai-announces-1-1-million-seed-funding-led-by-york-ie"
+      ]
+    },
+    {
+      "unitId": "592.3",
+      "claimId": 592,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T17:11:18.092Z",
+      "stratum": "matched",
+      "matchedIncidentId": 28,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 31,
+      "shortDescription": "New York-based AI-native health insurer raised $200M at a $1.2B valuation.",
+      "organizations": [
+        "antidotehealth"
+      ],
+      "extraLabel": "venture",
+      "citationUrls": [
+        "https://techstartups.com/2026/12/03/ai-health-insurer-antidote-health-raises-200m-at-1-2b-valuation-to-tackle-rising-healthcare-costs/"
+      ]
+    },
+    {
+      "unitId": "133",
+      "claimId": 133,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T15:41:18.081Z",
+      "stratum": "matched",
+      "matchedIncidentId": 24,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 13,
+      "shortDescription": "AI-moderated customer research and simulation platform raised an $80M Series C. Dropbox Ventures, Figma Ventures and HubSpot Ventures made strategic investments.",
+      "organizations": [
+        "outset"
+      ],
+      "extraLabel": "seriesc",
+      "citationUrls": [
+        "https://pulse2.com/outset-raises-80-million-to-expand-ai-customer-research-and-simulations/"
+      ]
+    },
+    {
+      "unitId": "4598.8",
+      "claimId": 4598,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-04T06:56:18.242Z",
+      "stratum": "matched",
+      "matchedIncidentId": 34,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 10,
+      "shortDescription": "Chowbus raised an $81M Series E to expand its AI-driven restaurant management platform and business services.",
+      "organizations": [
+        "chowbus"
+      ],
+      "extraLabel": "venture",
+      "citationUrls": [
+        "https://www.thesaasnews.com/news/chowbus-raises-81m-series-e/"
+      ]
+    },
+    {
+      "unitId": "63.2",
+      "claimId": 63,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 18,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 57,
+      "shortDescription": "Public benefit AI company founded by Jeff Dean and other Google veterans closed an oversubscribed $1.2B seed round.",
+      "organizations": [
+        "discoveryloop"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://appdevelopermagazine.com/discovery-loop-raises-1-point-2-billion-dollar-seed-round/",
+        "https://www.techtimes.com/articles/332108/20261203/jeff-deans-discovery-loop-raises-over-1b-seed-self-reported-10x-ai-productivity-claim.htm"
+      ]
+    },
+    {
+      "unitId": "63.3",
+      "claimId": 63,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 7,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 42,
+      "shortDescription": "Allentown, PA-based precision mental health care platform for children, teens and young adults raised $32M Series B.",
+      "organizations": [
+        "blackbirdhealth"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.finsmes.com/2026/12/blackbird-health-raises-32m-in-series-b-funding.html"
+      ]
+    },
+    {
+      "unitId": "12886",
+      "claimId": 12886,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-05T12:26:18.575Z",
+      "stratum": "matched",
+      "matchedIncidentId": 19,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 17,
+      "shortDescription": "Charlottesville, Virginia-based Applied Impact Robotics raised a $5 million Series A. The money will fund field trials and commercialization of its Oil Tank Inspection Robot. Other investors include Cottonwood Technology Fund, the Virginia Innovation Partnership Corporation, SoundBoard Venture Fund and the Charlottesville Angel Network.",
+      "organizations": [
+        "appliedimpactrobotics"
+      ],
+      "extraLabel": "ventureequity",
+      "citationUrls": [
+        "https://wisevoter.com/world/us/va/charlottesville/2026/12/05/applied-impact-robotics-series-a-funding"
+      ]
+    },
+    {
+      "unitId": "1051",
+      "claimId": 1051,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T18:41:18.106Z",
+      "stratum": "matched",
+      "matchedIncidentId": 12,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "New Orleans-based provider of ACA-compliant health plans and wellness benefits for hospitality businesses raised $3.3M.",
+      "organizations": [
+        "osbenefits"
+      ],
+      "extraLabel": null,
+      "citationUrls": [
+        "https://coverager.com/os-benefits-raises-3-3-million/"
+      ]
+    },
+    {
+      "unitId": "284",
+      "claimId": 284,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T16:11:18.084Z",
+      "stratum": "matched",
+      "matchedIncidentId": 4,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 8,
+      "shortDescription": "AI-native entertainment studio and animated character IP platform raised $10M and opened its Miami headquarters.",
+      "organizations": [
+        "flymedia"
+      ],
+      "extraLabel": "undisclosed",
+      "citationUrls": [
+        "https://www.prnewswire.com/news-releases/fly-media-raises-10-million-to-build-the-next-generation-of-entertainment-ip-and-opens-miami-headquarters-302956969.html",
+        "https://www.finsmes.com/2026/12/fly-media-raises-10m-in-funding.html"
+      ]
+    },
+    {
+      "unitId": "8421",
+      "claimId": 8421,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-04T19:56:18.380Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "GovAI raised a $10M Series A, bringing total funding to $18M, and launched AI agents for local government staff. Participants included nearly all earlier investors. The source does not state the company's headquarters; US-based is an assumption.",
+      "organizations": [
+        "govai"
+      ],
+      "extraLabel": "seriesa",
+      "citationUrls": [
+        "https://pulse2.com/govai-reaches-18-million-in-total-funding-and-launches-ai-agents-for-local-governments/"
+      ]
+    },
+    {
+      "unitId": "1707.3",
+      "claimId": 1707,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T20:56:18.133Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 6,
+      "shortDescription": "TerraFirma secured $290M in Series B funding, per a weekly private-markets roundup. HQ location not confirmed in the snippet.",
+      "organizations": [
+        "terrafirma"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.tipranks.com/news/the-fly/private-markets-ai-robotics-startups-lead-weeks-funding-activity-thefly-news"
+      ]
+    },
+    {
+      "unitId": "361.7",
+      "claimId": 361,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T16:26:18.086Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 1,
+      "shortDescription": "Sirona Medical raised a $40M Series D. This comes from a roundup headline only, so its US headquarters and lead investor are unverified.",
+      "organizations": [
+        "sironamedical"
+      ],
+      "extraLabel": "seriesd",
+      "citationUrls": [
+        "https://www.healthcareittoday.com/2026/12/03/general-medicine-raises-120-million-sirona-medical-raises-40m-series-d-otter-health-launches-with-8-million/"
+      ]
+    },
+    {
+      "unitId": "1853",
+      "claimId": 1853,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T21:26:18.138Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Kleinschmidt invested in Tabi Connect's Series A. The two are building a freight pricing tool that uses predictive truck-capacity data, currently in beta with about 17 to 20 carriers, with a rollout planned for 2027. Tabi Connect's headquarters was not confirmed in the retrieved snippet.",
+      "organizations": [
+        "tabiconnect"
+      ],
+      "extraLabel": "ventureequity",
+      "citationUrls": [
+        "https://finance.yahoo.com/small-business/articles/kleinschmidt-backs-tabi-connect-series-184845159.html"
+      ]
+    },
+    {
+      "unitId": "11710",
+      "claimId": 11710,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-05T07:56:18.519Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 18,
+      "shortDescription": "Coram AI, a Silicon Valley maker of AI-powered security software, raised a $35M Series B. Total funding is now $66M. The lead investor was not named in the articles I found.",
+      "organizations": [
+        "coramai"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://wisevoter.com/world/us/2026/12/05/coram-ai-raises-35-million-series-b",
+        "https://www.moneycontrol.com/news/trends/meet-ashesh-jain-iit-delhi-alumnus-behind-rs-615-crore-ai-startup-in-silicon-valley-14096657.html"
+      ]
+    },
+    {
+      "unitId": "4105",
+      "claimId": 4105,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-04T05:11:18.224Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 5,
+      "shortDescription": "Twilight emerged from stealth with a $5.3M pre-seed round led by Sequoia Capital. Its US headquarters is not confirmed in the gathered evidence; the source article is tagged as US.",
+      "organizations": [
+        "twilight"
+      ],
+      "extraLabel": "preseed",
+      "citationUrls": [
+        "https://grafa.com/en/news/crypto/twilight-raises-5-3-million-with-sequoia-backing"
+      ]
+    },
+    {
+      "unitId": "9392",
+      "claimId": 9392,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-04T23:11:18.408Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 8,
+      "shortDescription": "Health tech enablement startup Fabric Health has raised an undisclosed amount of Series B funding and plans acquisitions. Axios reports the company is also in talks with investors about additional financing, which is not counted here.",
+      "organizations": [
+        "fabrichealth"
+      ],
+      "extraLabel": "venture",
+      "citationUrls": [
+        "https://www.axios.com/pro/health-tech-deals/2026/12/04/fabric-health-fundraise-series-b"
+      ]
+    },
+    {
+      "unitId": "6026",
+      "claimId": 6026,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-04T11:56:18.297Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Startup building cooling for AI data centers, founded by a 21-year-old, raised $47M per Forbes.",
+      "organizations": [
+        "omenai"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.forbes.com/sites/zoyahasan/2026/12/04/this-founder-raised-47-million-to-keep-ai-data-centers-cool/"
+      ]
+    },
+    {
+      "unitId": "6023",
+      "claimId": 6023,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-04T11:56:18.297Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "AI platform orchestrating research agents for autonomous algorithm discovery raised $40M.",
+      "organizations": [
+        "hiverge"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.thesaasnews.com/news/hiverge-raises-40m-other/"
+      ]
+    },
+    {
+      "unitId": "2319.8",
+      "claimId": 2319,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T22:56:18.151Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 5,
+      "shortDescription": "Cloud backup startup raised a $250M Series E at a $7B valuation, as reported by Fortune.",
+      "organizations": [
+        "eon"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.vcpost.com/articles/131194/20261203/eon-lands-250-million-series-e-7-billion-valuation-build-rollback-tools-ai-agents.htm"
+      ]
+    },
+    {
+      "unitId": "63.4",
+      "claimId": 63,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 1,
+      "shortDescription": "AI browser infrastructure startup (Cincinnati/San Francisco) raised a $60M Series B at a $600M valuation.",
+      "organizations": [
+        "kernel"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.bizjournals.com/cincinnati/news/2026/12/03/kernel-ai-browser-startup-funding-lightspeed-y-com.html"
+      ]
+    },
+    {
+      "unitId": "6025",
+      "claimId": 6025,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-04T11:56:18.297Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "AI agents for hotels and hospitality closed a $6.7M seed round.",
+      "organizations": [
+        "dextrai"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://woodallscm.com/dextr-ai-raises-6-7m-expands-to-250-properties/"
+      ]
+    },
+    {
+      "unitId": "1289",
+      "claimId": 1289,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T19:26:18.119Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Talus Bio closed a $14M financing round to expand its structure-free AI drug discovery technology. The article snippet does not state the company's headquarters or the series label; the source is tagged as US.",
+      "organizations": [
+        "talusbio"
+      ],
+      "extraLabel": "venture",
+      "citationUrls": [
+        "https://pulse2.com/talus-bio-raises-14-million-to-expand-ai-discovery-beyond-protein-structures/"
+      ]
+    },
+    {
+      "unitId": "8189",
+      "claimId": 8189,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-04T19:11:18.374Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 9,
+      "shortDescription": "Irvine, California-based medical device company Relief Cardiovascular closed an oversubscribed $62 million Series B. It will use the money to launch a feasibility study in the U.S. and Europe and prepare a pivotal study of its investigational heart failure therapy.",
+      "organizations": [
+        "reliefcardiovascular"
+      ],
+      "extraLabel": "ventureequity",
+      "citationUrls": [
+        "https://pulse2.com/relief-cardiovascular-closes-62-million-series-b-to-advance-heart-failure-device/"
+      ]
+    },
+    {
+      "unitId": "2319.4",
+      "claimId": 2319,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T22:56:18.151Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 5,
+      "shortDescription": "Data software company secured Series B funding to expand its global reach, including Africa, with backing from the Steele Foundation for Hope.",
+      "organizations": [
+        "zenysis"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://portalerp.com/za/news/zenysis-secures-series-b-funding-to-expand-global-reach"
+      ]
+    },
+    {
+      "unitId": "524.4",
+      "claimId": 524,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T16:56:18.089Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 1,
+      "shortDescription": "Seattle-area reusable rocket company has raised about $1.13B in its latest round per an SEC filing (target reportedly $1.3B).",
+      "organizations": [
+        "stokespace"
+      ],
+      "extraLabel": "seriese",
+      "citationUrls": [
+        "https://www.vcpost.com/articles/131206/20261203/rocket-startup-stoke-spaces-series-e-nears-113-billion-against-13-billion-target-sec-filing.htm"
+      ]
+    },
+    {
+      "unitId": "14290",
+      "claimId": 14290,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-05T17:56:18.656Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "San Francisco-based Agentcard raised $8 million to build payment authorization, card infrastructure and shopping tools for AI shopping agents that use existing payment cards. Backers named in the source are Peak XV, Fin Capital and Y Combinator. The only source found is a secondary mention in an unrelated article, so the round stage and lead investor are unconfirmed.",
+      "organizations": [
+        "agentcard"
+      ],
+      "extraLabel": "undisclosedtype",
+      "citationUrls": [
+        "https://business-news-today.com/five-below-nasdaq-five-lifts-profit-outlook-as-comparable-sales-jump-15-9/"
+      ]
+    },
+    {
+      "unitId": "9391",
+      "claimId": 9391,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-04T23:11:18.408Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 11,
+      "shortDescription": "Whisper Aero, based in Crossville, Tennessee, raised $87 million to scale production of its quiet electric propulsion systems for drones, aircraft and ground equipment.",
+      "organizations": [
+        "whisperaero"
+      ],
+      "extraLabel": "venture",
+      "citationUrls": [
+        "https://avi-go.com/news/articles/8a7d4af5b98fd9945f1270675f5aeac8"
+      ]
+    },
+    {
+      "unitId": "3754",
+      "claimId": 3754,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-04T03:56:18.211Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 18,
+      "shortDescription": "Portland, Maine cybersecurity firm Defendify raised $8 million in a Series B led by Advantage Capital. It plans to more than double its workforce.",
+      "organizations": [
+        "defendify"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://wisevoter.com/world/us/me/portland/2026/12/04/defendify-raises-8-million-series-b"
+      ]
+    },
+    {
+      "unitId": "206.2",
+      "claimId": 206,
+      "participantId": "anthropic_perigon_mcp",
+      "polledAt": "2026-12-03T15:56:18.083Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 7,
+      "shortDescription": "NYC-based AI text, image and video detection lab raised a $50M Series A at a reported $250M valuation.",
+      "organizations": [
+        "pangramlabs"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.finsmes.com/2026/12/pangram-raises-50m-in-series-a-funding.html",
+        "https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram"
+      ]
+    },
+    {
+      "unitId": "130.11",
+      "claimId": 130,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T15:41:18.081Z",
+      "stratum": "matched",
+      "matchedIncidentId": 4,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 11,
+      "shortDescription": "Fly Media raised $10M in funding. Alter VC is tagged on the FinSMEs item.",
+      "organizations": [
+        "flymedia"
+      ],
+      "extraLabel": "undisclosed",
+      "citationUrls": [
+        "https://www.finsmes.com/tag/alter-vc"
+      ]
+    },
+    {
+      "unitId": "2391.1",
+      "claimId": 2391,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T23:11:18.153Z",
+      "stratum": "matched",
+      "matchedIncidentId": 33,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 45,
+      "shortDescription": "San Francisco AI coding startup raised more than $3B at a $78B valuation, its third raise this year.",
+      "organizations": [
+        "cognitionai"
+      ],
+      "extraLabel": "growth",
+      "citationUrls": [
+        "https://finance.yahoo.com/technology/ai/articles/cognition-ai-raises-3b-78b-184420249.html"
+      ]
+    },
+    {
+      "unitId": "278.5",
+      "claimId": 278,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T16:11:18.084Z",
+      "stratum": "matched",
+      "matchedIncidentId": 16,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 2,
+      "shortDescription": "Maritime nuclear startup (Bethesda, MD) emerged from stealth with a $75M seed round from unnamed US private investors. It also announced an R&D agreement with Naval Reactors.",
+      "organizations": [
+        "oceanatomics"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://dealroom.co/news/178030-marine-nuclear-startup-ocean-atomics-lands-75m-seed-round/",
+        "https://app.fundz.net/fundings/ocean-atomics-funding-round-seed-98ce72",
+        "https://gazewire.com/energy-climate/renewables-and-nuclear/ocean-atomics-secures-75m-seed-round-and-navy-partnership-for-maritime-nuclear-power"
+      ]
+    },
+    {
+      "unitId": "200",
+      "claimId": 200,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T15:56:18.083Z",
+      "stratum": "matched",
+      "matchedIncidentId": 24,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 15,
+      "shortDescription": "San Francisco AI customer research platform raised an $80M Series C. Total funding is now $131M. Dropbox, Figma and HubSpot Ventures participated.",
+      "organizations": [
+        "outset"
+      ],
+      "extraLabel": "seriesc",
+      "citationUrls": [
+        "https://pulse2.com/outset-raises-80-million-to-expand-ai-customer-research-and-simulations/",
+        "https://www.unite.ai/outset-raises-80m-series-c-to-expand-its-simulations-lab-and-research/"
+      ]
+    },
+    {
+      "unitId": "5947",
+      "claimId": 5947,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-04T11:41:18.293Z",
+      "stratum": "matched",
+      "matchedIncidentId": 28,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 14,
+      "shortDescription": "NYC-based AI-native health insurer raised $200M in combined Series B equity and debt financing at a $1.2B equity valuation. The equity/debt split was not given in the source. The credit facilities were led by Flint Capital.",
+      "organizations": [
+        "antidotehealth"
+      ],
+      "extraLabel": "venture",
+      "citationUrls": [
+        "https://www.finsmes.com/2026/12/antidote-health-raises-200m-in-series-b-funding-and-debt-financing.html"
+      ]
+    },
+    {
+      "unitId": "2772",
+      "claimId": 2772,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-04T00:26:18.166Z",
+      "stratum": "matched",
+      "matchedIncidentId": 29,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 56,
+      "shortDescription": "AI coding startup Cognition (maker of Devin) raised more than $3B at a $78B valuation including the new money. It is the company's third round of 2026.",
+      "organizations": [
+        "cognition"
+      ],
+      "extraLabel": "growthequity",
+      "citationUrls": [
+        "https://aienews.org/digest/2026-12-04/"
+      ]
+    },
+    {
+      "unitId": "130.8",
+      "claimId": 130,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T15:41:18.081Z",
+      "stratum": "matched",
+      "matchedIncidentId": 11,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 44,
+      "shortDescription": "San Diego-based liposomal dietary supplement provider raised Series A funding.",
+      "organizations": [
+        "cymbiotika"
+      ],
+      "extraLabel": "seriesa",
+      "citationUrls": [
+        "https://www.finsmes.com/2026/12/cymbiotika-raises-50m-in-series-a-funding.html"
+      ]
+    },
+    {
+      "unitId": "13084",
+      "claimId": 13084,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-05T13:11:18.583Z",
+      "stratum": "matched",
+      "matchedIncidentId": 19,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 6,
+      "shortDescription": "Charlottesville, Virginia-based Applied Impact Robotics completed a $5 million Series A. The money will fund field trials and commercialization of its Oil Tank Inspection Robot, which inspects crude oil storage tank floors while the tanks stay in service. Other investors include Cottonwood Technology Fund, the Virginia Innovation Partnership Corporation, SoundBoard Venture Fund and the Charlottesville Angel Network.",
+      "organizations": [
+        "appliedimpactrobotics"
+      ],
+      "extraLabel": "venture",
+      "citationUrls": [
+        "https://wisevoter.com/world/us/va/charlottesville/2026/12/05/applied-impact-robotics-series-a-funding"
+      ]
+    },
+    {
+      "unitId": "61",
+      "claimId": 61,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 7,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 57,
+      "shortDescription": "Pediatric mental health startup raised a $32M Series B to expand its in-person footprint, per an Endpoints News exclusive. The source did not state its headquarters in the text I retrieved, so US HQ is unconfirmed. The report was posted at 06:00 AM EST on Dec 3, about 26 minutes before the lookback start.",
+      "organizations": [
+        "blackbirdhealth"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://endpoints.news/exclusive-blackbird-health-raises-32m-series-b-for-pediatric-mental-health/"
+      ]
+    },
+    {
+      "unitId": "130.10",
+      "claimId": 130,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T15:41:18.081Z",
+      "stratum": "matched",
+      "matchedIncidentId": 14,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 3,
+      "shortDescription": "San Diego-based precision oncology company raised up to $140M in Series C funding.",
+      "organizations": [
+        "alterometherapeutics"
+      ],
+      "extraLabel": "seriesc",
+      "citationUrls": [
+        "https://www.finsmes.com/2026/12/alterome-therapeutics-raises-up-to-140m-in-series-c-funding.html"
+      ]
+    },
+    {
+      "unitId": "130.7",
+      "claimId": 130,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T15:41:18.081Z",
+      "stratum": "matched",
+      "matchedIncidentId": 6,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 27,
+      "shortDescription": "Newark, DE-based pet health company with an oral delivery platform raised seed funding.",
+      "organizations": [
+        "nanos"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://www.finsmes.com/2026/12/nanos-raises-8-6m-in-seed-funding.html"
+      ]
+    },
+    {
+      "unitId": "130.5",
+      "claimId": 130,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T15:41:18.081Z",
+      "stratum": "matched",
+      "matchedIncidentId": 26,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 35,
+      "shortDescription": "New York company providing an AI workforce for hospital supply chain financial performance announced a seed financing.",
+      "organizations": [
+        "resolvd"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://www.businesswire.com/newsroom/subject/funding"
+      ]
+    },
+    {
+      "unitId": "7028",
+      "claimId": 7028,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-04T15:11:18.334Z",
+      "stratum": "matched",
+      "matchedIncidentId": 41,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 8,
+      "shortDescription": "Applied AI company modernizing the Medicare and Medicaid experience announced a $40M Series A. CVS Health Ventures and Valtruis participated, along with returning investors. The company's headquarters is not stated in the source.",
+      "organizations": [
+        "baba"
+      ],
+      "extraLabel": "ventureequity",
+      "citationUrls": [
+        "https://www.healthcareittoday.com/2026/12/04/baba-raises-40-million-series-a-sunlight-ai-launches-with-17-4m-in-funding-siggy-raises-6m/"
+      ]
+    },
+    {
+      "unitId": "6951",
+      "claimId": 6951,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-04T14:56:18.332Z",
+      "stratum": "matched",
+      "matchedIncidentId": 39,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "New York-based AI platform for risk and compliance teams came out of stealth with $30M in total funding. The round was co-led by Threshold Ventures and Slow Ventures. The round stage was not specified in the source.",
+      "organizations": [
+        "narrative"
+      ],
+      "extraLabel": "undisclosedstealthexit",
+      "citationUrls": [
+        "https://fintech.global/2026/12/04/up-to-650m-raised-across-15-deals-this-week/"
+      ]
+    },
+    {
+      "unitId": "2917.3",
+      "claimId": 2917,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-04T00:56:18.174Z",
+      "stratum": "matched",
+      "matchedIncidentId": 32,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 1,
+      "shortDescription": "New Haven, CT defense technology startup closed an $18M Series A to expand its Anura command-and-control platform. Existing investors Squadra Ventures and Lockheed Martin Ventures participated.",
+      "organizations": [
+        "primordiallabs"
+      ],
+      "extraLabel": "seriesa",
+      "citationUrls": [
+        "https://wisevoter.com/world/us/ct/new-haven/2026/12/03/primordial-labs-raises-18m-series-a"
+      ]
+    },
+    {
+      "unitId": "439",
+      "claimId": 439,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T16:41:18.088Z",
+      "stratum": "matched",
+      "matchedIncidentId": 1,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 85,
+      "shortDescription": "San Francisco AI inference startup Baseten raised $3 billion in two tranches, at valuations of $26B and $30B. Bloomberg reported some details beforehand, and the round was publicly announced Dec 3.",
+      "organizations": [
+        "baseten"
+      ],
+      "extraLabel": "growth",
+      "citationUrls": [
+        "https://emergent.sh/news/baseten-raises-3b-up-30b-valuation-ai"
+      ]
+    },
+    {
+      "unitId": "130.6",
+      "claimId": 130,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T15:41:18.081Z",
+      "stratum": "matched",
+      "matchedIncidentId": 2,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 57,
+      "shortDescription": "Pangram announced a $50M Series A led by Andreessen Horowitz.",
+      "organizations": [
+        "pangram"
+      ],
+      "extraLabel": "seriesa",
+      "citationUrls": [
+        "https://www.businesswire.com/newsroom/subject/funding"
+      ]
+    },
+    {
+      "unitId": "1044.1",
+      "claimId": 1044,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T18:41:18.106Z",
+      "stratum": "matched",
+      "matchedIncidentId": 10,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 26,
+      "shortDescription": "San Francisco AI platform for home health announced a Series A, bringing total funding to $30M. Proceeds will scale its product and customer teams.",
+      "organizations": [
+        "rogerhealthcare"
+      ],
+      "extraLabel": "venture",
+      "citationUrls": [
+        "https://signalnewsbinghamton.com/press-releases/153720/roger-healthcare-raises-30m-for-ai-to-give-home-health-clinicians-their-evenings-back/"
+      ]
+    },
+    {
+      "unitId": "14222",
+      "claimId": 14222,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-05T17:41:18.653Z",
+      "stratum": "matched",
+      "matchedIncidentId": 13,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Los Angeles-based AI-powered omni-channel campaign reporting platform for podcast publishers and brands announced a $500,000 pre-seed round backed by 19 angel investors.",
+      "organizations": [
+        "listenercom"
+      ],
+      "extraLabel": "preseed",
+      "citationUrls": [
+        "https://www.financialcontent.com/article/newsfile-2026-12-5-listenercom-raises-500000-pre-seed-round-for-ai-powered-podcast-campaign-reporting"
+      ]
+    },
+    {
+      "unitId": "5716",
+      "claimId": 5716,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-04T10:56:18.286Z",
+      "stratum": "matched",
+      "matchedIncidentId": 37,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 45,
+      "shortDescription": "Oregon startup building wave-powered floating AI compute platforms raised $250M at a $1.95B valuation, as reported by the WSJ.",
+      "organizations": [
+        "panthalassa"
+      ],
+      "extraLabel": "growth",
+      "citationUrls": [
+        "https://fourweekmba.com/ai-wave-powered-ai-startup-panthalassa-raises-250m-at-1-95b/"
+      ]
+    },
+    {
+      "unitId": "13767",
+      "claimId": 13767,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-05T15:56:18.629Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Rival Security, a pay-per-success agent harness for cybersecurity, launched publicly with $10M in seed funding. The source doesn't state its headquarters, so US location is unconfirmed.",
+      "organizations": [
+        "rivalsecurity"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://fintech.global/2026/12/04/up-to-650m-raised-across-15-deals-this-week/"
+      ]
+    },
+    {
+      "unitId": "12309.2",
+      "claimId": 12309,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-05T10:11:18.545Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 3,
+      "shortDescription": "Coram AI, an AI security software company that adds AI video analysis to cameras already installed in buildings, raised a $35M Series B. Its total funding is now $66M. The source does not state the company's headquarters. I believe it is US-based but did not confirm it.",
+      "organizations": [
+        "coramai"
+      ],
+      "extraLabel": "venture",
+      "citationUrls": [
+        "https://wisevoter.com/world/us/2026/12/05/coram-ai-raises-35-million-series-b"
+      ]
+    },
+    {
+      "unitId": "130.4",
+      "claimId": 130,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T15:41:18.081Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 25,
+      "shortDescription": "San Francisco firm that adapts websites for AI agents raised $75M across seed and Series A rounds, at a $435M valuation.",
+      "organizations": [
+        "ora"
+      ],
+      "extraLabel": "seedandseriesa",
+      "citationUrls": [
+        "https://technwz.com/startup-funding-news-discovery-loop-aikido/"
+      ]
+    },
+    {
+      "unitId": "9621.9",
+      "claimId": 9621,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-04T23:56:18.417Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 1,
+      "shortDescription": "Algorithm-discovery startup announced a $40M (€37M) full round, following an earlier $5M seed. The sources I found give no HQ location, so US headquarters is unverified.",
+      "organizations": [
+        "hiverge"
+      ],
+      "extraLabel": "earlystage",
+      "citationUrls": [
+        "https://startupcorners.com/digest/funding-digest-2026-12-04",
+        "https://techstartups.com/2026/12/04/startup-funding-news-today-december-4-2026-cognition-baseten-gestala-pangram-panthalassa-more/"
+      ]
+    },
+    {
+      "unitId": "523.5",
+      "claimId": 523,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T16:56:18.089Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 19,
+      "shortDescription": "Austin, Texas-based robotic construction company TerraFirma raised a $290M Series B at a $2.9B valuation, less than five months after its previous financing.",
+      "organizations": [
+        "terrafirma"
+      ],
+      "extraLabel": "ventureequity",
+      "citationUrls": [
+        "https://quantmirror.org/news/terrafirma-raises-290m-series-b-led-by-felicis-at-2-9b-valuation-02c1c174",
+        "https://trysignalbase.com/news/funding/defendify-raises-8m-series-b-round"
+      ]
+    },
+    {
+      "unitId": "1196",
+      "claimId": 1196,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T19:11:18.115Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Casp-Aid raised $7M in seed funding. The search result didn't confirm where the company is headquartered.",
+      "organizations": [
+        "caspaid"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://www.finsmes.com/tag/casp-aid"
+      ]
+    },
+    {
+      "unitId": "10813.6",
+      "claimId": 10813,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-05T04:26:18.471Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 5,
+      "shortDescription": "Maple Grove, Minnesota-based developer of a tricuspid regurgitation treatment device closed $167M in new financing.",
+      "organizations": [
+        "vdyne"
+      ],
+      "extraLabel": "ventureequity",
+      "citationUrls": [
+        "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten"
+      ]
+    },
+    {
+      "unitId": "1044.9",
+      "claimId": 1044,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T18:41:18.106Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 16,
+      "shortDescription": "Startup applying AI to audit paperwork raised a $25M Series A, bringing total funding to $45M. HQ location is not stated in the source.",
+      "organizations": [
+        "petual"
+      ],
+      "extraLabel": "venture",
+      "citationUrls": [
+        "https://emergent.sh/news/petual-raises-25m-series-automate-audit"
+      ]
+    },
+    {
+      "unitId": "278.1",
+      "claimId": 278,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T16:11:18.084Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 98,
+      "shortDescription": "Brooklyn/NYC-based AI content detection startup (text, image, video) raised a $50M Series A. A $250M valuation was reported by one outlet, while another says the valuation was undisclosed.",
+      "organizations": [
+        "pangramlabs"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.finsmes.com/2026/12/pangram-raises-50m-in-series-a-funding.html",
+        "https://www.unite.ai/pangram-raises-50m-series-a-at-250m-valuation-to-expand-ai-detection/",
+        "https://emergent.sh/news/a16z-leads-50m-series-ai-detector-pangram"
+      ]
+    },
+    {
+      "unitId": "591.5",
+      "claimId": 591,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T17:11:18.092Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 44,
+      "shortDescription": "San Francisco-based AI operating platform for supply chain raised a $100M Series B, bringing total funding to $210M. Redpoint Ventures, 8VC, Shopify Ventures, Autotech Ventures and Socium Ventures participated.",
+      "organizations": [
+        "augment"
+      ],
+      "extraLabel": "seriesb",
+      "citationUrls": [
+        "https://thesaasnews.com/news/augment-raises-100m-series-b"
+      ]
+    },
+    {
+      "unitId": "523.6",
+      "claimId": 523,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T16:56:18.089Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 1,
+      "shortDescription": "Cybersecurity software and managed security services provider Defendify closed an $8M Series B that includes converted notes.",
+      "organizations": [
+        "defendify"
+      ],
+      "extraLabel": "ventureequity",
+      "citationUrls": [
+        "https://trysignalbase.com/news/funding/defendify-raises-8m-series-b-round"
+      ]
+    },
+    {
+      "unitId": "10813.3",
+      "claimId": 10813,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-05T04:26:18.471Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 5,
+      "shortDescription": "New York-headquartered enterprise data tracking and security provider raised $250M at a $7B valuation.",
+      "organizations": [
+        "eon"
+      ],
+      "extraLabel": "ventureequity",
+      "citationUrls": [
+        "https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten"
+      ]
+    },
+    {
+      "unitId": "10621.7",
+      "claimId": 10621,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-05T03:41:18.461Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 1,
+      "shortDescription": "AI-agent security startup emerged from stealth with $35M in funding.",
+      "organizations": [
+        "mintsecurity"
+      ],
+      "extraLabel": "emergedfromstealth",
+      "citationUrls": [
+        "https://fintech.global/2026/12/04/up-to-650m-raised-across-15-deals-this-week/",
+        "https://www.startupsraised.com/months/2026-12"
+      ]
+    },
+    {
+      "unitId": "3540.3",
+      "claimId": 3540,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-04T03:11:18.197Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 1,
+      "shortDescription": "Model ML builds AI agents that create financial models and documents for financial services firms. It raised a $250M Series B at a $1.5B valuation and then added an undisclosed strategic investment from Microsoft's M12.",
+      "organizations": [
+        "modelml"
+      ],
+      "extraLabel": "venture",
+      "citationUrls": [
+        "https://crosswalk.to/crosswalk/deals/2026-12-03",
+        "https://pomegra.io/startups/baseten-raises-3b-at-up-to-30b-valuation-in-2026-2026-12-04"
+      ]
+    },
+    {
+      "unitId": "9683.4",
+      "claimId": 9683,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-05T00:11:18.420Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 3,
+      "shortDescription": "Health tech enablement startup Fabric Health raised an undisclosed Series B and plans to use it for acquisitions. Axios Pro reports it is talking to investors about more financing that could be added to the round. The search results don't say where the company is headquartered. I included it on the assumption that it is a US company.",
+      "organizations": [
+        "fabrichealth"
+      ],
+      "extraLabel": "venture",
+      "citationUrls": [
+        "https://www.axios.com/pro/health-tech-deals/2026/12/04/fabric-health-fundraise-series-b"
+      ]
+    },
+    {
+      "unitId": "4397",
+      "claimId": 4397,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-04T06:11:18.235Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "San Francisco startup Tacit emerged from stealth with $93.5M in financing and unveiled silent-speech headphones. Strategic investors include Alexa Fund, Arm, Qualcomm Ventures and Samsung NEXT.",
+      "organizations": [
+        "tacit"
+      ],
+      "extraLabel": "earlystage",
+      "citationUrls": [
+        "https://briev.ai/story/tacit-raises-93-5-million-to-launch-silent-speech-0bbdb818"
+      ]
+    },
+    {
+      "unitId": "591.3",
+      "claimId": 591,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T17:11:18.092Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 22,
+      "shortDescription": "San Francisco startup that runs cloud browsers for AI agents raised a $60M Series B at a $600M valuation. Accel, Y Combinator, Refract.vc and Relational Capital participated.",
+      "organizations": [
+        "kernel"
+      ],
+      "extraLabel": "seriesb",
+      "citationUrls": [
+        "https://aiweekly.co/alerts/kernel-raises-60m-series-b-at-600m-for-agent-browsers",
+        "https://bytebrief.ai/story/th_b4c9a452d0c46b0a117217bf142501b5109601b09648d40301634588f4b1efb3"
+      ]
+    },
+    {
+      "unitId": "10436.6",
+      "claimId": 10436,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-05T02:56:18.453Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 6,
+      "shortDescription": "New Lantern raised a $55M Series B to expand its AI-powered radiology platform.",
+      "organizations": [
+        "newlantern"
+      ],
+      "extraLabel": "venture",
+      "citationUrls": [
+        "https://www.citybiz.co/channel/venture-capital/page/515/"
+      ]
+    },
+    {
+      "unitId": "2250.3",
+      "claimId": 2250,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T22:41:18.149Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 2,
+      "shortDescription": "Twilight is building infrastructure to move cash and tokenized assets between blockchains and traditional banking systems. It raised a $5.3M pre-seed round. The sources do not state where it is headquartered, so US headquarters is unverified.",
+      "organizations": [
+        "twilight"
+      ],
+      "extraLabel": "ventureequity",
+      "citationUrls": [
+        "https://dealroom.co/news/178582-sequoia-leads-5-3m-pre-seed-for-onchain-settlement-startup-twilight/"
+      ]
+    },
+    {
+      "unitId": "130.2",
+      "claimId": 130,
+      "participantId": "anthropic_websearch",
+      "polledAt": "2026-12-03T15:41:18.081Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 73,
+      "shortDescription": "California-based advanced manufacturing startup combining automation and machine learning with metal casting for aerospace, energy and defense components. It raised a Series A.",
+      "organizations": [
+        "rangeview"
+      ],
+      "extraLabel": "seriesa",
+      "citationUrls": [
+        "https://techstartups.com/2026/12/03/startup-funding-news-today-december-3-2026-bostongene-discovery-loop-catalym-outset-rangeview-more/"
+      ]
+    },
+    {
+      "unitId": "12889",
+      "claimId": 12889,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-05T12:26:18.575Z",
+      "stratum": "matched",
+      "matchedIncidentId": 19,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "Applied Impact Robotics completed a $5 million Series A funding round led by Chrysalix Venture Capital to advance field trials and commercialization of its in-service Oil Tank Inspection Robot.",
+      "organizations": [
+        "appliedimpactrobotics"
+      ],
+      "extraLabel": "seriesa",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCLWjrPnyxz6i0h4h83YMHMdTVW24vawMhHe5b4uAFcF86NEzCx1WRaak7VJcQ2WTMovXCKT9rs52DSgXPPBPImejMtLULZok9yNCTW8JJNv7H0-bjBmRjgRZ6gYElUU4Qtfw2XYn-Qu-1nP3u5Z6nsujAfLPn8b_sKSnYmUU2Ls-EpcFKzVP5wn2NKITLv6As3MDXc9D29ZWaGg=="
+      ]
+    },
+    {
+      "unitId": "64",
+      "claimId": 64,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 5,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 30,
+      "shortDescription": "New York-based cyber resilience startup Method Security raised $140 million in Series B financing led by Elad Gil and Thrive Capital to scale AI cyber mission systems defending critical infrastructure.",
+      "organizations": [
+        "methodsecurity"
+      ],
+      "extraLabel": "seriesb",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWS8T66MBB4EVW6inSIkgWjtjWb4rQj5r19z_JJBEiR-MxKQECEtvD0jqGc7CAzhS2drq_auaeMZ9DphSZ3TaIzBrz0uuugwgJS2CwgJDCEdF5hcfqlvSxIK6V0dQWG8GoNgJNy8M4Cxf4YZPBjVV7QMOOEgOcJpY4raY4PP0_igBXuVRkb44Ho2MeoL4rcYwdeVDdlcpwau-VFToe3zT_Di13UmUDel7noWuv_xo6P7COa5OongM5sVigLQH-KpM2RCeZ9G610aXxWf4="
+      ]
+    },
+    {
+      "unitId": "1419",
+      "claimId": 1419,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T19:56:18.124Z",
+      "stratum": "matched",
+      "matchedIncidentId": 3,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Endeavor Orthopaedics secured $2.65 million in Series A-2 equity financing to broaden its combined fracture-fixation and soft-tissue management implant system beyond patella fractures.",
+      "organizations": [
+        "endeavororthopaedics"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxn1wXfrA5_Pvi5ZN5LU8ELecqILhhWiccRAQxVsfQrCCU-6oCQF8PZCMoNLrUAcFFkhM7ZIOLb0mxfNSKM7iD1klPdYNzfluZVE-y-UCS3VpN9RcuNZi-_HeGChV_D27ZMb8olaXnf4nwp967u0JAbCkI0isgs4YEUlIB4-mt7I8eYXwHzp7yS-emD4T3ds4h1pUYzR4uSOPdLK3pMGgXJMopWT3nYVF3vNVADdHWrAwNuuKS1HAop55uaYjBbf12X1MvUEn17h8JOThS8XPZcZUqZ0xnJMjR6fj8"
+      ]
+    },
+    {
+      "unitId": "1551",
+      "claimId": 1551,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T20:26:18.127Z",
+      "stratum": "matched",
+      "matchedIncidentId": 29,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 20,
+      "shortDescription": "Cognition, the US-based AI company behind coding agent Devin, raised over $3 billion in a new funding round valuing the startup at $78 billion, co-led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures, and Avenir.",
+      "organizations": [
+        "cognition"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH79RKgQUTSSavJzG_G47aIijk9h2GqwiiEmXSPkpBk98UTfLoqgSOdcvbMWlm5GH1n5i_GmL53PbdIcKLtQOBFIX9EjWVHhRlhOotA-hm4JAHqzAo205DXk8yJAV9Jq-kVM5H99_Id0DIiKRzscr4TBCUdnTB-XjfMtc0ywkaId-FTTMjJJNG5"
+      ]
+    },
+    {
+      "unitId": "65",
+      "claimId": 65,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 10,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 23,
+      "shortDescription": "San Francisco-based home health AI startup Roger Healthcare raised $24.5 million in Series A funding led by M13 (bringing total funding to $30 million) to expand AI documentation and workflow solutions.",
+      "organizations": [
+        "rogerhealthcare"
+      ],
+      "extraLabel": "seriesa",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkTmgS9TbTKLDU-7EogObf3c_CsPWbbXmiCY2UUbKFSvrMU05LOa_No81uz4GHop0l_BbBtRMYy13Qa6RSxpGpvAmFJ-hz-hrV2Z3myx8eovTmy3JN1o33pBZDQGVvB7rHqETm4UPh_LirquR-ZoPFbjKCAQoSgB6mMbne2f4sVqmcVSeawiy2IqkRHiv6Gw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8CVCpPLoKjK85V12k5diqQ32NxemChqNH3j108Ive9vk5lHp0tvuS7wwA5sGsFuhLXQz25FWpiZKiScrnS3Tdf2uYRfvojfwDiPN5NoEP0iyLScokWqqSRUhR9I1qqIoK5SPkV-TcP5FTylIVdjr3XNtaRtqWObBA2MOKTelUcyqLHXurpXQ4sGNoVyq4kLNmrjHw0nsMXn0byw=="
+      ]
+    },
+    {
+      "unitId": "6957.1",
+      "claimId": 6957,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-04T14:56:18.332Z",
+      "stratum": "matched",
+      "matchedIncidentId": 42,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 20,
+      "shortDescription": "Washington, D.C.-based defense technology company Covenant raised $500 million in Series C funding at a $4 billion valuation to scale production of Anthem, its heavy-payload deep precision strike missile system.",
+      "organizations": [
+        "covenant"
+      ],
+      "extraLabel": "seriesc",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhNDhO4DCCziJrFTH8WOedqvih3DEW2tYmA0w65D9W8oh1shtZ-l1P-7JdroC-vWrthvajbJIGRb8jOlBNgIo2QSZFKAEXxEwzHj8wZ4dhBb1dHKAM91cl-BBn-Ahj5qO2sNevmvNW_D13JxBUXuQMFpyZl320jCrN1bXdy4XSQ_VFIqNBzJuugGhrANnWPsREpTKMV5XLKFZOZPvFwORMBjEC11UFxsHRNlVdpnICsGiWGvf3u8pndhf4eUbPkBAq1UpqhKi8VRhNF6ZoeFjWdg2GmBSSoXOzdFlHo2kutzw7HwQzkbQ="
+      ]
+    },
+    {
+      "unitId": "5802",
+      "claimId": 5802,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-04T11:11:18.289Z",
+      "stratum": "matched",
+      "matchedIncidentId": 39,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "New York City-based regtech startup Narrative emerged from stealth with $30 million in combined seed and Series A funding led by Threshold Ventures and Slow Ventures to scale its AI platform that integrates operations, risk, and compliance governance across regulated financial institutions.",
+      "organizations": [
+        "narrative"
+      ],
+      "extraLabel": "seriesa",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7WH3sZUSr40HaDN6vsakVAKWk8PS_St301-AMPK93vCmDj_wZBpa3PUN7hTnQ_0v7O2Htk_Clt2h03qEtdz00iDFrTY155NZdNUNM-DPxLf21j85i_8VrdHllDW9pQjsjX6t1Cq0k05M4VHbnHwS-r0VhuRXpVQAYy9sOXF2CsVuVX7D3nI-Ua4Jyt-vAHMQtOVJrMpc="
+      ]
+    },
+    {
+      "unitId": "208",
+      "claimId": 208,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T15:56:18.083Z",
+      "stratum": "matched",
+      "matchedIncidentId": 26,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 11,
+      "shortDescription": "Resolvd, a healthcare technology company deploying AI agents to optimize hospital supply chain operations and financial performance, raised $7 million in Seed funding led by Flare Capital Partners.",
+      "organizations": [
+        "resolvd"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2Z7dYrvV78PdiN12pUAFRLW8yzGd_X_LGiL0vbKj4VkZuXX56Km_9lZVfhLWIlKVm9UpNj8TrKWWNu9x9oaMJp2FBB5mFnNAL9IMUQZ6rzlBWPhQSbjMHXeht8Hyazh_aSwVFKzqelzkylwHuSz6bA0NjPliGMwfl_dDh_3nQmoC48Mwhzg_4AhJUrLSPxTVFC63KRcKST8yPNRdkXS7e2CiuOHM5PsJ_8GcAzPRRJBQx",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHH8OXRqT2lo3wC7hsia-D5T91C3u0SbG-Xpvt_mjxDdlRIiBAo-vQ6AALJayS6NuotBR6lcTz8SpGoLgKG1w26myfXrHvlrSqnnAnpW9xrTGpqi9ZJBi_mE0yA1Etfbv9ua1nWwi2l9zXP5EgyFd5LxU40xvqbL2VDt2XfJ9Ejk31Ay8Ez"
+      ]
+    },
+    {
+      "unitId": "671",
+      "claimId": 671,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T17:26:18.095Z",
+      "stratum": "matched",
+      "matchedIncidentId": 27,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "San Francisco-based enterprise startup ScopedLayer AI announced $1.1 million in seed funding led by York IE to build a context and governance layer ensuring enterprise AI agents operate on verified business metadata.",
+      "organizations": [
+        "scopedlayerai"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://www.openpr.com/news/3763914/scopedlayer-ai-announces-1-1-million-seed-funding-led-by-york-ie"
+      ]
+    },
+    {
+      "unitId": "5562",
+      "claimId": 5562,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-04T10:26:18.280Z",
+      "stratum": "matched",
+      "matchedIncidentId": 18,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 8,
+      "shortDescription": "Discovery Loop, a Palo Alto, California-based AI startup focused on automated scientific and engineering discovery, raised $1.2 billion in seed funding led by Radical Ventures and Khosla Ventures.",
+      "organizations": [
+        "discoveryloop"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzQiy6-JA4omGRb3f0yt3QbAhlQDf85t7TKJwKsbcDhboFUlvOeytEhg3p4BrOtunyNuvyNHwr_YJPaVTmh4XErzP4SEY_pkkQLLUZcZ0Ky_cW1m4CLBpEA3EafWQe5HU6bFQ7omGYTfwfp_Mhu1rmQPwulS2WO9aP7qslzN06dY5FFwlyTYwCbPszzQ=="
+      ]
+    },
+    {
+      "unitId": "14161",
+      "claimId": 14161,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-05T17:26:18.649Z",
+      "stratum": "matched",
+      "matchedIncidentId": 13,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 8,
+      "shortDescription": "Los Angeles-based Listener.com, an AI-powered omni-channel campaign reporting platform for the podcast advertising industry, raised $500,000 in pre-seed funding backed by 19 angel investors.",
+      "organizations": [
+        "listenercom"
+      ],
+      "extraLabel": "preseed",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1W3sENV-PjJro0McnprwCRHKidtIH9eHfQcC6aMzgIidnq4Ki1rqEaHh6kBDAuRjm309j6goeUmgHNwnEtAcBH4EDYDr_LAfDBS0R5FYhvraLTo5N_ANsDosF8IDBocEnpXaINtaBzaTpXYBVXMZrUuoz-r0jhm7-FNt4E0P-ZzTGewc_5NFR5gOE8cebSbLBYbIfaQTPB5RZnl4Zi_eIKUGPRtJHYD2OL3KeDNEecgmrLYGg_Ou1kKb2xUFM8PnjoZrumQ=="
+      ]
+    },
+    {
+      "unitId": "66",
+      "claimId": 66,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 11,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "San Diego-based wellness and supplement company Cymbiotika closed a $50 million Series A funding round led by Cambridge Companies SPG to scale product innovation and retail distribution.",
+      "organizations": [
+        "cymbiotika"
+      ],
+      "extraLabel": "seriesa",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHt_b2eKXGiwkgmJLmR5aEXDfzpLCcNMjm5DStMmSZFtFHuAF9JqwZ8vA20NkJui10at430c1SwKmNHozxor-n10Sm2jN7wO3TZjIdETBg3ycFI8HNC_-0VYI3kLGIPkLuBp2q3s3bjmI1-hZr6Ek455Bg4du19KdyGQeloqu6lltU5wmZ5zfqr2HvpeZK0oEM2HjyUOLa3G9czOVQI2UqvVhZp3_r1qrtoZ71U726sk_XGr5rbgAlSeWFAl8IeWQB5h7vjt4xVdg0Bm3Heusyn1WOxh74GOHR5xZPN_AaVnYzI6tdkIKwMbSecWF9EsDr_Dw=="
+      ]
+    },
+    {
+      "unitId": "207",
+      "claimId": 207,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T15:56:18.083Z",
+      "stratum": "matched",
+      "matchedIncidentId": 2,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 20,
+      "shortDescription": "Pangram, an AI-powered detection platform identifying synthetic text, image, and video content, raised $50 million in Series A funding led by Andreessen Horowitz.",
+      "organizations": [
+        "pangram"
+      ],
+      "extraLabel": "seriesa",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwIaIkcBDeEjZgzYxIcYOcDSLOHVQnvlTZd7FzSmfAhRhrfbwZZQBaXYTMCk72BOwqchNOowQJQYoCEsHCAzF2J8XRFr34VWTlfq30Z4iEgWBxxj4yPOYz9oRcVazRSrroHyrrN2Cy3Kxb3ayAOCyxVRi7KEBsUOjvHgxISvSy_Kan1zkRSxQYYWqGpNP8GySlM2PvvVnMBq8ELxYG5RHImfvdHcEPVfnjcf8L374=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHVAQBOrXBAU-WYAbvvyrwf8k8M5G0QgGZ42mBpP51DIq4GcdvA3a3PZbtncifFdUqV9hPPeFqaAKcNg3CV02laC6wa-ScjTHydB6D6kGdy50g2V6p7PygxZlCwdIubJfVtPpBSZzDSo4x8duG1_eJBfgIHn5tuoXEx1C4DYAGhfzCgI0jxKm93s7jXzTMTNsKjrZ_gYzpsAQT7-c="
+      ]
+    },
+    {
+      "unitId": "458",
+      "claimId": 458,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T16:41:18.088Z",
+      "stratum": "matched",
+      "matchedIncidentId": 4,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Fly Media, an AI-native entertainment studio creating animated character IP with headquarters in Miami, raised $10 million in a funding round led by LiveMode.",
+      "organizations": [
+        "flymedia"
+      ],
+      "extraLabel": "earlystagevc",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESaNN-gk98vsohq87FK8FENpiIeha9a683Xq8dpgeky9Lv4JaB0817yLPPche8S9yztUcpvNYZFFyINbwbcPQ0OxTcMJNIuKGIOAkRtc4Z13YfBK_qN-efcS_zYLgi9Rc1jN_FFZxtvIoQy2Z_vGlvnG9w7EedWW3KtYuT6gAQWkjkHKeECVw9IaCRc4IULCAkBPik6RCsNcWMp79HfIz2zrZswOYONZ2ky2RkFcfIk5iYJLLgq2tTQTe0LUrZnKE1MCou2BaPFuvur8p8eFiKnViqL8k-nb4=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFgPLvHE5dZ_BmcrT2XNWBw96JArVRBD-AHUruN0D63EtBCXuXxEHxriNSEdQYWGxGH47P0erq-dCXMbu7L9mGhR1XR8FrO8_XiRwjiOogecj_4IWF3I7nkNeb7StIAQP8La0hk30yXhpeuCxlJN8jQvoplvHi-J-SZCr4deXSV-pI3lpRp_Q2NX0HEWU60M3nkyDX8M8YzHT6zK96LZHbcsjlZFkosyVUw0vOHLz55YOtYJz5_jKQyehY2pHy8Wc4wpyQwdpZJtoioht9flC6tAcInE51MA=="
+      ]
+    },
+    {
+      "unitId": "3898",
+      "claimId": 3898,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-04T04:26:18.215Z",
+      "stratum": "matched",
+      "matchedIncidentId": 21,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Long Beach, California-based Airhart Aeronautics secured $15 million in Series A funding to scale production and installation of its simplified-flight avionics suites and develop fly-by-wire flight control systems for personal aircraft.",
+      "organizations": [
+        "airhartaeronautics"
+      ],
+      "extraLabel": "seriesa",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrBP7QL4t5LpGlCqNYoF0QYYlwSzjHq1u1zFk4wAUfPcjcr4K0AE6D3DYEtiV5e71QuoV2BA6eTFNNhlhD6H9S23xnN6UbBp5qjesog0oZk6UIzJ520eKhJoR-20fukcBEIOEgHqJIhUYnW3sZZauHQSz6IICY1tVKK5gQrtjsuxjNAnbTJA=="
+      ]
+    },
+    {
+      "unitId": "1418",
+      "claimId": 1418,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T19:56:18.124Z",
+      "stratum": "matched",
+      "matchedIncidentId": 33,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 14,
+      "shortDescription": "Cognition AI raised over $3 billion in a new funding round valuing the company at $78 billion to scale Devin AI software engineering agents and expand security tools.",
+      "organizations": [
+        "cognition"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwOnCLKwP_CQySrmEzed_OELjiwg_yrJgciaTOJFzGs9t2wyzpKw06Ksq9dwNWsW7ZDNxBbkfpQ8lqPC8GHdcYpQ2Hsk5REFvq9O4jPQ7hqFFJmqqwPFl5tihbrbF6bU_ukVynilohv9KBnMUm29x5iGglqJ_FXq6eX5GerUuev3AsDqY-Gxs="
+      ]
+    },
+    {
+      "unitId": "4108",
+      "claimId": 4108,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-04T05:11:18.224Z",
+      "stratum": "matched",
+      "matchedIncidentId": 35,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 14,
+      "shortDescription": "San Francisco- and Bengaluru-based AI governance platform Isomorph raised $3.5 million in seed funding led by RTP Global, with participation from TechU Ventures and angel investors, to expand its tools that allow enterprises to secure and manage employee-built AI applications and agents.",
+      "organizations": [
+        "isomorph"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE06ePDPHxdGzIyiatWhxvktWi0fAcpL-wXndQ6mgs_eLc_YiMEP0VE0ELDOTp0Kd8FAS0r7Z0hsM_DIrj_H0ifhSg_6fcCs7np3_vt8wd2maOe2fc9zyWP6jqdBn01w-EBFxdSiOfM3g6j6v7kHMOh1D1kf5FpwZA2JlBvWeWcxzEAEb5gYcwiaLO3gMDhVpRKcqg2yO3RAsGOk89UrS7r7NmiwTcg24rWzjlswTwcptWGfwjtJtvkax8d7xORPXYUXGY=",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrnUPWYcv2QctRkS9xWPc5cOyrJzebHiPMAS1xuhhXlO_ibeLqYKDXFdSHQsvAnW-9V0X6DbX_vls0OWZa5Jsmdaet7xfWlkeW8pQ-yHz5tHfdC_xBBA66JE0gjKkTKGfge5d2gGiIlNK4DXU9HqBl6BSUDhKHbjv5kbuQWENVBYaWjUvuz2PdCTx4xkidLKI="
+      ]
+    },
+    {
+      "unitId": "365",
+      "claimId": 365,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T16:26:18.086Z",
+      "stratum": "matched",
+      "matchedIncidentId": 1,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 38,
+      "shortDescription": "Baseten closed a $3 billion Series G financing round led by Sands Capital and Altimeter Capital at a $30 billion valuation to expand its enterprise AI infrastructure and inference platform.",
+      "organizations": [
+        "baseten"
+      ],
+      "extraLabel": "seriesg",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAQyhhtdtM4vLXGzoawUige-ICm7S3hbSNbKkqb53LxSmGlK8G18NOjY1WcHw8fw_JHMJaDGKROnlBH7n3JLD86xHuB0t8nnnHRhBaw-iIpV-i3T1V85vgrGiJjqpZVnOjlgBG5j7bhA0KtY1AtYbThnfQ8dhnRVWUJDaft_8FTXitGWezJtSXV3q7"
+      ]
+    },
+    {
+      "unitId": "209",
+      "claimId": 209,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T15:56:18.083Z",
+      "stratum": "matched",
+      "matchedIncidentId": 7,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 8,
+      "shortDescription": "Blackbird Health, a pediatric and young-adult mental healthcare platform, closed a $32 million Series B funding round led by Questa Capital.",
+      "organizations": [
+        "blackbirdhealth"
+      ],
+      "extraLabel": "seriesb",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGs0CGRyljZjjkQjZMtQqXKN8Lvr0D7stUtV3xGXO6CEgpIeFBkq1V130urz7WHdl0ZJ2JGkmmNZ4QE8u9FQnZkCAj369hW4aepgIO9ecXpdgQqTvTu6gSJWYlWflE0q2Tf2b_s895QmI3rUfCsTcKeByR3theTdvFBgwDV2VZinlRXMdze3GI4KAqfZZJlDxCe7yhVXVQ9ZXEyV3-Duw0oeBMLIo5UQ5gBNyg6VWO0LlphEIw9NH0NqcTDpjmObGj",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7NCU1z9vs-Q86JMiydiYaX2CdNzd7YH_TYZkpWeAFXQGgrogYR4S3_32NimoOgO6aOtAl_psDTReuPeeQMO11wwC7zpxlYKPXX2bNmwPasKP1vJ9KXPJwKgzjctOyoFLu3ywB3prWHGK9n2hY_RHU3Ns3LNmTvvyITjW33J4eYeX3zY49I2eB9Q=="
+      ]
+    },
+    {
+      "unitId": "8124.1",
+      "claimId": 8124,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-04T18:56:18.372Z",
+      "stratum": "matched",
+      "matchedIncidentId": 43,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 1,
+      "shortDescription": "Sun Metalon, an industrial technology company headquartered in Wood Dale, Illinois, announced $39 million in combined financing and government support, including an equity investment from Japan's GX Acceleration Agency, the Nippon Express investment fund, and existing investors, alongside debt financing and a Japanese government grant.",
+      "organizations": [
+        "sunmetalon"
+      ],
+      "extraLabel": null,
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHI-IitFVrdFgciO7608bjS2JPJxY4r7DweI6_aLwDHutUnL8Dg6HC1aAPuIy3SzhFxp29zW-zwVEHuGtGeR-2IfBG0WTd9bMAUiW2ppbWG8oKO2zFJ5aZJzwPHYP6mOhyLXHuSUDjea7ACQpTHy7X0iqwGxSNirqFrKNs1Fuge9b1nyYVDdqGd0u0NqZkd7YAUi-iFwEhwpY0-7ssYXmXhdY_anEmZLbjgu60iePWjoHtv7pdmH0exhtXrNK4ALExHtsT9uFPdXHcSCV5lQxbVeF1GS70NN3wkw=="
+      ]
+    },
+    {
+      "unitId": "4256",
+      "claimId": 4256,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-04T05:41:18.228Z",
+      "stratum": "matched",
+      "matchedIncidentId": 37,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 21,
+      "shortDescription": "Portland-based wave-energy and offshore AI computing startup Panthalassa raised $250 million in a Series B Plus acceleration round at a reported $1.95 billion to $2 billion valuation to scale manufacturing and speed deployment of clean-energy ocean nodes for data center computing.",
+      "organizations": [
+        "panthalassa"
+      ],
+      "extraLabel": "seriesbplus",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJgGEbLPN2AXpk7EYL4o2N6RprOGzyLtqjFDfa9L1wteklG6jgcVKqy2-8qvQiK0v6BR1U2w2LPIZONqSrrJUDbScaAnB-GupJmA85fUhmv0AfaT_oD3OuYfCYdRZguvHqrVDIXaFSPf_tTVaqVSA5kMlFJfV1SRP6M0OHrBvYzAPNQ0jZMzWXGFVwpUa_aoE5TH_oBX2JRZNMUKvksJ-kEsW5TXip9KJYHrNTEN3Qak2_uG_fnz-9c1UbWY6r36fcAd3ev8QUnbUWhw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTWT1uc_-apeocMDlNcD4Hiz4602VdoLqNq81SIk7J9x9dQR0jDxjHWBpT54akuweHGwHpT55PAdhlgWC05m0ZNE3bc92DPTB3DNjKcjr3KeBHZuChz7vOK0TQvQUl03E6Zw8HqBKQq_ej7NhNTVvZMMjx6IeDlfXrJXQVPFHvX6tb-wDgpvChdUkmJ6vSYA=="
+      ]
+    },
+    {
+      "unitId": "7407",
+      "claimId": 7407,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-04T16:26:18.346Z",
+      "stratum": "matched",
+      "matchedIncidentId": 28,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "New York-based health insurer Antidote Health raised $200 million in Series B financing comprising equity and credit facilities led by Flint Capital at a $1.2 billion valuation.",
+      "organizations": [
+        "antidotehealth"
+      ],
+      "extraLabel": "equityanddebt",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFs965HBgbF6yBH8ZPdBMbtcRYZ2znrYiL-l-IWIBM-VnZLYc3oWSMCXfXAMr5Cayz8xev7FxjOJ2MUyg_RL9Yrz4f6hd2vq6-YZGlaEpIQv3D1_wQr8dd3Wke2gmGPVkDQaLfMER-p7_Q6pxjMYiJdR8uQf_hT2ihYgtQcA2jhR2azUprKrOVaPoR00TIpShQ6ok3gTEF1Isvw1mI8N44Lz0wVtJQ-7ykD",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS0UY5ZxHP7625rmU1twxSXQeJVQnqQHwJn1CDWO98vjtGZwiOyCDseedKbu1tvyZNtmEuQduKxtY1fDgm--77MYVPVjzQdTzomWl_7ppcrk1yRdFqx-ciGkIFIX9TWS_LDzSLTCuJZ_XlVyrjO6sOVMz55qo_FfsQ2MsypAkLtOqgV_nIZzc98IwxNrrdAgaXbm-_iuvLdERyLt0c"
+      ]
+    },
+    {
+      "unitId": "137",
+      "claimId": 137,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T15:41:18.081Z",
+      "stratum": "matched",
+      "matchedIncidentId": 6,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "Newark, Delaware-based pet health startup Nanos raised $8.6 million in seed funding led by Align Ventures to develop its nanofiber oral melt delivery platform for companion animals.",
+      "organizations": [
+        "nanos"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://www.finsmes.com/2026/12/nanos-raises-8-6m-in-seed-funding.html"
+      ]
+    },
+    {
+      "unitId": "3967",
+      "claimId": 3967,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-04T04:41:18.218Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Canopy secured $22 million in Series B funding led by 111° West Capital and ACME Capital to expand its wearable duress and hospital staff-safety platform.",
+      "organizations": [
+        "canopy"
+      ],
+      "extraLabel": "seriesb",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6soZ-HE8Y48CmZdOHJJhLNm-HplD_T11wItfVBCegTLcDie-MJvu-J7B1CmAM_IeeiwvPDphTA1n4nlsPGfIyT9cuS0-cus80Lk12N1saOe0nQ5bNISUvAfWJpVES-Er-xdjbJ3wj4vlJ5c4YAxsB-PYFKfKGyY4i5fJhYcz7OmdMnzb121LK9pVFCoGDcaQ="
+      ]
+    },
+    {
+      "unitId": "3690.1",
+      "claimId": 3690,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-04T03:41:18.208Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 4,
+      "shortDescription": "Spring, a working capital and financial operations platform for small and mid-sized businesses that uses AI agents for underwriting and servicing, announced a Series A funding round led by General Catalyst.",
+      "organizations": [
+        "spring"
+      ],
+      "extraLabel": "seriesa",
+      "citationUrls": [
+        "https://dealroom.co/news/spring-series-a-general-catalyst"
+      ]
+    },
+    {
+      "unitId": "2093",
+      "claimId": 2093,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T22:11:18.145Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Talp closed a seed round bringing total funding to $2.3 million at a $40 million valuation to build simulation infrastructure predicting human and consumer decision-making.",
+      "organizations": [
+        "talp"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://dealroom.co"
+      ]
+    },
+    {
+      "unitId": "6107",
+      "claimId": 6107,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-04T12:11:18.299Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "San Francisco-based AI radiology software provider New Lantern raised $55 million in Series B funding led by Bessemer Venture Partners, with participation from Benchmark, Afore Capital, S32, and SV Angel.",
+      "organizations": [
+        "newlantern"
+      ],
+      "extraLabel": "seriesb",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEb7sK-asvDRlzXxiCFBV6D4e8omtZLGoKRBAIkONtw-3wWbE8kcCRmeagSYHjmVxR--KJ9YSXkV6ur0ZZhIK9v7Ff-L61QxbOPFMx0_wPRp7I7Bwbf8LNW6qlthJJXmTslvFQnhNKJ-mok6epPybB_LAtGeoUgJfRso4Ng3m1wuFIEOmPu-ph6AUnin3ykxlg4a6G"
+      ]
+    },
+    {
+      "unitId": "1711",
+      "claimId": 1711,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T20:56:18.133Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Maine-based cybersecurity platform Defendify raised $8 million in Series B financing led by Advantage Capital to advance its all-in-one managed security platform.",
+      "organizations": [
+        "defendify"
+      ],
+      "extraLabel": "seriesb",
+      "citationUrls": [
+        "https://ai-techpark.com/defendify-raises-series-b-to-expand-cybersecurity-for-more-organizations/"
+      ]
+    },
+    {
+      "unitId": "7191",
+      "claimId": 7191,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-04T15:41:18.339Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Hilliard, Ohio-based Caddis Technology closed a $1 million seed funding round to scale and redesign MANTA, its autonomous water drone designed for chemical-free algae removal, for manufacturing.",
+      "organizations": [
+        "caddistechnology"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://dealroom.co/news"
+      ]
+    },
+    {
+      "unitId": "1487",
+      "claimId": 1487,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T20:11:18.125Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Twilight, a crypto market infrastructure startup building systems to move cash and tokenized collateral between blockchains and legacy banking institutions, emerged from stealth with $5.3 million in pre-seed funding.",
+      "organizations": [
+        "twilight"
+      ],
+      "extraLabel": "preseed",
+      "citationUrls": [
+        "https://cryptorank.io/news/feed/f7e47-crypto-infrastructure-startup-twilight-raises-53m-pre-seed-backed-by-sequoia-coindesk"
+      ]
+    },
+    {
+      "unitId": "6585",
+      "claimId": 6585,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-04T13:41:18.315Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Menlo Park, California-based medical robotics startup Polarity Surgical raised $10.5 million in seed funding led by Founders Fund to support FDA clearance and clinical development of its MRI-guided surgical robot.",
+      "organizations": [
+        "polaritysurgical"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvsbl2c_oeb0cZFzFotpcA8zOkGFHWHB4-6tbNjSgIYTDOrzYTSNeKfH-eX9i9R0Zn6_HCU4hN0USvDcaA-iUJ8oT9yo-A0BuNY9ljjsDKBO0rfVAbfEgN7QOwmuEwG88qoeeiEORkiqKzVxOjr374XvbvEy1h0OoXhUFNcmB1"
+      ]
+    },
+    {
+      "unitId": "67",
+      "claimId": 67,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "San Francisco-based Ora launched from stealth with $75 million in funding, including a $50 million Series A led by Bessemer Venture Partners and a $25 million Seed round co-led by Sequoia Capital and Index Ventures.",
+      "organizations": [
+        "ora"
+      ],
+      "extraLabel": "seriesa",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgHQv6SsJJpEfsUU2aXZihXjyHKo6xZMgjMB3kS5g7ofGcbE6onVt6Lgm6QVX2Gja0wjw3dnStkfmBW7cMEq0ehJL-t1wOJafuT7B0W9KGW-xJrNT1qJpDWS_jfLC0-EldXlfzT0Fs0dhJB4yq9yoDCQEqBw==",
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG__dutJyz5bVtdVxCbeGXA7l439Fv90VmaNYT6h34gg321s35mwc6sH-JWahL7XYdgJy3IeG2kpoJ5OvvTVF7ogwJxUCun18l8Ci2X0zrIx_-CvTBYj7g5hGiXgDKLgsswpwfOWOUJsihrs-K31wzHSarETInEAHRjFGGNLbkMLlSC5ITggkfbG0QBRUcJG_swidws15m-GSbNFlRac1b6wzhPcQ=="
+      ]
+    },
+    {
+      "unitId": "1712",
+      "claimId": 1712,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T20:56:18.133Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Enterprise sovereign AI OS developer Blunom announced $2 million in pre-seed funding led by Seattle's AI House.",
+      "organizations": [
+        "blunom"
+      ],
+      "extraLabel": "preseed",
+      "citationUrls": [
+        "https://ai-techpark.com/blunom-secures-2m-pre-seed-to-help-enterprises-take-back-control-of-ai/"
+      ]
+    },
+    {
+      "unitId": "7608",
+      "claimId": 7608,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-04T17:11:18.354Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "KICKS CREW raised $15 million in a Series Pre-B funding round led by Kickstart Ventures, with participation from Gobi Partners, Pacific Century Group, and K. Don Cornwell, to expand its authentication platform into trading cards.",
+      "organizations": [
+        "kickscrew"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9rK9Ez9VqXh5cmcSPcWKLF0_r8in_gJFEKOklN-U-2Y6zOEqi5A0b0kVUvB2SuMpqXQJr9ST_bCTFhaeyb3vRLzdOe27DAHPbua7eQcF2i2di7N_Dnm41-cGlc_muqiUgjBc5w85fmag2mkh1JP_zkyR8GF-V5czYfjrAbN48r4-INyIEKZpLbWMPCzeqk9w_Mo5mwOs="
+      ]
+    },
+    {
+      "unitId": "9692",
+      "claimId": 9692,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-05T00:11:18.420Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "AI-native psychiatric practice Legion Health announced a $17 million funding round to scale its operations, bringing its total funding raised to date to $23 million.",
+      "organizations": [
+        "legionhealth"
+      ],
+      "extraLabel": "venture",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhDfp2nSbe-TAVEFy_1nWGgCHBgEqh3DpBoDm-HMqtAXCZSfDU6yvW4RjgugsdpEwboqqPfwzNQdZqpKVJn2sIbWhJ2Vyaa4jWTOFKQ85t4-ATE0-iNBKRwHpDQR2UhgI4_MjMP-Eur0eBYqicBHuacLG2YU-jQk77oEU2ikt2_lqQ7REqxh7YCKVeBwIpfXtlwnkD-3lo9o7brA=="
+      ]
+    },
+    {
+      "unitId": "2094",
+      "claimId": 2094,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T22:11:18.145Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Metal announced a $4.5 million seed financing round backed by a16z Speedrun, Y Combinator, Rebel Fund, Gaingels, Indus Valley Capital, Phaze Ventures, and Pioneer Fund.",
+      "organizations": [
+        "metal"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7WwELX1JijCDNJNjET1GMnxHAeXnlz6tsvbHXARSIKvvrlAlZfcaOLj91csjiuhAr01LKoQrlyz2bYclZ1n594QgETOUVrnZAnYJ0o6kBbnxNVdw2axAM4GyJs_mwyw=="
+      ]
+    },
+    {
+      "unitId": "816",
+      "claimId": 816,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-03T17:56:18.100Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 7,
+      "shortDescription": "Pangram Labs, a New York-based startup developing AI detection tools for text, images, and video, raised $50 million in Series A funding at a $250 million valuation led by Andreessen Horowitz.",
+      "organizations": [
+        "pangramlabs"
+      ],
+      "extraLabel": "earlystageventure",
+      "citationUrls": [
+        "https://assets.qz.com/media/GettyImages-2252237286-1920x1280.jpg"
+      ]
+    },
+    {
+      "unitId": "9623.1",
+      "claimId": 9623,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-04T23:56:18.417Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": true,
+      "repeatCount": 4,
+      "shortDescription": "New York-based healthcare enablement startup Fabric Health raised an undisclosed amount of Series B funding to support future acquisitions.",
+      "organizations": [
+        "fabrichealth"
+      ],
+      "extraLabel": "seriesb",
+      "citationUrls": [
+        "https://www.axios.com/pro/health-tech-deals/2026/12/04/fabric-health-series-b-funding-telehealth"
+      ]
+    },
+    {
+      "unitId": "5643",
+      "claimId": 5643,
+      "participantId": "gemini_grounded",
+      "polledAt": "2026-12-04T10:41:18.281Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "San Francisco-based KERNEL, an AI agent browser infrastructure startup, raised $60 million in Series B funding at a $600 million valuation led by Lightspeed Venture Partners to advance its open-source cloud browser runtime and support agent identity, observability, and payments.",
+      "organizations": [
+        "kernel"
+      ],
+      "extraLabel": "earlystageventure",
+      "citationUrls": [
+        "https://theaiinsider.tech/2026/12/04/kernel-raises-60m-series-b-led-by-lightspeed-to-build-the-best-infrastructure-layer-for-ai-agents-to-use-the-internet/",
+        "https://thenextweb.com/news/kernel-raises-60m-at-a-600m-valuation-to-run-browsers-for-ai-agents",
+        "https://finsmes.com/2026/12/kernel-raises-60m-in-series-b-funding.html"
+      ]
+    },
+    {
+      "unitId": "2245",
+      "claimId": 2245,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T22:41:18.149Z",
+      "stratum": "matched",
+      "matchedIncidentId": 37,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 50,
+      "shortDescription": "Portland, Oregon wave-energy startup Panthalassa raised a fresh $250 million round at a reported valuation of about $1.95 billion.",
+      "organizations": [
+        "panthalassa"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.bizjournals.com/portland/news/2026/12/03/panthalassa-series-b-250-million.html"
+      ]
+    },
+    {
+      "unitId": "53",
+      "claimId": 53,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 1,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 74,
+      "shortDescription": "Baseten, a San Francisco-based AI inference startup, raised $3 billion in fresh capital in a two-tranche round valuing the company at up to $30 billion.",
+      "organizations": [
+        "baseten"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://cryptobriefing.com/baseten-raises-3-billion-ai-inference/",
+        "https://news.bgov.com/capital-markets/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai"
+      ]
+    },
+    {
+      "unitId": "121",
+      "claimId": 121,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T15:41:18.081Z",
+      "stratum": "matched",
+      "matchedIncidentId": 2,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 21,
+      "shortDescription": "Pangram, a New York City-based AI detection platform company, raised $50 million in Series A funding.",
+      "organizations": [
+        "pangram"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://www.finsmes.com/2026/12/pangram-raises-50m-in-series-a-funding.html",
+        "https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram"
+      ]
+    },
+    {
+      "unitId": "191",
+      "claimId": 191,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T15:56:18.083Z",
+      "stratum": "matched",
+      "matchedIncidentId": 24,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 6,
+      "shortDescription": "Outset raised an $80 million Series C to expand its AI-moderated customer research and simulation tools.",
+      "organizations": [
+        "outset"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://pulse2.com/outset-raises-80-million-to-expand-ai-customer-research-and-simulations/"
+      ]
+    },
+    {
+      "unitId": "1037",
+      "claimId": 1037,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T18:41:18.106Z",
+      "stratum": "matched",
+      "matchedIncidentId": 33,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 19,
+      "shortDescription": "Cognition, maker of the Devin AI coding agent, raised more than $3 billion at a $78 billion valuation.",
+      "organizations": [
+        "cognition"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin"
+      ]
+    },
+    {
+      "unitId": "57",
+      "claimId": 57,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 11,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 15,
+      "shortDescription": "Cymbiotika, a San Diego-based wellness brand known for liposomal liquid-based dietary supplements, closed a $50 million Series A to accelerate growth, expand distribution and fuel product innovation.",
+      "organizations": [
+        "cymbiotika"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.prnewswire.com/news-releases/cymbiotika-closes-50-million-series-a-to-accelerate-growth-expand-distribution-fuel-innovation-and-solidify-trust-302956221.html",
+        "https://www.beautyindependent.com/cymbiotika-secures-50m-series-a-round-co-founder-shahab-elmi/"
+      ]
+    },
+    {
+      "unitId": "3385",
+      "claimId": 3385,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-04T02:41:18.192Z",
+      "stratum": "matched",
+      "matchedIncidentId": 35,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 33,
+      "shortDescription": "San Francisco- and Bengaluru-based AI app security startup Isomorph raised a $3.5 million seed round to help companies govern and secure employee-built AI applications.",
+      "organizations": [
+        "isomorph"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://www.startupresearcher.com/news/isomorph-raises-us-3-5-million-seed-round",
+        "https://www.archynewsy.com/isomorph-raises-3-5m-seed-led-by-rtp-global-to-govern-employee-built-ai-apps/"
+      ]
+    },
+    {
+      "unitId": "4164",
+      "claimId": 4164,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-04T05:26:18.227Z",
+      "stratum": "matched",
+      "matchedIncidentId": 32,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 5,
+      "shortDescription": "New Haven, Connecticut-based Primordial Labs, developer of the Anura natural-language command and control platform for military systems, raised $18 million in Series A funding.",
+      "organizations": [
+        "primordiallabs"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://vcnewsdaily.com/primordial-labs/venture-capital-funding/cbngczlsjt"
+      ]
+    },
+    {
+      "unitId": "128",
+      "claimId": 128,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T15:41:18.081Z",
+      "stratum": "matched",
+      "matchedIncidentId": 18,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 17,
+      "shortDescription": "Discovery Loop, a public-benefit AI research company founded by former Google and DeepMind researchers, announced the close of an oversubscribed $1.2 billion seed round.",
+      "organizations": [
+        "discoveryloop"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://appdevelopermagazine.com/discovery-loop-raises-1-point-2-billion-dollar-seed-round/",
+        "https://www.techtimes.com/articles/332108/20261203/jeff-deans-discovery-loop-raises-over-1b-seed-self-reported-10x-ai-productivity-claim.htm"
+      ]
+    },
+    {
+      "unitId": "5940",
+      "claimId": 5940,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-04T11:41:18.293Z",
+      "stratum": "matched",
+      "matchedIncidentId": 40,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Panthalassa, a Portland, Oregon-based ocean technology company building wave-powered floating data centers for onboard AI computing, raised $250 million at a $1.95 billion valuation.",
+      "organizations": [
+        "panthalassa"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.finsmes.com/2026/12/panthalassa-raises-250m-in-funding-at-1-95-billion-valuation.html",
+        "https://renewablesnow.com/news/wave-energy-firm-panthalassa-nets-usd-250m-to-advance-deployment-1306148/",
+        "https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/"
+      ]
+    },
+    {
+      "unitId": "6718",
+      "claimId": 6718,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-04T14:11:18.323Z",
+      "stratum": "matched",
+      "matchedIncidentId": 41,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 21,
+      "shortDescription": "Baba, an applied AI company focused on improving the Medicare experience, raised a $40 million Series A round.",
+      "organizations": [
+        "baba"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://www.healthcareittoday.com/2026/12/04/baba-raises-40-million-series-a-sunlight-ai-launches-with-17-4m-in-funding-siggy-raises-6m/"
+      ]
+    },
+    {
+      "unitId": "55",
+      "claimId": 55,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 7,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 36,
+      "shortDescription": "Blackbird Health, an Allentown, Pennsylvania-based pediatric and young-adult precision mental health care platform, raised $32 million in Series B funding to expand its services.",
+      "organizations": [
+        "blackbirdhealth"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.prnewswire.com/news-releases/blackbird-health-raises-32-million-to-expand-precision-pediatric-mental-health-care-302956392.html",
+        "https://www.finsmes.com/2026/12/blackbird-health-raises-32m-in-series-b-funding.html"
+      ]
+    },
+    {
+      "unitId": "12881",
+      "claimId": 12881,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-05T12:26:18.575Z",
+      "stratum": "matched",
+      "matchedIncidentId": 19,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 11,
+      "shortDescription": "Charlottesville, Virginia-based Applied Impact Robotics raised a $5 million Series A round to advance field trials and commercialization of its Oil Tank Inspection Robot.",
+      "organizations": [
+        "appliedimpactrobotics"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://wisevoter.com/world/us/va/charlottesville/2026/12/05/applied-impact-robotics-series-a-funding"
+      ]
+    },
+    {
+      "unitId": "6719",
+      "claimId": 6719,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-04T14:11:18.323Z",
+      "stratum": "matched",
+      "matchedIncidentId": 42,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 55,
+      "shortDescription": "Defense technology startup Covenant raised $500 million in a funding round at a reported $4 billion valuation, shortly after emerging from stealth.",
+      "organizations": [
+        "covenant"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://www.bloomberg.com/news/articles/2026-12-04/defense-tech-startup-covenant-valued-at-4-billion"
+      ]
+    },
+    {
+      "unitId": "56",
+      "claimId": 56,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 6,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 22,
+      "shortDescription": "Nanos, a Newark, Delaware-based next-generation pet health company developing an oral delivery platform for medicines and supplements, closed $8.6 million in seed financing.",
+      "organizations": [
+        "nanos"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.prnewswire.com/news-releases/nanos-raises-8-6-million-seed-financing-to-reinvent-how-medicine-is-delivered-to-pets-302956343.html",
+        "https://www.finsmes.com/2026/12/nanos-raises-8-6m-in-seed-funding.html"
+      ]
+    },
+    {
+      "unitId": "11638",
+      "claimId": 11638,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-05T07:41:18.515Z",
+      "stratum": "matched",
+      "matchedIncidentId": 36,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 8,
+      "shortDescription": "Padel Haus raised an oversubscribed Series C round to support U.S. expansion, pursue M&A opportunities in 2027, and continue expanding its clubs.",
+      "organizations": [
+        "padelhaus"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://tennistonic.com/tennis-news/1086524/this-round-gives-us-the-flexibility-to-act-quickly-padel-haus-raises-5m-for-us-expansion/"
+      ]
+    },
+    {
+      "unitId": "345",
+      "claimId": 345,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T16:26:18.086Z",
+      "stratum": "matched",
+      "matchedIncidentId": 39,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 13,
+      "shortDescription": "New York-based Narrative emerged from stealth with $30 million in total funding to build AI software for risk and compliance teams in financial services.",
+      "organizations": [
+        "narrative"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://pulse2.com/narrative-raises-30-million-to-build-ai-for-risk-and-compliance-teams/"
+      ]
+    },
+    {
+      "unitId": "9816",
+      "claimId": 9816,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-05T00:41:18.427Z",
+      "stratum": "matched",
+      "matchedIncidentId": 46,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Fort Lauderdale-based fractional aircraft ownership startup BOND secured an additional $95 million in funding ahead of its planned 2027 launch, including new equity alongside a debt facility.",
+      "organizations": [
+        "bond"
+      ],
+      "extraLabel": "mixeddebtandequityfinancing",
+      "citationUrls": [
+        "https://www.ch-aviation.com/news/174731-uss-bond-secures-additional-95mn-ahead-of-2027-launch",
+        "https://wisevoter.com/world/us/fl/fort-lauderdale/2026/12/04/fort-lauderdale-aircraft-startup-raises-95-million"
+      ]
+    },
+    {
+      "unitId": "54",
+      "claimId": 54,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 4,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 16,
+      "shortDescription": "Fly Media, a Miami-based AI-native entertainment and animated character IP creation platform, raised $10 million in funding and opened its Miami headquarters.",
+      "organizations": [
+        "flymedia"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.prnewswire.com/news-releases/fly-media-raises-10-million-to-build-the-next-generation-of-entertainment-ip-and-opens-miami-headquarters-302956969.html",
+        "https://www.finsmes.com/2026/12/fly-media-raises-10m-in-funding.html"
+      ]
+    },
+    {
+      "unitId": "519",
+      "claimId": 519,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T16:56:18.089Z",
+      "stratum": "matched",
+      "matchedIncidentId": 28,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 28,
+      "shortDescription": "New York-based AI-native health insurance startup Antidote Health raised $200 million at a $1.2 billion valuation to expand its healthcare insurance offering.",
+      "organizations": [
+        "antidotehealth"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://techstartups.com/2026/12/03/ai-health-insurer-antidote-health-raises-200m-at-1-2b-valuation-to-tackle-rising-healthcare-costs/"
+      ]
+    },
+    {
+      "unitId": "6568",
+      "claimId": 6568,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-04T13:41:18.315Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 7,
+      "shortDescription": "AI chipmaker SambaNova reported $969.5 million sold to 73 investors in a Reg D 506(b) equity offering.",
+      "organizations": [
+        "sambanova"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://www.crowdfundinsider.com/filings/sambanova-raises-969-5m-reg-d/"
+      ]
+    },
+    {
+      "unitId": "275",
+      "claimId": 275,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T16:11:18.084Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "San Francisco-based audit AI company Petual closed a $25 million Series A to automate control testing for internal audit and SOX teams.",
+      "organizations": [
+        "petual"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://fintech.global/2026/12/03/iconiq-leads-25m-round-in-audit-ai-firm-petual/"
+      ]
+    },
+    {
+      "unitId": "1704",
+      "claimId": 1704,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T20:56:18.133Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "American PowerGen, a Houston-based developer of natural gas power generation projects in Texas, closed a $5 million crowdfunding round backed by more than 1,500 investors.",
+      "organizations": [
+        "americanpowergen"
+      ],
+      "extraLabel": "equitycrowdfunding",
+      "citationUrls": [
+        "https://www.newsfilecorp.com/release/326817/American-PowerGen-Closes-5-Million-Crowdfunding-Round-as-More-Than-1500-Investors-Back-Its-Push-to-Power-Texas"
+      ]
+    },
+    {
+      "unitId": "13272",
+      "claimId": 13272,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-05T13:56:18.593Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Captura was reported in Axios' climate deals roundup as receiving $20 million in funding.",
+      "organizations": [
+        "captura"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.axios.com/pro/climate-deals/2026/12/05/panthalassa-terrawave-energy-captura"
+      ]
+    },
+    {
+      "unitId": "8556",
+      "claimId": 8556,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-04T20:26:18.384Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 5,
+      "shortDescription": "New York City data backup startup Eon raised $250 million at a $7 billion valuation to expand into new markets and pursue acquisitions.",
+      "organizations": [
+        "eon"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.bizjournals.com/newyork/news/2026/12/04/eon-raises-250m.html"
+      ]
+    },
+    {
+      "unitId": "6088",
+      "claimId": 6088,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-04T12:11:18.299Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "Dextr AI, which builds AI agents for hotels and hospitality properties, raised a $6.7 million seed round as it expanded to more than 250 properties.",
+      "organizations": [
+        "dextrai"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://woodallscm.com/dextr-ai-raises-6-7m-expands-to-250-properties/"
+      ]
+    },
+    {
+      "unitId": "6941",
+      "claimId": 6941,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-04T14:56:18.332Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Hilliard, Ohio startup Caddis Technology closed a $1 million seed round as it redesigns and scales its MANTA water drone.",
+      "organizations": [
+        "caddistechnology"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://www.ohiotechnews.com/hilliard-startup-caddis-technology-closes-1m-seed-round/"
+      ]
+    },
+    {
+      "unitId": "2465",
+      "claimId": 2465,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T23:26:18.154Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 5,
+      "shortDescription": "Zenysis secured Series B funding to expand the global reach of its data software platform, including growth in Africa.",
+      "organizations": [
+        "zenysis"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://portalerp.com/za/news/zenysis-secures-series-b-funding-to-expand-global-reach"
+      ]
+    },
+    {
+      "unitId": "4521",
+      "claimId": 4521,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-04T06:41:18.240Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Boston-based clinical intelligence company Aevius announced $22 million in funding to advance its computable medicine platform.",
+      "organizations": [
+        "aevius"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://vcnewsdaily.com/aevius/venture-capital-funding/rrmyhdbrxr"
+      ]
+    },
+    {
+      "unitId": "430",
+      "claimId": 430,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T16:41:18.088Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "VDyne raised funding to support a pivotal head-to-head trial of its transcatheter tricuspid valve replacement device against an Edwards Lifesciences device.",
+      "organizations": [
+        "vdyne"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.medtechdive.com/news/vdyne-raises-167m-for-head-to-head-trial-against-edwards-device/876244/?.tsrc=rss"
+      ]
+    },
+    {
+      "unitId": "7523",
+      "claimId": 7523,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-04T16:56:18.351Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "US whiskey group Four Walls received an investment from New York State-based craft spirits business The Albany Distilling Company.",
+      "organizations": [
+        "fourwalls"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://www.just-drinks.com/news/whiskey-group-four-walls-secures-investment-from-the-albany-distilling-company/"
+      ]
+    },
+    {
+      "unitId": "197",
+      "claimId": 197,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T15:56:18.083Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "General Medicine raised $120 million to build a healthcare marketplace where customers can search, compare and buy care with upfront pricing.",
+      "organizations": [
+        "generalmedicine"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.healthcareittoday.com/2026/12/03/general-medicine-raises-120-million-sirona-medical-raises-40m-series-d-otter-health-launches-with-8-million/"
+      ]
+    },
+    {
+      "unitId": "3745",
+      "claimId": 3745,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-04T03:56:18.211Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 13,
+      "shortDescription": "Portland, Maine-based cybersecurity startup Defendify raised $8 million in Series B funding to expand its workforce and business.",
+      "organizations": [
+        "defendify"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://wisevoter.com/world/us/me/portland/2026/12/04/defendify-raises-8-million-series-b"
+      ]
+    },
+    {
+      "unitId": "52",
+      "claimId": 52,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 5,
+      "shortDescription": "ANRA Technologies, a Chantilly, Virginia-based airspace intelligence, airspace management and mission management platform provider, closed an undisclosed funding round.",
+      "organizations": [
+        "anratechnologies"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.finsmes.com/2026/12/anra-technologies-closes-funding.html"
+      ]
+    },
+    {
+      "unitId": "6570",
+      "claimId": 6570,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-04T13:41:18.315Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "TerraWave, a US-Israeli energy startup developing laser geothermal drilling technology, closed a $22 million funding round after demonstrating laser drilling through basalt.",
+      "organizations": [
+        "terrawave"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://wisevoter.com/world/2026/12/04/terrawave-raises-22-million-laser-geothermal-drilling"
+      ]
+    },
+    {
+      "unitId": "12818",
+      "claimId": 12818,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-05T12:11:18.572Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "X1 EcoChain raised $1.1 million in seed funding to accelerate its decentralized blockchain infrastructure and expand its global network.",
+      "organizations": [
+        "x1ecochain"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://techbullion.com/x1-ecochain-raises-1-1m-in-seed-funding-to-accelerate-its-decentralized-infrastructure/"
+      ]
+    },
+    {
+      "unitId": "5348",
+      "claimId": 5348,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-04T09:41:18.270Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Notbet raised $1.3 million in pre-seed funding to expand its AI-powered social sports trading platform and develop new paid product features.",
+      "organizations": [
+        "notbet"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.thesaasnews.com/news/notbet-raises-1-3m-pre-seed/"
+      ]
+    },
+    {
+      "unitId": "1766",
+      "claimId": 1766,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-03T21:11:18.135Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Austin-based defense technology startup Traysar raised $25 million to develop autonomous robots for underground military operations.",
+      "organizations": [
+        "traysar"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://economictimes.indiatimes.com/world/business/this-startup-raised-25-million-to-build-robots-for-underground-warfare-the-catch-it-admits-it-has-absolutely-no-sales-team-yet/articleshow/136433748.cms"
+      ]
+    },
+    {
+      "unitId": "9882",
+      "claimId": 9882,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-05T00:56:18.431Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 5,
+      "shortDescription": "AI-detection startup Pangram Labs raised a $50 million Series A round at a reported $250 million valuation.",
+      "organizations": [
+        "pangramlabs"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://techfundingnews.com/pangrams-valuation-jumps-5x-to-250m-in-5-months-as-a16z-leads-50m-round/"
+      ]
+    },
+    {
+      "unitId": "6652",
+      "claimId": 6652,
+      "participantId": "openai_perigon_mcp",
+      "polledAt": "2026-12-04T13:56:18.320Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "TerraFirma Robotics was reported to have raised $290 million in a funding round.",
+      "organizations": [
+        "terrafirmarobotics"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.constructiondive.com/news/punch-list-aecom-hunt-jfk-terminal-terrafirma-robotics-jacobs-skanska/876350/"
+      ]
+    },
+    {
+      "unitId": "3120",
+      "claimId": 3120,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T01:41:18.181Z",
+      "stratum": "matched",
+      "matchedIncidentId": 12,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "New Orleans-based OS Benefits closed a $3.3 million seed round to expand its membership-based benefits platform for hospitality workers, launch individual coverage, and invest in technology, payments, and member support.",
+      "organizations": [
+        "osbenefits"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://recodex.pro/os-benefits-raises-3-3m-seed-round-to-bring-large-employer/",
+        "https://www.thesaasnews.com/news/os-benefits-raises-3-3m-seed/",
+        "https://dealroom.co/news/178112-os-benefits-raises-3-3m-to-bring-health-coverage-to-hospitality-workers/"
+      ]
+    },
+    {
+      "unitId": "2762",
+      "claimId": 2762,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T00:26:18.166Z",
+      "stratum": "matched",
+      "matchedIncidentId": 36,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Padel Haus closed an oversubscribed $5 million Series C to fund strategic acquisitions, new club development, and investments in existing locations.",
+      "organizations": [
+        "padelhaus"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://dealroom.co/news/178663-padel-haus-raises-5m-series-c-to-fund-club-acquisitions/"
+      ]
+    },
+    {
+      "unitId": "13562",
+      "claimId": 13562,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-05T15:11:18.612Z",
+      "stratum": "matched",
+      "matchedIncidentId": 43,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Chicago-headquartered industrial technology company Sun Metalon secured $39 million in combined financing and government support to expand commercial operations and manufacturing-scrap processing capacity in the United States and Japan.",
+      "organizations": [
+        "sunmetalon"
+      ],
+      "extraLabel": "financingandgovernmentsupport",
+      "citationUrls": [
+        "https://startuprise.io/sun-metalon-secures-39m/"
+      ]
+    },
+    {
+      "unitId": "649",
+      "claimId": 649,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-03T17:26:18.095Z",
+      "stratum": "matched",
+      "matchedIncidentId": 25,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Denver-based spacecraft software startup WarpWare raised more than $3.5 million in seed funding to expand product development and its engineering and commercial teams.",
+      "organizations": [
+        "warpware"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://www.warpware.co/blog/warpware-raises-3.5m-seed-round",
+        "https://spacetech.dealroom.co/news/note/warpware-raises-3-5m-seed-weeks-after-1-2m-pre-seed"
+      ]
+    },
+    {
+      "unitId": "7661",
+      "claimId": 7661,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T17:26:18.357Z",
+      "stratum": "matched",
+      "matchedIncidentId": 40,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Panthalassa, a Portland, Oregon-based wave-energy and floating data center startup, raised an additional $250 million to accelerate deployment of its ocean energy nodes.",
+      "organizations": [
+        "panthalassa"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://www.datacenterdynamics.com/en/news/panthalassa-raises-250m-to-fund-wave-powered-floating-data-centers/",
+        "https://www.bizjournals.com/portland/news/2026/12/03/panthalassa-series-b-250-million.html",
+        "https://www.unite.ai/panthalassa-raises-250m-series-b-plus-to-speed-ocean-node-deployment/"
+      ]
+    },
+    {
+      "unitId": "9225",
+      "claimId": 9225,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T22:41:18.405Z",
+      "stratum": "matched",
+      "matchedIncidentId": 41,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Mental health startup Siggy raised pre-seed funding to build an AI-enabled service that gathers patient histories and tracks progress between clinician appointments.",
+      "organizations": [
+        "siggy"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://www.healthcareittoday.com/2026/12/04/baba-raises-40-million-series-a-sunlight-ai-launches-with-17-4m-in-funding-siggy-raises-6m/"
+      ]
+    },
+    {
+      "unitId": "1030",
+      "claimId": 1030,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-03T18:41:18.106Z",
+      "stratum": "matched",
+      "matchedIncidentId": 6,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 17,
+      "shortDescription": "Nanos, a Los Angeles pet health company developing ultra-thin oral-melt delivery products for supplements and medicines, raised an $8.6 million seed round.",
+      "organizations": [
+        "nanos"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://crosswalk.to/crosswalk/deals"
+      ]
+    },
+    {
+      "unitId": "1024",
+      "claimId": 1024,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-03T18:41:18.106Z",
+      "stratum": "matched",
+      "matchedIncidentId": 14,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 9,
+      "shortDescription": "Alterome Therapeutics, a San Diego biotech developing small-molecule cancer drugs, raised a Series C round of up to $140 million.",
+      "organizations": [
+        "alterometherapeutics"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://crosswalk.to/crosswalk/deals"
+      ]
+    },
+    {
+      "unitId": "3678",
+      "claimId": 3678,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T03:41:18.208Z",
+      "stratum": "matched",
+      "matchedIncidentId": 19,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 10,
+      "shortDescription": "Applied Impact Robotics raised Series A funding to develop and commercialize OTIR, a robot for inspecting crude oil tank floors without taking tanks offline.",
+      "organizations": [
+        "appliedimpactrobotics"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://tadasignals.com/rounds/9fba9135-e062-4adc-bcaa-e3dd5b85f4d5",
+        "https://partners.dealroom.co/news/feed/applied-impact-robotics-raises-5m-to-inspect-oil-tanks-without-draining-them"
+      ]
+    },
+    {
+      "unitId": "1026",
+      "claimId": 1026,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-03T18:41:18.106Z",
+      "stratum": "matched",
+      "matchedIncidentId": 45,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 10,
+      "shortDescription": "RealSenseID, a Cupertino, California spinoff of RealSense developing AI vision and biometric authentication technology, raised $19 million in an undisclosed-stage round.",
+      "organizations": [
+        "realsenseid"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://crosswalk.to/crosswalk/deals"
+      ]
+    },
+    {
+      "unitId": "2760",
+      "claimId": 2760,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T00:26:18.166Z",
+      "stratum": "matched",
+      "matchedIncidentId": 27,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 24,
+      "shortDescription": "San Francisco-based ScopedLayer AI raised $1.1 million in seed funding to build a context and governance layer for enterprise AI agents.",
+      "organizations": [
+        "scopedlayerai"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://dealroom.co/news/178645-scopedlayer-raises-1-1m-seed-to-govern-what-enterprise-ai-agents-know/",
+        "https://app.dealroom.co/news/note/scopedlayer-raises-1-1m-seed-to-govern-what-enterprise-ai-agents-know"
+      ]
+    },
+    {
+      "unitId": "4719",
+      "claimId": 4719,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T07:26:18.249Z",
+      "stratum": "matched",
+      "matchedIncidentId": 32,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Primordial Labs, a New Haven, Connecticut-based defense AI company, closed an $18 million Series A for its Anura natural-language command-and-control platform.",
+      "organizations": [
+        "primordiallabs"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://inforcapital.com/news/primordial-labs-secures-18m-series-a-round/"
+      ]
+    },
+    {
+      "unitId": "510",
+      "claimId": 510,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-03T16:56:18.089Z",
+      "stratum": "matched",
+      "matchedIncidentId": 10,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 55,
+      "shortDescription": "San Francisco-based Roger Healthcare raised a $30 million Series A to expand its AI software for home-health clinical documentation and workflow automation.",
+      "organizations": [
+        "rogerhealthcare"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://www.rogerhealthcare.com/blog/roger-healthcare-raises-30m-to-give-clinicians-their-evenings-back",
+        "https://fortune.com/2026/12/03/roger-healthcare-lands-30-million-series-a-to-take-the-paperwork-off-nurses-plates"
+      ]
+    },
+    {
+      "unitId": "7660",
+      "claimId": 7660,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T17:26:18.357Z",
+      "stratum": "matched",
+      "matchedIncidentId": 33,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 4,
+      "shortDescription": "Cognition, the US-based AI coding startup behind Devin, raised more than $3 billion at a $78 billion post-money valuation.",
+      "organizations": [
+        "cognition"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://www.axios.com/2026/12/04/cognition-ai-coding-valuation",
+        "https://www.theinformation.com/briefings/cognition-raises-3-billion-78-billion-valuation"
+      ]
+    },
+    {
+      "unitId": "1027",
+      "claimId": 1027,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-03T18:41:18.106Z",
+      "stratum": "matched",
+      "matchedIncidentId": 7,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 21,
+      "shortDescription": "Blackbird Health, an Allentown, Pennsylvania provider of precision mental health care for children, teens and young adults, raised a $32 million Series B round.",
+      "organizations": [
+        "blackbirdhealth"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://crosswalk.to/crosswalk/deals"
+      ]
+    },
+    {
+      "unitId": "4385",
+      "claimId": 4385,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T06:11:18.235Z",
+      "stratum": "matched",
+      "matchedIncidentId": 21,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Long Beach-based Airhart Aeronautics raised a Series A to scale production of simplified-flight avionics and advance fly-by-wire flight controls for personal aircraft.",
+      "organizations": [
+        "airhartaeronautics"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://airhartaero.com/blog/airhart-raises-15-million-series-a",
+        "https://generalaviationnews.com/2026/12/03/airhart-aeronautics-raises-15-million/"
+      ]
+    },
+    {
+      "unitId": "5697",
+      "claimId": 5697,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T10:56:18.286Z",
+      "stratum": "matched",
+      "matchedIncidentId": 37,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 38,
+      "shortDescription": "Panthalassa, a Portland, Oregon company building floating data centers powered by ocean-wave energy for onboard AI computing, raised $250 million at a $1.95 billion valuation.",
+      "organizations": [
+        "panthalassa"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://www.wsj.com/tech/ai/a-wave-powered-data-center-will-soon-be-bobbing-around-in-the-pacific-ocean-38a9c62d",
+        "https://crosswalk.to/crosswalk/deals"
+      ]
+    },
+    {
+      "unitId": "2910",
+      "claimId": 2910,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T00:56:18.174Z",
+      "stratum": "matched",
+      "matchedIncidentId": 26,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 39,
+      "shortDescription": "Resolvd, a U.S. healthcare supply-chain AI startup, raised seed funding to build AI workers that help hospitals address supply-chain overpayments, contract errors and related data issues.",
+      "organizations": [
+        "resolvd"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://www.flarecapital.com/company/resolvd/",
+        "https://www.intelligentrelations.com/publication/endpoints-news/"
+      ]
+    },
+    {
+      "unitId": "2309",
+      "claimId": 2309,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-03T22:56:18.151Z",
+      "stratum": "matched",
+      "matchedIncidentId": 1,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 22,
+      "shortDescription": "Baseten raised a $3 billion Series G across two tranches at reported $26 billion and $30 billion valuations to expand its production AI platform.",
+      "organizations": [
+        "baseten"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://crosswalk.to/crosswalk/deals/today",
+        "https://pulse2.com"
+      ]
+    },
+    {
+      "unitId": "1029",
+      "claimId": 1029,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-03T18:41:18.106Z",
+      "stratum": "matched",
+      "matchedIncidentId": 4,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 29,
+      "shortDescription": "Fly Media, an AI-native animation studio moving its headquarters and founding team to Miami, raised a $10 million undisclosed-stage round.",
+      "organizations": [
+        "flymedia"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://crosswalk.to/crosswalk/deals"
+      ]
+    },
+    {
+      "unitId": "8017",
+      "claimId": 8017,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T18:41:18.369Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Sivotec raised $7.2 million of a $15 million equity round, per a Form D filing. The company is based in Boca Raton, Florida.",
+      "organizations": [
+        "sivotec"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://crosswalk.to/crosswalk/deals/today"
+      ]
+    },
+    {
+      "unitId": "1025",
+      "claimId": 1025,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-03T18:41:18.106Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 13,
+      "shortDescription": "BostonGene, a Massachusetts company building AI models to simulate tumor and immune-system response to cancer treatment, raised a $90 million Series B-2 round.",
+      "organizations": [
+        "bostongene"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://crosswalk.to/crosswalk/deals"
+      ]
+    },
+    {
+      "unitId": "7502",
+      "claimId": 7502,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T16:56:18.351Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "Campbell, California-based technology company Cura Inc. raised $500,000 of a planned $3 million equity round, according to an SEC Form D filed on December 4, 2026.",
+      "organizations": [
+        "cura"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://crosswalk.to/crosswalk/deals"
+      ]
+    },
+    {
+      "unitId": "5698",
+      "claimId": 5698,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T10:56:18.286Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 34,
+      "shortDescription": "Aside, a San Francisco startup building a web browser with an integrated AI agent that can work across signed-in websites, raised a $6 million seed round and released a new version of its AI browser.",
+      "organizations": [
+        "aside"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://www.unite.ai/aside-raises-6-million-ai-browser-agent/",
+        "https://crosswalk.to/crosswalk/deals"
+      ]
+    },
+    {
+      "unitId": "264",
+      "claimId": 264,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-03T16:11:18.084Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 17,
+      "shortDescription": "El Segundo, California-based Rangeview raised funding to expand its automated metalcasting and foundry technology.",
+      "organizations": [
+        "rangeview"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.fortune.com/2026/12/03/rangeview-metalcasting-startup-raises-43-million-series-a-sequoia/",
+        "https://www.brutalist.report/?limit=50"
+      ]
+    },
+    {
+      "unitId": "1604",
+      "claimId": 1604,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-03T20:41:18.130Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 11,
+      "shortDescription": "Chantilly, Virginia-based ANRA Technologies raised $10.3 million in growth equity to support its drone traffic management, U-space, eVTOL/vertiport coordination and counter-drone-integrated airspace management software for commercial, government and defense operators.",
+      "organizations": [
+        "anratechnologies"
+      ],
+      "extraLabel": "growthequity",
+      "citationUrls": [
+        "https://crosswalk.to/crosswalk/deals/today"
+      ]
+    },
+    {
+      "unitId": "8916",
+      "claimId": 8916,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T21:41:18.397Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Project Orca filed an SEC Form D reporting $62.8 million sold toward an $82.8 million equity round. The company is based in Westport, Connecticut.",
+      "organizations": [
+        "projectorca"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://crosswalk.to/crosswalk/deals/today"
+      ]
+    },
+    {
+      "unitId": "3316",
+      "claimId": 3316,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T02:26:18.189Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Houston-based natural gas power plant developer American PowerGen closed a $5 million seed round raised through Regulation Crowdfunding, backed by more than 1,500 investors.",
+      "organizations": [
+        "americanpowergen"
+      ],
+      "extraLabel": "equitycrowdfunding",
+      "citationUrls": [
+        "https://dealroom.co/news/178715-texas-gas-developer-american-powergen-closes-5m-crowdfunding-round/"
+      ]
+    },
+    {
+      "unitId": "14411",
+      "claimId": 14411,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-05T18:26:18.663Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Hilliard, Ohio-based Caddis Technology closed a $1 million seed round as it redesigns MANTA, its autonomous water drone for chemical-free algae treatment, for manufacturing and customer deployment.",
+      "organizations": [
+        "caddistechnology"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://www.ohiotechnews.com/hilliard-startup-caddis-technology-closes-1m-seed-round/",
+        "https://dealroom.co/news/178945-caddis-closes-1m-seed-to-scale-its-chemical-free-algae-drone/"
+      ]
+    },
+    {
+      "unitId": "10234",
+      "claimId": 10234,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-05T02:11:18.445Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Baltimore-based epilepsy monitoring wearable company Neurava raised an oversubscribed $3.5 million private financing to advance FDA clearances, expand its team, prepare for commercial manufacturing and develop market access strategy.",
+      "organizations": [
+        "neurava"
+      ],
+      "extraLabel": "privatefinancing",
+      "citationUrls": [
+        "https://recodex.pro/neurava-raises-3-5m-in-private-financing-to-extend-epilepsy/"
+      ]
+    },
+    {
+      "unitId": "2306",
+      "claimId": 2306,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-03T22:56:18.151Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Power Locker USA raised $300,000 of a $1 million equity round, according to a Form D filing reported on the public funding feed.",
+      "organizations": [
+        "powerlockerusa"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://crosswalk.to/crosswalk/deals/today"
+      ]
+    },
+    {
+      "unitId": "2761",
+      "claimId": 2761,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T00:26:18.166Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "US-based Talp raised a seed round bringing total funding to $2.3 million at a $40 million valuation for its AI customer simulation infrastructure.",
+      "organizations": [
+        "talp"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://dealroom.co/news/178671-talp-raises-2-3m-seed-for-ai-customer-simulation-at-40m-valuation/"
+      ]
+    },
+    {
+      "unitId": "1022",
+      "claimId": 1022,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-03T18:41:18.106Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 50,
+      "shortDescription": "Pangram Labs, a New York company operating an AI-detection platform for identifying AI-generated text and images, raised a $50 million Series A round.",
+      "organizations": [
+        "pangramlabs"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://crosswalk.to/crosswalk/deals"
+      ]
+    },
+    {
+      "unitId": "2528",
+      "claimId": 2528,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-03T23:41:18.157Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "MemVerge raised $30.5 million of a $45 million equity round, according to a Form D filing reported on December 3, 2026. The company is based in Milpitas, California.",
+      "organizations": [
+        "memverge"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://crosswalk.to/crosswalk/deals/today"
+      ]
+    },
+    {
+      "unitId": "4091",
+      "claimId": 4091,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T05:11:18.224Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "Etched, a U.S. AI hardware and semiconductor startup, was listed as having raised an undisclosed equity funding round led by Khosla Ventures.",
+      "organizations": [
+        "etched"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://offsandhill.com/rounds"
+      ]
+    },
+    {
+      "unitId": "9365",
+      "claimId": 9365,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T23:11:18.408Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Cambridge, Massachusetts-based Symbiosis Technologies raised $9.3 million of a $12 million equity round, according to a Form D filing reported on Crosswalk.",
+      "organizations": [
+        "symbiosistechnologies"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://crosswalk.to/crosswalk/deals/today"
+      ]
+    },
+    {
+      "unitId": "7868",
+      "claimId": 7868,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T18:11:18.363Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 7,
+      "shortDescription": "San Francisco-based Recast Systems filed a Form D for a private equity financing, reporting $18.8 million sold of a $20.3 million offering.",
+      "organizations": [
+        "recastsystems"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://www.sec.gov/Archives/edgar/data/2167671/000216767126000001/0002167671-26-000001-index.htm",
+        "https://crosswalk.to/crosswalk/deals"
+      ]
+    },
+    {
+      "unitId": "13755",
+      "claimId": 13755,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-05T15:56:18.629Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 1,
+      "shortDescription": "U.S.-based food ordering startup Bites raised seed funding to expand its AI-powered food ordering network for restaurants and diners.",
+      "organizations": [
+        "bites"
+      ],
+      "extraLabel": "equity",
+      "citationUrls": [
+        "https://www.trysignalbase.com/news/funding/bites-raises-6m-seed-round-to-disrupt-food-delivery"
+      ]
+    },
+    {
+      "unitId": "8914",
+      "claimId": 8914,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T21:41:18.397Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 3,
+      "shortDescription": "PacePoint Medical filed an SEC Form D reporting $5.8 million sold toward an $8.1 million equity round. The Petaluma, California company is listed in health care.",
+      "organizations": [
+        "pacepointmedical"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://crosswalk.to/crosswalk/deals/today"
+      ]
+    },
+    {
+      "unitId": "5699",
+      "claimId": 5699,
+      "participantId": "openai_websearch",
+      "polledAt": "2026-12-04T10:56:18.286Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 31,
+      "shortDescription": "Calyx, a Berkeley, California company using cameras and AI to estimate poultry weights and optimize harvest scheduling, raised a $10 million Series B to scale customer support, logistics, inventory and product integrations.",
+      "organizations": [
+        "calyx"
+      ],
+      "extraLabel": "equityfinancing",
+      "citationUrls": [
+        "https://agfundernews.com/calyx-raises-10m-to-give-poultry-integrators-an-ai-view-of-the-whole-flock",
+        "https://crosswalk.to/crosswalk/deals"
+      ]
+    },
+    {
+      "unitId": "2",
+      "claimId": 2,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 2,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 208,
+      "shortDescription": "AI Detection Research",
+      "organizations": [
+        "pangram"
+      ],
+      "extraLabel": "series",
+      "citationUrls": [
+        "http://money.mymotherlode.com/clarkebroadcasting.mymotherlode/article/bizwire-2026-12-3-pangram-raises-50-million-series-a-led-by-andreessen-horowitz"
+      ]
+    },
+    {
+      "unitId": "5149",
+      "claimId": 5149,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-04T09:11:18.266Z",
+      "stratum": "matched",
+      "matchedIncidentId": 36,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 137,
+      "shortDescription": "Series C funding",
+      "organizations": [
+        "padelhaus"
+      ],
+      "extraLabel": "series",
+      "citationUrls": [
+        "https://www.newsbreak.com/athletech-news-1725525/5045870231554-padel-haus-raises-another-5m-eyes-acquisitions"
+      ]
+    },
+    {
+      "unitId": "18",
+      "claimId": 18,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 18,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 62,
+      "shortDescription": "$1.2 Billion Seed Round",
+      "organizations": [
+        "discoveryloop"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://www.archynetys.com/trend/2026-12-02/google-s-former-top-scientist-raises-1-2bn-for-ai-start-up"
+      ]
+    },
+    {
+      "unitId": "20",
+      "claimId": 20,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 20,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 22,
+      "shortDescription": "Seed Funding",
+      "organizations": [
+        "osbenefits"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://www.finsmes.com/2026/12/os-benefits-raises-3-3m-in-seed-funding.html"
+      ]
+    },
+    {
+      "unitId": "5804",
+      "claimId": 5804,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-04T11:26:18.292Z",
+      "stratum": "matched",
+      "matchedIncidentId": 39,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 128,
+      "shortDescription": "Seed funding",
+      "organizations": [
+        "narrative"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://www.fintechfutures.com/fintech-start-ups/narrative-emerges-from-stealth-with-30m-funding"
+      ]
+    },
+    {
+      "unitId": "7891",
+      "claimId": 7891,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-04T18:26:18.366Z",
+      "stratum": "matched",
+      "matchedIncidentId": 45,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 100,
+      "shortDescription": "Funding For Spin-Off",
+      "organizations": [
+        "realsenseid"
+      ],
+      "extraLabel": "unknown",
+      "citationUrls": [
+        "https://www.securityinfowatch.com/access-identity/biometrics/facial-recognition-solutions/news/55423165/dormakaba-realsenseid-spins-off-with-up-to-19m-in-dormakaba-led-funding"
+      ]
+    },
+    {
+      "unitId": "7",
+      "claimId": 7,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 7,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 101,
+      "shortDescription": "Series B funding for pediatric mental health care expansion",
+      "organizations": [
+        "blackbirdhealth"
+      ],
+      "extraLabel": "series",
+      "citationUrls": [
+        "https://www.prnewswire.com/news-releases/blackbird-health-raises-32-million-to-expand-precision-pediatric-mental-health-care-302956392.html"
+      ]
+    },
+    {
+      "unitId": "3",
+      "claimId": 3,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 3,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 208,
+      "shortDescription": "Series A-2 equity financing",
+      "organizations": [
+        "endeavororthopaedics"
+      ],
+      "extraLabel": "series",
+      "citationUrls": [
+        "https://www.businessheraldonline.com/article/960339393-endeavor-orthopaedics-secures-2-65-million-in-series-a-2-financing-to-expand-its-bone-and-soft-tissue-fixation-platform"
+      ]
+    },
+    {
+      "unitId": "22",
+      "claimId": 22,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 22,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 12,
+      "shortDescription": "Series B Expansion",
+      "organizations": [
+        "peakenergy"
+      ],
+      "extraLabel": "series",
+      "citationUrls": [
+        "https://energynews.biz/sodium-ion-storage-peak-energy-157m-series-b/"
+      ]
+    },
+    {
+      "unitId": "12",
+      "claimId": 12,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 12,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 80,
+      "shortDescription": "Seed funding",
+      "organizations": [
+        "osbenefits"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://medcitynews.com/2026/12/startup-raises-3-3m-to-expand-access-to-health-benefits-for-hospitality-workers/"
+      ]
+    },
+    {
+      "unitId": "1209",
+      "claimId": 1209,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T19:26:18.119Z",
+      "stratum": "matched",
+      "matchedIncidentId": 30,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 192,
+      "shortDescription": "New funding",
+      "organizations": [
+        "keepwarm"
+      ],
+      "extraLabel": "unknown",
+      "citationUrls": [
+        "https://intelligence360.news/keep-warm-has-filed-a-notice-of-an-exempt-offering-of-securities-to-raise-1500000-00-in-new-funding/"
+      ]
+    },
+    {
+      "unitId": "5725",
+      "claimId": 5725,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-04T11:11:18.289Z",
+      "stratum": "matched",
+      "matchedIncidentId": 38,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 129,
+      "shortDescription": "Growth investment",
+      "organizations": [
+        "finalforms"
+      ],
+      "extraLabel": "growth",
+      "citationUrls": [
+        "https://www.thesaasnews.com/news/finalforms-secures-growth-investment/"
+      ]
+    },
+    {
+      "unitId": "8",
+      "claimId": 8,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 8,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 99,
+      "shortDescription": "Funding commitment",
+      "organizations": [
+        "terranabiosciences"
+      ],
+      "extraLabel": "unknown",
+      "citationUrls": [
+        "https://www.seeds.org.ua/a-lifesaver-for-greenhouses-and-gardens-what-a-new-50-million-rna-technology-offers-farmers/"
+      ]
+    },
+    {
+      "unitId": "25",
+      "claimId": 25,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 25,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 2,
+      "shortDescription": "Seed round",
+      "organizations": [
+        "warpware"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://www.wfmz.com/news/pr_newswire/pr_newswire_business/warpware-raises-3-5m-in-fuse-led-seed-round-to-transform-how-space-missions-are-developed/article_58653f18-55b8-525b-8213-37b0f95954f3.html"
+      ]
+    },
+    {
+      "unitId": "11",
+      "claimId": 11,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 11,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 82,
+      "shortDescription": "$50 Million Series A",
+      "organizations": [
+        "cymbiotika"
+      ],
+      "extraLabel": "series",
+      "citationUrls": [
+        "https://wwd.com/beauty-industry-news/wellness/cymbiotika-supplement-funding-cambridge-companies-series-a-1239476487/"
+      ]
+    },
+    {
+      "unitId": "15",
+      "claimId": 15,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 15,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 71,
+      "shortDescription": "Seed funding to develop Caravel vessels, expand manufacturing, and conduct testing.",
+      "organizations": [
+        "bulwarkdynamics"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://economictimes.indiatimes.com/world/business/americas-military-supply-vessels-still-rely-on-world-war-ii-era-designs-a-20-year-old-founder-wants-to-build-autonomous-alternatives-for-under-1-million-each-and-his-startup-has-raised-6-8-million/articleshow/136391212.cms"
+      ]
+    },
+    {
+      "unitId": "9",
+      "claimId": 9,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 9,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 93,
+      "shortDescription": "Strategic investment",
+      "organizations": [
+        "cyrebroai"
+      ],
+      "extraLabel": "otherround",
+      "citationUrls": [
+        "https://siliconangle.com/2026/12/03/cyrebro-ai-raises-25m-to-become-a-security-platform-for-managed-service-providers/"
+      ]
+    },
+    {
+      "unitId": "212",
+      "claimId": 212,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T16:11:18.084Z",
+      "stratum": "matched",
+      "matchedIncidentId": 27,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 205,
+      "shortDescription": "Seed funding for enterprise AI development",
+      "organizations": [
+        "scopedlayerai"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://www.openpr.com/news/4707153/scopedlayer-ai-announces-1-1-million-seed-funding-led-by-york-ie"
+      ]
+    },
+    {
+      "unitId": "8786",
+      "claimId": 8786,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-04T21:26:18.395Z",
+      "stratum": "matched",
+      "matchedIncidentId": 46,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 88,
+      "shortDescription": "Funding round ahead of launch",
+      "organizations": [
+        "bond"
+      ],
+      "extraLabel": "unknown",
+      "citationUrls": [
+        "https://www.ch-aviation.com/news/174731-uss-bond-secures-additional-95mn-ahead-of-2027-launch"
+      ]
+    },
+    {
+      "unitId": "19",
+      "claimId": 19,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 19,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 56,
+      "shortDescription": "Funding for robot development and commercialization",
+      "organizations": [
+        "appliedimpactrobotics"
+      ],
+      "extraLabel": "series",
+      "citationUrls": [
+        "https://pulse2.com/applied-impact-robotics-raises-5-million-series-a-to-commercialize-oil-tank-inspection-robots/"
+      ]
+    },
+    {
+      "unitId": "4110",
+      "claimId": 4110,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-04T05:26:18.227Z",
+      "stratum": "matched",
+      "matchedIncidentId": 32,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 152,
+      "shortDescription": "Series A funding",
+      "organizations": [
+        "primordiallabs"
+      ],
+      "extraLabel": "series",
+      "citationUrls": [
+        "https://vcnewsdaily.com/primordial-labs/venture-capital-funding/cbngczlsjt"
+      ]
+    },
+    {
+      "unitId": "460",
+      "claimId": 460,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T16:56:18.089Z",
+      "stratum": "matched",
+      "matchedIncidentId": 28,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 202,
+      "shortDescription": "Series B Financing",
+      "organizations": [
+        "antidotehealth"
+      ],
+      "extraLabel": "series",
+      "citationUrls": [
+        "https://techstartups.com/2026/12/03/ai-health-insurer-antidote-health-raises-200m-at-1-2b-valuation-to-tackle-rising-healthcare-costs/"
+      ]
+    },
+    {
+      "unitId": "16",
+      "claimId": 16,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 16,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 62,
+      "shortDescription": "Seed funding",
+      "organizations": [
+        "oceanatomics"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://www.europesays.com/conflicts/109905/"
+      ]
+    },
+    {
+      "unitId": "13",
+      "claimId": 13,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 13,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 79,
+      "shortDescription": "$500,000 Pre-Seed Round",
+      "organizations": [
+        "listenercom"
+      ],
+      "extraLabel": "preseed",
+      "citationUrls": [
+        "https://www.usatoday.com/press-release/story/61435/listener-com-raises-500000-pre-seed-round-for-ai-powered-podcast-campaign-reporting/"
+      ]
+    },
+    {
+      "unitId": "4533",
+      "claimId": 4533,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-04T06:56:18.242Z",
+      "stratum": "matched",
+      "matchedIncidentId": 35,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 146,
+      "shortDescription": "Seed funding",
+      "organizations": [
+        "isomorph"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://wisevoter.com/world/2026/12/04/isomorph-raises-3-5m-seed-employee-built-apps"
+      ]
+    },
+    {
+      "unitId": "21",
+      "claimId": 21,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 21,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 16,
+      "shortDescription": "Series A Funding",
+      "organizations": [
+        "airhartaeronautics"
+      ],
+      "extraLabel": "series",
+      "citationUrls": [
+        "https://avweb.com/aviation-news/airhart-raises-15m-ga-fly-by-wire-develop/"
+      ]
+    },
+    {
+      "unitId": "895",
+      "claimId": 895,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T18:26:18.104Z",
+      "stratum": "matched",
+      "matchedIncidentId": 29,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 196,
+      "shortDescription": "New Funding Round",
+      "organizations": [
+        "cognition"
+      ],
+      "extraLabel": "unknown",
+      "citationUrls": [
+        "https://www.bloomberg.com/news/articles/2026-12-03/ai-coding-startup-cognition-valued-at-78-billion-in-new-round"
+      ]
+    },
+    {
+      "unitId": "14",
+      "claimId": 14,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 14,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 74,
+      "shortDescription": "Oversubscribed Series C",
+      "organizations": [
+        "alterometherapeutics"
+      ],
+      "extraLabel": "series",
+      "citationUrls": [
+        "https://vcnewsdaily.com/alterome-therapeutics/venture-capital-funding/lxxrqklrmb"
+      ]
+    },
+    {
+      "unitId": "5361",
+      "claimId": 5361,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-04T09:56:18.273Z",
+      "stratum": "matched",
+      "matchedIncidentId": 37,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 134,
+      "shortDescription": "Series B Plus Acceleration Round",
+      "organizations": [
+        "panthalassa"
+      ],
+      "extraLabel": "series",
+      "citationUrls": [
+        "https://en.wowtale.net/2026/12/04/236292/"
+      ]
+    },
+    {
+      "unitId": "6",
+      "claimId": 6,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 6,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 108,
+      "shortDescription": "Seed funding for pet medicine delivery technology",
+      "organizations": [
+        "nanos"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://www.prnewswire.com/news-releases/nanos-raises-8-6-million-seed-financing-to-reinvent-how-medicine-is-delivered-to-pets-302956343.html"
+      ]
+    },
+    {
+      "unitId": "4",
+      "claimId": 4,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 4,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 202,
+      "shortDescription": "Funding Round",
+      "organizations": [
+        "flymedia"
+      ],
+      "extraLabel": "unknown",
+      "citationUrls": [
+        "https://www.prnewswire.com/news-releases/fly-media-raises-10-million-to-build-the-next-generation-of-entertainment-ip-and-opens-miami-headquarters-302956969.html"
+      ]
+    },
+    {
+      "unitId": "1",
+      "claimId": 1,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 1,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 208,
+      "shortDescription": "AI Inference Infrastructure",
+      "organizations": [
+        "baseten"
+      ],
+      "extraLabel": "growth",
+      "citationUrls": [
+        "https://cryptobriefing.com/baseten-raises-3-billion-ai-inference/",
+        "https://news.bgov.com/capital-markets/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai"
+      ]
+    },
+    {
+      "unitId": "4532",
+      "claimId": 4532,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-04T06:56:18.242Z",
+      "stratum": "matched",
+      "matchedIncidentId": 34,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 146,
+      "shortDescription": "Series E funding",
+      "organizations": [
+        "chowbus"
+      ],
+      "extraLabel": "series",
+      "citationUrls": [
+        "https://www.thesaasnews.com/news/chowbus-raises-81m-series-e/"
+      ]
+    },
+    {
+      "unitId": "17",
+      "claimId": 17,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 17,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 62,
+      "shortDescription": "Minority Growth Investment",
+      "organizations": [
+        "hellosugar"
+      ],
+      "extraLabel": "growth",
+      "citationUrls": [
+        "https://www.marketminute.com/article/bizwire-2026-12-2-hello-sugar-receives-strategic-minority-growth-investment-from-charger-investment-partners"
+      ]
+    },
+    {
+      "unitId": "23",
+      "claimId": 23,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T15:26:18.080Z",
+      "stratum": "matched",
+      "matchedIncidentId": 23,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 6,
+      "shortDescription": "Seed funding",
+      "organizations": [
+        "coflomedical"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://www.finsmes.com/2026/12/coflo-medical-raises-6m-in-seed-funding.html"
+      ]
+    },
+    {
+      "unitId": "7262",
+      "claimId": 7262,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-04T16:11:18.344Z",
+      "stratum": "matched",
+      "matchedIncidentId": 43,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 109,
+      "shortDescription": "Equity investment and government support",
+      "organizations": [
+        "sunmetalon"
+      ],
+      "extraLabel": "unknown",
+      "citationUrls": [
+        "http://business.thepilotnews.com/thepilotnews/article/bizwire-2026-12-4-sun-metalon-secures-39-million-in-financing-and-government-support-to-expand-metal-regeneration-network"
+      ]
+    },
+    {
+      "unitId": "7409",
+      "claimId": 7409,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-04T16:41:18.350Z",
+      "stratum": "matched",
+      "matchedIncidentId": 44,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 107,
+      "shortDescription": "Exempt securities offering",
+      "organizations": [
+        "afterservices"
+      ],
+      "extraLabel": "unknown",
+      "citationUrls": [
+        "https://intelligence360.news/after-services-has-filed-a-notice-of-an-exempt-offering-of-securities-to-raise-3500000-00-in-new-funding/"
+      ]
+    },
+    {
+      "unitId": "6807",
+      "claimId": 6807,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-04T14:41:18.330Z",
+      "stratum": "matched",
+      "matchedIncidentId": 42,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 115,
+      "shortDescription": "Defense technology funding round",
+      "organizations": [
+        "covenant"
+      ],
+      "extraLabel": "growth",
+      "citationUrls": [
+        "https://uk.investing.com/news/stock-market-news/defense-tech-startup-covenant-raises-500m-valued-at-4-billion--bloomberg-93CH-5019267"
+      ]
+    },
+    {
+      "unitId": "1633",
+      "claimId": 1633,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-03T20:56:18.133Z",
+      "stratum": "matched",
+      "matchedIncidentId": 31,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 186,
+      "shortDescription": "Undisclosed Growth Investment",
+      "organizations": [
+        "yourlogistics"
+      ],
+      "extraLabel": "growth",
+      "citationUrls": [
+        "https://dallasinnovates.com/lewisvilles-your-logistics-gets-cash-infusion-from-private-equity-firm/"
+      ]
+    },
+    {
+      "unitId": "14228",
+      "claimId": 14228,
+      "participantId": "perigon_monitor",
+      "polledAt": "2026-12-05T17:56:18.656Z",
+      "stratum": "unmatched",
+      "matchedIncidentId": null,
+      "reparsedFromTruncatedReply": false,
+      "repeatCount": 6,
+      "shortDescription": "$1 Million Seed Round",
+      "organizations": [
+        "caddistechnologies"
+      ],
+      "extraLabel": "seed",
+      "citationUrls": [
+        "https://www.teknovation.biz/caddis-tech-closes-1-million-seed-round-to-advance-its-autonomous-water-management-technology/"
+      ]
+    }
+  ]
+}
