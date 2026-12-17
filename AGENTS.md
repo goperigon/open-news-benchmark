@@ -25,3 +25,18 @@ git add -f results/<run-id>.json results/precision/<run-id>/
 - Never commit `results/latest.json`, `data/`, or `.env`.
 - Before committing, check the files for API keys and local paths.
 - The harness SHA cited on the benchmark page must be reachable from `main` on the public `origin` remote.
+
+## Starting a full run
+
+This applies to **full runs only**, not plumbing or smoke. Before collection starts:
+
+1. Commit `preregistrations/<slug>-<YYYYMMDD>.json` to public `main`. It records:
+   - suite and type slug
+   - the harness commit SHA (an internal commit is fine; it must be public before results are)
+   - panel, config, definition, monitor, and prompt hashes
+   - model IDs per arm
+   - caps: max output tokens and tool calls per poll
+   - target count, time ceiling, and planned start (UTC)
+2. Tag that commit `prereg/<slug>-<YYYYMMDD>` and push the tag to `origin`.
+3. Start the run as usual. Run scripts generate the run ID at start time, so the run ID timestamp must be **later** than the tag. Add the actual run ID to the manifest when publishing results.
+4. The benchmark page cites the tag before claiming the run was "pre-registered".
